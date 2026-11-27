@@ -3,116 +3,31 @@
 OzzCodeGen is a pluggable code generator library with a WPF UI, OzzCodeGen.Wpf. OzzLocalization is a companion library (with its own UI OzzLocalization.Wpf) used to create and manage translated strings that OzzCodeGen can consume during code generation.
 
 ## Current Versions
-- `OzzCodeGen`: `2.3.4`
-- `OzzCodeGen.Wpf`: `2.3.4`
+- `OzzCodeGen`: `2.3.11`
+- `OzzCodeGen.Wpf`: `2.3.11`
 - `OzzLocalization`: `2.1.6`
 - `OzzLocalization.Wpf`: `2.1.6`
+- `OzzUtils`: `2.0.0`
 
 ## Changelog
 
-See [`CHANGELOG.md`](CHANGELOG.md) for release history.
+See [`CHANGELOG.md`](CHANGELOG.md) for the full release history (including `2.3.4` and earlier).
 
-## Latest Highlights (2.3.4)
-- Added `CanDeleteAsync` to generated SQLite repositories for referential integrity checks before deletion.
-- Added async `AnyByForeignKey` methods for each foreign key in `CSharpSqliteRepositoryTemplate`.
-- Added full `Delete` command template logic for `WPF MVVM` entities, including `CanExecute/Execute` methods with PK validation and confirmation dialog.
-- Introduced `WpfBaseCommandTemplate` (T4, .part.cs, .cs) to generate an abstract base command class implementing `ICommand` for `WPF MVVM`.
-- Replaced `StorageEntitySetting.ForeignTables` property with a `GetForeignTables()` method to fix an issue of template `CreateMsSqlDb` and to ensure up-to-date foreign key resolution. Added XML docs to `GetForeignTables()` method for clarity.
-- Refactored repository initialization to support both autoloaded and externally referenced repositories. Improved code generation for parameter lists, update statements, and column arrays.
+## Latest Highlights (2.3.11)
+- Added `GetDisplayOrder` and `GetOrderedValues<T>` in `EnumExtensionTemplate` for `DisplayAttribute.Order`-based sorting.
+- Made `AppendWhere` an instance method in `CSharpSqliteRepositoryTemplate` and added a `partial void OnAppendingWhere(...)` hook for custom `WHERE` logic.
+- Added `HasErrors` property to the `IIsDirty` interface in `WpfBaseVmTemplate.tt`.
+- Added `partial void OnReset()` hook to `CSharpQueryParamsVmTemplate` generation.
+- Handled nullable enums in SQLite parameter writes in `CSharpSqliteRepositoryEngine` and hid additional internal type-indicator columns in `StorageEngineUI`.
+- Modernized and refactored reusable WPF XAML form, dialog button, and `ListBox` validation styles in `XamlStylesTemplate`.
 
-## Latest Highlights (2.3.3)
-- Introduce `WpfDialogServcTemplate` for generating dialog service interfaces and implementations for entity create/edit dialogs.
-- Introduce `WpfCommandTemplate` for generating MVVM command classes (Create/Edit) in the WPF engine, including constructor wiring for view models, dialog services, and foreign lookups.
-- Added `MvvmTemplate` enum and entity setting helpers for template-specific naming.
-- Added properties `CommandVmTypeName` and `CommandVmNamespace` to `BaseMvvmEntitySetting<TPropertySetting>` for specifying ViewModel type name in generated command classes.
-- Centralized accessibility logic with `GetAccessibility()` and standardized `IsPublic` property. Updated `.csproj` and performed related cleanup.
-- Enhances the ViewModel template to generate fields, collections, and async loading methods for foreign lookup entities.
-- Added `GetPreselectProperties()` to `WpfMvvmEntitySetting` for ordered preselect property retrieval.
-- Renamed the WPF ViewModel template class and related files from `CSharpWpfViewModelTemplate` to `WpfViewModelTemplate`. Updated all references, constructors, and .csproj entries to use the new, shorter name.
-
-## Latest Highlights (2.3.2)
-- Renamed `ServiceFolder`/`ServiceNamespaceName` to `LookupFolder`/`LookupNamespaceName` in `BaseMvvmCodeEngine` for clarity.
-- Added `PutLookupInInfra` property to control whether lookup services are placed in the infrastructure folder.
-- Introduced `RepoContractNamespaceName` for explicit repository contract namespace configuration.
-- Updated `CSharpLookupServiceTemplate` and `WpfMvvmEngineUI` bindings to use the new properties.
-- Improved namespace logic for lookup service output based on infrastructure placement.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.3.2`.
-
-## Latest Highlights (2.3.1)
-- Introduced `CsDbRepository` base classes for repository code generation and refactored SQLite repository generation to use the new abstractions.
-- Added support for generating repository contracts into separate folders and namespaces.
-- Updated repository-related WPF UIs and templates to clarify infrastructure and contract settings.
-- Improved namespace handling and applied code cleanup across repository code generation.
-- Removed obsolete MVVM base class template.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.3.1`.
-
-## Latest Highlights (2.3.0)
-- Added new `Wpf_Mvvm_View_ViewModel_Generator` (`WpfMvvmCodeEngine`) to generate WPF Create/Edit Views, ViewModels, Commands, and per-entity Lookup Services.
-- Added `CSharpLookupServiceTemplate.tt` for auto-generating lookup service interfaces and implementations with design-time/test stubs.
-- Added detailed XML documentation generation for generated lookup service interfaces and classes.
-- Refactored lookup-service template flow to use explicit `TemplateType` branches.
-- Lookup-service design-time classes are now generated as `partial` (not `sealed`) for extensibility.
-- Refined lookup-service runtime namespace imports so usings are emitted only when needed.
-- Improved lookup-service overwrite behavior to respect per-entity generation flags.
-- Lookup-service interface and design-time class generation now always runs for lookup services.
-- Added `RepositoryInstanceName` to `BaseMvvmEntitySetting` for consistent DI naming in generated services.
-- Added MVVM infrastructure generation support (`InfrastructureFolder`) for shared base/contracts output, intentionally platform-agnostic for future reuse (e.g., MAUI).
-- Refactored infra/runtime folder handling: when `InfrastructureFolder` is empty, base classes/interfaces render to target ViewModels/Services folders; when set, they render to `InfrastructureFolder/ViewModels` and `InfrastructureFolder/Services`.
-- Made `TargetInfrastructureDirectory` virtual in `BaseAppInfraCodeEngine` and centralized its path-selection logic.
-- Added `GetNamespace()` to templates for correct infrastructure/runtime namespace selection.
-- Updated `DefaultUsingNamespaceList()` to include contracts namespace when infrastructure output is separated.
-- Adjusted `WpfMvvmCodeEngine` to write infrastructure/runtime files into the correct output directories.
-- Added `GetFolderToNamespace` helper and cleaned up usings in `CsClassBase.part.cs`.
-- Added `RenderBaseViewModels` to generate all base ViewModel classes: `AbstractViewModel`, `AbstractDataErrorInfoVM`, `AbstractCreateEditVM`, and `AbstractCollectionVM`.
-- Added `CSharpWpfBaseVmTemplate.tt` and generated `.cs`/`.part.cs` files for base ViewModel and `IIsDirty` interface generation.
-- Added `DefaultValue`, `FormatDefaultValue()`, `IsReadOnlyInCreate`/`IsReadOnlyInEdit`, and `ValueConstraint` to MVVM entity/property settings.
-- Added `GenerateLookupService` to `BaseMvvmEntitySetting` for per-entity lookup-service generation control.
-- Added `ServiceNamespaceName` and `ServiceFolder` to `BaseMvvmCodeEngine` for service output namespace/folder configuration.
-- Added namespace/subfolder helpers and repository name support to MVVM engine settings and `WpfMvvmEngineUI`.
-- Extended `BaseCSharpWpfMvvmTemplate` with `isInterface` parameter support for flexible interface/implementation generation.
-- Rewrote WPF ViewModel T4 template with improved default-value and read-only logic; removed old `.cs`-based templates.
-- Changed `IsForeignKey` from a method to a property; refactored `BasePropertySetting` to use expression-bodied type-check properties.
-- Improved visual consistency across WPF engine UIs by standardizing button/DataGrid backgrounds, reducing control heights, and simplifying folder labels.
-- Updated `AbstractEngineUI` to shorten "ViewModel" column headers to "VM".
-- Enhanced `WpfMvvmEngineUI` with per-entity View/ViewModel toggles and improved property grid layout.
-- Updated DataGrid hidden columns and widths in WPF MVVM and SQLite repository UIs.
-- Updated `.csproj` to include the new WPF base ViewModel and lookup service templates and generated files.
-- Default namespace logic for infrastructure/contracts now consistently uses `Project.NamespaceName`.
-- Minor parameter refactoring in `CSharpWpfViewModelTemplate` for consistency and clarity.
-- Fixed infrastructure directory resolution, infra/runtime namespace separation edge cases, and variable naming issues.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.3.0`.
-
-## Latest Highlights (2.2.23)
-- Replaced `GetNullableDecimal` with `GetDecimalFromInteger` and `GetDecimalFromText` helpers in `CSharpSqliteExtensionsTemplate` for clearer decimal mapping.
-- Refactored `GetMappingExpression` to use new decimal helpers and accept a `needsComma` parameter for improved formatting.
-- Updated SQLite repository templates to use improved mapping and formatting logic throughout.
-- No business logic changes; generated code is clearer and more robust for decimal handling.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.2.23`.
-
-## Latest Highlights (2.2.22)
-- Added paged query method generation (`GetPagedAsync`) to C# SQLite repository code generation with per-entity query parameters.
-- Added per-entity WPF UI toggle for paged query generation (`GeneratePaged` property).
-- Refactored SQLite repository templates with modular autoloading and parameter handling for improved flexibility.
-- Enhanced extensibility for future search and filter features.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.2.22`.
-
-## Latest Highlights (2.2.21)
-- Added `IsDouble` and `IsFloat` properties to `BasePropertySetting` for fine-grained numeric type checks.
-- Added `IsInteger` and `IsText` properties to `StorageColumnSetting` for clearer column-type detection.
-- Expanded `SqliteExtensions` with overloads for `DateTime`, `bool`, integer, and string parameters (nullable and non-nullable).
-- Enhanced `SqliteRepositoryPropertySetting` with new column type helpers and improved documentation.
-- Renamed `IsTypeIntNumeric` → `IsTypeIntegerNumeric` and updated all usages for consistency.
-- Refactored SQLite repository templates to use new type-safe `SqliteCommand` extension methods.
-- Improved decimal-to-integer and decimal-to-text conversion handling in generated repositories.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.2.21`.
-
-## Latest Highlights (2.2.20)
-- Added `SqliteExtensions` for reusable nullable and scaled decimal SQLite parameter handling in generated repositories.
-- Added `DecimalToIntegerScale` to SQLite repository property settings and exposed it in the WPF UI.
-- Added generation of a `DecimalToIntegerScale` struct for entities with decimal columns.
-- Replaced `AddNullableTextParameter` usage in repository templates and generated code with SQLite extension methods.
-- Renamed `IsDecimalNumeric`/`IsIntNumeric` to `IsFractionalNumeric`/`IsIntegerNumeric` for clearer intent.
-- Bumped `OzzCodeGen` and `OzzCodeGen.Wpf` to `2.2.20`.
+## Earlier 2.3.x Highlights (2.3.5 – 2.3.10)
+- **2.3.10:** Added Detail View and Detail command generation (`ShowInCollection`/`ShowInDetail`), and introduced `SkipManuallyEdited` to `FileGenerationMode` across WPF MVVM templates.
+- **2.3.9:** Added `ViewFieldMode` (`CreateViewMode`/`EditViewMode`) replacing `IncludeInView`/`IncludeInViewModel`, `FormColumnLayout` (`InputColumnLayout`, 1–4 columns), `DatePicker` for `DateTime`, and culture-aware numeric validation handlers.
+- **2.3.8:** Added `CSharpQueryParamsVmTemplate`, `GenModeLoadCommand`, and `PageCommand` (`Load`/`PrevPage`/`NextPage`); changed `QueryParameters.TotalCount` to `long` with localized `PageInfo`/`RecordsInfo`; centralized engine references and extracted `AppendWhere` in SQLite repositories.
+- **2.3.7:** Added Collection ViewModel (`ListVM`) generation with `GenerateGetPaged`, `AppSettingsFolder`, and `DesignTimeFolder`; introduced `GetFolderToNamespace` / `FolderPathToNamespace()` helpers and lazy-loading repository property references in SQLite autoloads.
+- **2.3.6:** Added `EnumExtensionTemplate` (`EnumExtension` + `EnumValueItem<T>`) with `ExtensionsFolder`/`ExtensionsNamespaceName` in `CSharpModelClassCodeEngine`.
+- **2.3.5:** Introduced `FileGenerationMode`, `XamlStylesTemplate`, `CSharpViewTemplate`, `XamlViewTemplate`, and `LocalizationAssemblyName` in `BaseMvvmCodeEngine`.
 
 ## UI Icons
 - Icon set: **Bootstrap Icons v1.13.1**
@@ -122,7 +37,7 @@ See [`CHANGELOG.md`](CHANGELOG.md) for release history.
 - Geometry resources are stored in `OzzCodeGen/Resources/BootstrapIcons.xaml`.
 
 ## Prerequisites
-- **.NET 10 SDK** – Download from [dotneteurope.com](https://dotnet.microsoft.com/download/dotnet/10.0)
+- **.NET 10 SDK** – Download from [dotnet.microsoft.com](https://dotnet.microsoft.com/download/dotnet/10.0)
 - **Visual Studio 2026** (or later) with WPF and C# workloads, or **Visual Studio Code** with C# extensions
 - **Git** (optional, for cloning the repository)
 
@@ -148,7 +63,7 @@ OzzCodeGen ←→ OzzCodeGen.Wpf
 - **OzzCodeGen.sln**: Complete tooling solution containing code generation and vocabulary management (all projects listed above).
 
 ## Build
-Use .NET 10 SDK. Main Windows projects target `net10.0-windows10.0.19041.0`.
+Use .NET 10 SDK. `OzzCodeGen` and `OzzCodeGen.Wpf` target `net10.0-windows10.0.19041.0`; `OzzLocalization`, `OzzLocalization.Wpf`, and `OzzUtils` target `net10.0-windows`.
 
 ```bat
  dotnet restore OzzCodeGen.sln
@@ -174,7 +89,8 @@ Use .NET 10 SDK. Main Windows projects target `net10.0-windows10.0.19041.0`.
 
 ### Adding a Custom Engine
 1. Create a new folder under `OzzCodeGen/CodeEngines/<YourEngineName>/`.
-2. Create a `BaseCodeEngine` subclass with:
+2. Create an engine class deriving from the appropriate base (`BaseAppInfraCodeEngine`, `BaseModelClassCodeEngine`, `BaseCsDbRepositoryEngine<T>`, `BaseMvvmCodeEngine`, or `BaseCodeEngine`) with:
+   - `[XmlInclude(typeof(<YourEntitySetting>))]` for polymorphic XML serialization
    - `EngineId` property (unique identifier)
    - `ProjectTypeName` property
    - `DefaultFileName` for saving engine state
@@ -183,23 +99,20 @@ Use .NET 10 SDK. Main Windows projects target `net10.0-windows10.0.19041.0`.
    - `GetTemplateList()` for explicit template selection
    - `UiControl` property exposing a WPF `UserControl` for UI
 3. Prefer engine-specific entity and property settings instead of generic `EntitySetting` and `PropertySetting` types.
-4. Add UI folder: `CodeEngines/<YourEngineName>/UI/` with your control.
-5. Register the engine in `OzzCodeGen/CodeEngines/EngineTypes.cs`:
-   - Add a new case in `GetInstance()` method
-   - Map the ID in the `OpenFile()` method
-6. For templates, use `.tt` (T4 template) + `*.part.cs` pattern and wire `DependentUpon` in `.csproj`. In-progress template scaffolds are acceptable while the engine contract is still being shaped.
+4. Add UI folder: `OzzCodeGen/CodeEngines/<YourEngineName>/UI/` with your control.
+5. Register the engine in `OzzCodeGen/CodeEngines/EngineTypes.cs` (`GetInstance()` and `OpenFile()`) and `OzzCodeGen.Wpf/MainWindow.xaml.cs` (`GetCodeEngines()`) so it appears in the Add Engine (`SelectEngine`) dialog.
+6. For templates, use the `.tt` (T4 template) + `*.part.cs` pattern and wire `DependentUpon` in `OzzCodeGen/OzzCodeGen.csproj`. In-progress template scaffolds are acceptable while the engine contract is still being shaped.
 
 ### Adding a Custom Model Provider
 1. Implement `IModelProvider` interface (see `OzzCodeGen/Providers/IModelProvider.cs`)
 2. Implement `SelectSource()` for source selection UI
 3. Implement `RefreshDataModel()` to return/update a `DataModel`
-4. Wire provider selection in `MainWindow.xaml.cs` or provider dialog
+4. Wire provider selection in `OzzCodeGen.Wpf/MainWindow.xaml.cs` or provider dialog
 
 ### Template Development
-- Templates are `.tt` (T4) files with accompanying `*.part.cs` files
-- Example: `CodeEngines/Localization/Templates/SingleResx.tt` + `SingleResx.part.cs`
-- **Regenerate manually**: Right-click `.tt` → **Run Custom Tool**
-- **Automatic regeneration**: Preprocessed at build time via `.csproj` configuration
+- Templates are `.tt` (T4) files using `TextTemplatingFilePreprocessor` with accompanying `*.part.cs` files and checked-in `.cs` companions.
+- Example: `OzzCodeGen/CodeEngines/Localization/Templates/LocalizationResx.tt` + `OzzCodeGen/CodeEngines/Localization/Templates/LocalizationResx.part.cs`
+- **Important:** `dotnet build` compiles the checked-in `.cs` companions and does **not** automatically re-run T4 preprocessing. After editing any `.tt` file, regenerate its `.cs` companion in Visual Studio: right-click the `.tt` file → **Run Custom Tool**.
 
 ## Quick Start
 1. Build the solution (see Build section).
@@ -229,22 +142,22 @@ Use .NET 10 SDK. Main Windows projects target `net10.0-windows10.0.19041.0`.
 
 ## Target Platform
 
-`CodeGenProject.TargetPlatform` controls the target .NET platform for generated code via the `TargetDotNetPlatform` enum (defined in `OzzCodeGen/_enums.cs`):
+`CodeGenProject.TargetPlatform` controls the target .NET platform for generated code via the `TargetDotNetPlatform` enum (defined in `OzzCodeGen/enums.cs`):
 
 | Value | Description |
 |---|---|
 | `DotNetFramework` | Classic .NET Framework output (default for backward compatibility). |
 | `ModernDotNet` | Modern .NET (.NET 6+) output — enables nullable reference type annotations (`?` suffix) and other modern conventions. |
 
-Engines check `Project.TargetPlatform` to adapt generated code. For example, `MetadataPropertySetting.GetTypeName()` appends `?` for nullable reference types only when targeting `ModernDotNet`. The WPF UI exposes this via a **Target Platform** ComboBox in the toolbar.
+Engines check `Project.TargetPlatform` to adapt generated code. For example, `BaseCSharpEntitySetting<T>.GetTypeName(bool isNullable)` and `MetadataPropertySetting.GetTypeName()` adapt nullable annotations when targeting `ModernDotNet`. The WPF UI exposes this via a **Target Platform** ComboBox in the toolbar.
 
 ## Code Engines
 
 | Engine ID | Description | Status |
 |---|---|---|
-| `CS_Model_Class_Generator` | Generates C# model classes (primary path) using `CSharpModelClassTemplate`/`BaseCSharpModelClassTemplate`. | ✅ Active |
-| `CS_Sqlite_Repository_Generator` | Generates C# SQLite repository classes using the `CsSqliteRepository` engine stack, including `SqliteExtensions`-based nullable/scaled decimal handling and per-property `DecimalToIntegerScale` support. | ✅ Active |
-| `Wpf_Mvvm_View_ViewModel_Generator` | Generates WPF MVVM Create/Edit Views, ViewModels, and Commands; includes `InfrastructureFolder` output. This folder is intentionally platform-agnostic so the generated base/contracts can be reused by future engines (for example, MAUI) with minimal duplication. | ✅ Active |
+| `CS_Model_Class_Generator` | Generates C# model classes, optional DTOs, `ModelValidator`, `QueryParameters`, and `EnumExtension` using `CSharpModelClassCodeEngine` templates. | ✅ Active |
+| `CS_Sqlite_Repository_Generator` | Generates C# SQLite repository classes (`BaseCsDbRepositoryEngine`) with `GetPagedAsync`, `CanDeleteAsync`, `AnyByForeignKey`, `AppendWhere`/`OnAppendingWhere`, `SqliteExtensions` helpers, and `DecimalToIntegerScale` support. | ✅ Active |
+| `Wpf_Mvvm_View_ViewModel_Generator` | Generates WPF MVVM Create/Edit/Detail/Collection (`ListVM`) Views, ViewModels, Commands (including paging), Dialog Service, Lookup Services, and reusable XAML styles with `FileGenerationMode`, `ViewFieldMode`, `FormColumnLayout`, and platform-agnostic `InfrastructureFolder`. | ✅ Active |
 | `Metadata_Class_Generator` | Generates metadata/validation attribute classes (legacy compatibility path). | ✅ Active |
 | `AspNetMvc_Controller_View_Generator` | Generates ASP.NET MVC controllers and Razor views. | ✅ Active |
 | `T-Sql_Scripts_Generator` | Generates T-SQL DDL scripts. | ✅ Active |
@@ -265,19 +178,24 @@ Engines check `Project.TargetPlatform` to adapt generated code. For example, `Me
   3. Remove legacy engine usage only after save/load and generated output parity checks pass.
 
 ## Key Patterns
-- Engine IDs and registration: see `OzzCodeGen/CodeEngines/EngineTypes.cs`.
+- Engine IDs and registration: see `OzzCodeGen/CodeEngines/EngineTypes.cs` and `GetCodeEngines()` in `OzzCodeGen.Wpf/MainWindow.xaml.cs`.
 - Model-class primary stack:
   - `OzzCodeGen/CodeEngines/CsModelClass/CSharpModelClassCodeEngine.cs`
   - `OzzCodeGen/CodeEngines/CsModelClass/BaseModelClassCodeEngine.cs`
+  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/BaseCSharpModelClassTemplate.cs`
   - `OzzCodeGen/CodeEngines/CsModelClass/Templates/CSharpModelClassTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/BaseCSharpModelClassTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/BaseCSharpModelClassTemplate.part.cs`
+  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/CSharpValidatorTemplate.tt`
+  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/QueryParametersTemplate.tt`
+  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/EnumExtensionTemplate.tt`
 - SQLite repository stack:
+  - `OzzCodeGen/CodeEngines/CsDbRepository/BaseCsDbRepositoryEngine.cs`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/CSharpSqliteRepositoryEngine.cs`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/BaseCSharpSqliteRepositoryTemplate.tt`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/BaseCSharpSqliteRepositoryTemplate.part.cs`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteBaseRepositoryTemplate.tt`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteBaseRepositoryTemplate.part.cs`
+  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteExtensionsTemplate.tt`
+  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteMetadataRepositoryTemplate.tt`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteRepositoryTemplate.tt`
   - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteRepositoryTemplate.part.cs`
 - WPF MVVM stack (shared base in `Mvvm/`, WPF-specific in `WpfMvvm/`):
@@ -285,15 +203,17 @@ Engines check `Project.TargetPlatform` to adapt generated code. For example, `Me
   - `OzzCodeGen/CodeEngines/Mvvm/BaseMvvmEntitySetting.cs`
   - `OzzCodeGen/CodeEngines/Mvvm/BaseMvvmPropertySetting.cs`
   - `OzzCodeGen/CodeEngines/WpfMvvm/WpfMvvmCodeEngine.cs`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfMvvmViewXamlTemplate.cs`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfMvvmViewModelTemplate.cs`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfMvvmCommandsTemplate.cs`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/MvvmBaseClassesTemplate.cs` (infrastructure)
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/MvvmContractsTemplate.cs` (infrastructure)
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/XamlViewTemplate.tt` & `OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpViewTemplate.tt`
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/XamlStylesTemplate.tt`
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfViewModelTemplate.tt` & `OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpQueryParamsVmTemplate.tt`
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfBaseVmTemplate.tt` (base ViewModels & `IIsDirty`)
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfCommandTemplate.tt` & `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfBaseCommandTemplate.tt`
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfDialogServcTemplate.tt`
+  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpLookupServiceTemplate.tt`
 - Metadata compatibility stack:
   - `OzzCodeGen/CodeEngines/Metadata/MetadataCodeEngine.cs`
 - Project orchestration: see `OzzCodeGen/CodeGenProject.cs`.
-- Target platform enum: see `OzzCodeGen/_enums.cs` (`TargetDotNetPlatform`).
+- Shared enums: see `OzzCodeGen/enums.cs` (`TargetDotNetPlatform`, `FileGenerationMode`, `ViewFieldMode`, `FormColumnLayout`).
 - Data model serialization and helpers: see `OzzCodeGen/DataModel.cs`.
 - Model provider implementation (Empty): see `OzzCodeGen/Providers/EmptyModel.cs`.
 - Vocabulary loading/saving: see `OzzLocalization/Vocabularies.cs` and `OzzLocalization/Vocabulary.cs`.
@@ -306,7 +226,7 @@ Engines check `Project.TargetPlatform` to adapt generated code. For example, `Me
 
 ### Runtime Issues
 - **Project fails to load**: Check `.OzzGen` file is valid XML. Verify model provider paths are accessible.
-- **Model provider refresh fails**: For Empty, verify `Defaults/` folder exists.
+- **Model provider refresh fails**: For Empty, ensure `Defaults/` folder exists.
 - **Engine output not appearing**: Check `TargetFolder` is accessible. Verify engine template is selected. Review Output window logs.
 
-For deeper troubleshooting, see [`.github/copilot-instructions.md`](.github/copilot-instructions.md#troubleshooting).
+For deeper developer & AI documentation, see [`.github/copilot-instructions.md`](.github/copilot-instructions.md), [`.github/instructions/code-engine-development-guide.md`](.github/instructions/code-engine-development-guide.md), and [`GEMINI.md`](GEMINI.md).

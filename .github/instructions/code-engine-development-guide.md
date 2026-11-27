@@ -37,11 +37,12 @@ A new engine is not complete until all of the following are wired:
 1. Add an engine ID constant in `OzzCodeGen/CodeEngines/EngineTypes.cs`.
 2. Update `EngineTypes.GetInstance()` to return a new engine instance for that ID.
 3. Update `EngineTypes.OpenFile()` to load the engine settings file for that ID.
-4. Add a static `DefaultFileName` on the engine class.
-5. Implement a static `OpenFile(string fileName)` method on the engine class.
-6. Make sure the engine can be added to a project and reopened from a saved `.OzzGen` project.
+4. Add the engine ID in `OzzCodeGen.Wpf/MainWindow.xaml.cs` (`GetCodeEngines()`) so it appears in the Add Engine (`SelectEngine`) dialog.
+5. Add a static `DefaultFileName` on the engine class.
+6. Implement a static `OpenFile(string fileName)` method on the engine class.
+7. Make sure the engine can be added to a project and reopened from a saved `.OzzGen` project.
 
-If `GetInstance()` is wired but `OpenFile()` is not, project load will fail for saved projects.
+If `GetInstance()` is wired but `OpenFile()` is not, project load will fail for saved projects; if `MainWindow.GetCodeEngines()` is missed, users cannot add the engine from the UI.
 
 ## Engine Class Checklist
 A typical engine class should provide these members or equivalent behavior:
@@ -59,16 +60,26 @@ Most new engines should inherit from an existing base class when possible instea
 
 Available base classes:
 - `BaseModelClassCodeEngine` – for engines that generate C# model/metadata classes with property-level settings.
-- `BaseAppInfraCodeEngine` – for app-language engines (for example C#/TypeScript style generators) that need shared `InfrastructureFolder`/`TargetInfrastructureDirectory` behavior.
+- `BaseAppInfraCodeEngine` – for app-language engines (for example C#/TypeScript style generators) that need shared `InfrastructureFolder`/`TargetInfrastructureDirectory` behavior and lazy `ModelClassCodeEngine`/`QueryParamNamespaceName` access.
+- `BaseCsDbRepositoryEngine<T>` – for database repository engines (`OzzCodeGen/CodeEngines/CsDbRepository/`); inherits from `BaseAppInfraCodeEngine`.
 - `BaseMvvmCodeEngine` – for engines that generate MVVM views, ViewModels, and commands. Platform-agnostic; extend for WPF, MAUI, etc.
-- `BaseCodeEngine` – use directly only when no specialized base fits.
+- `BaseCodeEngine` – use directly only when no specialized base fits; already exposes lazy `SqliteStorageCodeEngine` and `TSqlStorageCodeEngine` references.
+
+Shared C# entity/property settings (`OzzCodeGen/CodeEngines/CSharp/`):
+- Derive entity/property settings from `BaseCSharpEntitySetting<T>` and `BaseCSharpPropertySetting` when targeting C# so nullable type naming and searchable/query-parameter helpers are reused instead of duplicated.
 
 Use `BaseAppInfraCodeEngine` when the engine generates shared app-layer infrastructure output. Avoid it for engines that do not generate app-layer infrastructure (for example `CSharpModelClassCodeEngine`, `ResxEngine`, and SQL script engines).
 
-For repository engines, build on the shared abstractions in `OzzCodeGen/CodeEngines/CsDbRepository/` rather than starting from scratch. `CSharpSqliteRepositoryEngine` derives from `BaseAppInfraCodeEngine` and uses `CsDbRepository` base classes as its foundation — study it before adding a new repository engine.
+For repository engines, build on the shared abstractions in `OzzCodeGen/CodeEngines/CsDbRepository/` rather than starting from scratch. `CSharpSqliteRepositoryEngine` derives from `BaseCsDbRepositoryEngine<SqliteRepositoryPropertySetting>` (which derives from `BaseAppInfraCodeEngine`) and uses `CsDbRepository` base classes as its foundation — study it before adding a new repository engine.
+
+Use `RaisePropertyChanged(nameof(PropertyName))` rather than raw string literals for `INotifyPropertyChanged` notifications.
 
 ## Serialization Checklist
 Project and engine settings are XML-serialized. Treat serialization as a first-class requirement.
+
+- Add `[XmlInclude(typeof(<YourEntitySetting>))]` on your concrete engine class so `BaseCodeEngine.EntitySettings` serializes and deserializes concrete entity-setting subclasses cleanly.
+- If property setters guard against side effects during XML deserialization via `IsLoadingFromFile`, reset `prop.IsLoadingFromFile = false` in `OpenFile()` after deserializing (see `CSharpModelClassCodeEngine.OpenFile()`, `CSharpSqliteRepositoryEngine.OpenFile()`, and `WpfMvvmCodeEngine.OpenFile()`).
+- Use `FileGenerationMode` (`OzzCodeGen/enums.cs`: `DoNotGenerate`, `SkipManuallyEdited`, `GenerateIfNotExists`, `GenerateAndOverwrite`) for per-artifact generation/overwrite settings.
 
 Persist only stable settings. Mark runtime-only or computed members with both attributes:
 - `[XmlIgnore]`
@@ -85,7 +96,7 @@ Typical persisted members:
 - feature toggles
 - namespace settings
 - folder names relative to the project
-- overwrite flags
+- overwrite/generation flags (`FileGenerationMode`)
 - per-entity and per-property settings
 
 After adding new persisted properties, verify save and reopen still round-trip correctly.
@@ -98,11 +109,15 @@ Use the existing pattern:
 - compute the absolute directory from `CodeGenProject.TargetSolutionDir`
 - render into `TargetDirectory`
 
-If the engine needs an additional output location, follow the same relative-folder pattern used by `ValidatorFolder` and `TargetValidatorDirectory` in `CSharpModelClassCodeEngine`.
+Common folder and namespace patterns to follow:
+- **App-infrastructure engines (`BaseAppInfraCodeEngine`):** `InfrastructureFolder`, `InfrastructureNamespaceName`, `BaseClassNamespaceName`, `TargetInfrastructureDirectory`, `HasDifferentFolderForContracts`, and `HasDifferentNamespaceForContracts`.
+- **Model-class engines (`CSharpModelClassCodeEngine`):** `ValidatorFolder`/`TargetValidatorDirectory`, `QueryParamFolder`/`TargetQueryParamDirectory`, and `ExtensionsFolder`/`TargetExtensionsDirectory`.
+- **MVVM engines (`BaseMvvmCodeEngine`):** `ViewFolder`, `ViewModelFolder`, `CommandFolder`, `LookupFolder`, `PutLookupInInfra`, `DesignTimeFolder`, `AppSettingsFolder`, `XamlResourcesFolder`, and `RepoContractNamespaceName` / `RepositoryNamespaceName`.
+- Use `FolderPathToNamespace()` (`OzzUtils`) when deriving namespaces from relative folder paths.
 
 For shared generated infrastructure (for example MVVM base classes/contracts), keep a separate relative folder setting (for example `InfrastructureFolder`) and document the intent clearly. This folder is intentionally platform-agnostic so the generated base/contracts can be reused by future engines (for example, MAUI) with minimal duplication.
 
-For repository engines, if contracts (interfaces) are generated separately from implementations, use a dedicated relative folder setting (for example `ContractsFolder`) and derive its namespace consistently. Keep folder/namespace resolution logic centralized — do not scatter it across templates, engine, and UI independently.
+For repository engines, if contracts (interfaces) are generated separately from implementations, use a dedicated relative folder setting (for example `InfrastructureFolder`) and derive its namespace consistently. Keep folder/namespace resolution logic centralized — do not scatter it across templates, engine, and UI independently.
 
 ## WPF UI Integration Checklist
 The host expects engines to expose a `UserControl` through `UiControl` and `GetUiControl()`.
@@ -125,7 +140,7 @@ Checklist:
 - Ensure removed entities or properties are cleaned up when `cleanRemovedItems` is enabled.
 - Rebind engine-owned collections and raise property change notifications where the UI depends on them.
 - If the engine exposes filtered views such as `Entities`, keep the UI-facing property separate from the persisted backing collection when needed.
-- If the engine depends on metadata from another engine (e.g., `CsSqliteRepository` reads table/key info from `SqliteScriptsEngine`), cache the reference with `[XmlIgnore]` and `[JsonIgnore]` and use `Project.GetCodeEngine()` to resolve it lazily.
+- Reuse built-in lazy cross-engine properties on `BaseCodeEngine` (`SqliteStorageCodeEngine`, `TSqlStorageCodeEngine`) and `BaseAppInfraCodeEngine` (`ModelClassCodeEngine`) instead of duplicating `Project.GetCodeEngine(...)` lookups. For other cross-engine dependencies (such as `BaseMvvmCodeEngine.ResxEngine`), cache the reference with `[XmlIgnore]` and `[JsonIgnore]` and resolve it lazily via `Project.GetCodeEngine()`.
 
 For model-class-style engines, study `BaseModelClassCodeEngine` before introducing new sync logic.
 For MVVM-style engines (views, ViewModels, commands), study `BaseMvvmCodeEngine` and `WpfMvvmCodeEngine` before introducing new sync logic.
@@ -135,8 +150,10 @@ If the engine generates files through templates:
 - Place templates in `CodeEngines/<EngineName>/Templates/`.
 - Reuse existing base template classes if possible.
 - Keep file naming logic inside the template or engine consistently.
-- If using T4, include both the `.tt` and generated companion files in `OzzCodeGen/OzzCodeGen.csproj`.
+- If using T4, include both the `.tt` and generated companion `.cs` files in `OzzCodeGen/OzzCodeGen.csproj`.
 - Match the existing `DependentUpon` pattern so files stay grouped in Solution Explorer.
+- Note that `.tt` files use `TextTemplatingFilePreprocessor` (Visual Studio design-time custom tool) and are **not** regenerated by `dotnet build`; keep shared logic in `*.part.cs` where practical and always regenerate via **Run Custom Tool** in Visual Studio after editing `.tt` files.
+- Follow existing extensibility conventions (`partial` generated types and `partial void` hooks such as `OnInitialized`, `OnLoaded`, `OnCreated`, `OnUpdated`, `OnAppendingWhere`, `OnReset`, `OnHasAnySearchCriteria`, `FillMockData`) so downstream projects can extend generated code safely.
 - Verify the generated file name returned by the template matches the engine output expectations.
 
 ## Project File Checklist
@@ -153,7 +170,7 @@ Not every new C# file requires explicit project updates, but T4-related addition
 ## Manual Verification Checklist
 Because automated tests are not present, complete this checklist manually:
 
-1. Build the solution.
+1. Build the solution (`dotnet build OzzCodeGen.sln -c Debug`).
 2. Open `OzzCodeGen.Wpf`.
 3. Create or open a project.
 4. Add the engine.
@@ -166,23 +183,27 @@ Because automated tests are not present, complete this checklist manually:
 11. Render output.
 12. Confirm files are written under the expected folder relative to `TargetSolutionDir`.
 13. If the engine uses extra folders or validators, verify those derived directories too.
-14. If the engine uses T4, run **Run Custom Tool** when needed and confirm generated companions are current.
+14. If the engine uses T4, run **Run Custom Tool** in Visual Studio when `.tt` files change and confirm generated companions are current.
 
 ## Recommended Implementation Order
 Use this order to reduce rework:
 
 1. Create the engine folder structure.
-2. Add the engine class skeleton.
-3. Register the engine in `EngineTypes.GetInstance()` and `EngineTypes.OpenFile()`.
-4. Add persisted settings and mark runtime-only members with ignore attributes.
+2. Add the engine class skeleton (with `[XmlInclude]`) and entity/property settings.
+3. Register the engine in `EngineTypes.GetInstance()`, `EngineTypes.OpenFile()`, and `MainWindow.GetCodeEngines()`.
+4. Add persisted settings and mark runtime-only members with `[XmlIgnore]` and `[JsonIgnore]`.
 5. Add the WPF UI control.
-6. Add template classes and file naming.
+6. Add template classes (`*.tt` + `*.part.cs`) and file naming.
 7. Update `OzzCodeGen.csproj` if T4 or generated companions are involved.
 8. Build.
 9. Run the WPF app and verify add, save, reopen, refresh, and render.
 
 ## Common Pitfalls
-- Adding an engine ID but forgetting `OpenFile()` wiring.
+- Adding an engine ID in `EngineTypes.cs` but forgetting `OpenFile()` wiring or `MainWindow.GetCodeEngines()`.
+- Forgetting `[XmlInclude(typeof(<YourEntitySetting>))]` on the engine class.
+- Forgetting to reset `prop.IsLoadingFromFile = false` in `OpenFile()`.
+- Leaving `SelectedTemplate` null/empty on a single-template engine (which keeps `CanRender` false and disables rendering in the UI).
+- Editing a `.tt` template without regenerating its `.cs` companion via **Run Custom Tool** in Visual Studio (`dotnet build` compiles the checked-in `.cs` file).
 - Persisting absolute paths instead of relative folders.
 - Forgetting `[XmlIgnore]` and `[JsonIgnore]` on `UserControl` or computed properties.
 - Introducing a UI control that is not cached when the engine expects selection state to persist.
@@ -193,7 +214,7 @@ Use this order to reduce rework:
 
 ## Short Pre-PR Checklist
 Before considering engine work done, confirm:
-- engine can be created
+- engine can be created and added from `SelectEngine`
 - engine can be saved
 - engine can be reopened
 - UI appears correctly
@@ -201,4 +222,5 @@ Before considering engine work done, confirm:
 - render works
 - output path is relative
 - serialization round-trips cleanly
+- T4 companions are regenerated if `.tt` changed
 - build succeeds
