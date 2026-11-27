@@ -3,25 +3,25 @@
 Use this guide to be productive quickly in this repo. Focus on the concrete patterns implemented here (WPF apps + pluggable code-generation engines + XML-serialized models), not generic advice.
 
 ## Big Picture
-- **Solution:** The repo contains a single solution [OzzCodeGen.sln](OzzCodeGen.sln) with both code generation tooling and vocabulary management.
-- **Apps:** WPF fronts in [OzzCodeGen.Wpf](OzzCodeGen.Wpf) and [OzzLocalization.Wpf](OzzLocalization.Wpf). The former loads/edits a `CodeGenProject`, selects `CodeEngines`, and generates artifacts; the latter manages vocabularies.
-- **Relationship:** OzzCodeGen is the code generator library with its UI in [OzzCodeGen.Wpf](OzzCodeGen.Wpf). [OzzLocalization](OzzLocalization) (and [OzzLocalization.Wpf](OzzLocalization.Wpf)) is used to create translated strings that OzzCodeGen consumes via its localization/resource engines.
-- **Core library:** [OzzCodeGen](OzzCodeGen) contains the domain model (`DataModel`, `EntityDefinition`, `BaseProperty`), provider abstractions (`IModelProvider`), and multiple code engines under [CodeEngines](OzzCodeGen/CodeEngines).
-- **Providers:** An interactive Empty provider lives in [OzzCodeGen/Providers](OzzCodeGen/Providers). Providers produce a `DataModel` from a source. The EF Database-First provider (`OzzCodeGen.Ef`) has been removed from the solution.
-- **Localization:** [OzzLocalization](OzzLocalization) handles XML vocabularies (see [Vocabularies.cs](OzzLocalization/Vocabularies.cs), [Vocabulary.cs](OzzLocalization/Vocabulary.cs)).
-- **OzzUtils:** Shared utilities library (e.g., common extensions, helpers such as `FolderPathToNamespace()`, `ToCamelCase()`, `Pluralize()`, and `SavableObject`) consumed by both code generation and localization projects.
+- **Solution:** The repo contains a single solution [OzzCodeGen.sln](OzzCodeGen.sln) with both code generation tooling and vocabulary management. All five projects live under `src/`.
+- **Apps:** WPF fronts in [OzzCodeGen.Wpf](src/OzzCodeGen.Wpf) and [OzzLocalization.Wpf](src/OzzLocalization.Wpf). The former loads/edits a `CodeGenProject`, selects `CodeEngines`, and generates artifacts; the latter manages vocabularies.
+- **Relationship:** OzzCodeGen is the code generator library with its UI in [OzzCodeGen.Wpf](src/OzzCodeGen.Wpf). [OzzLocalization](src/OzzLocalization) (and [OzzLocalization.Wpf](src/OzzLocalization.Wpf)) is used to create translated strings that OzzCodeGen consumes via its localization/resource engines.
+- **Core library:** [OzzCodeGen](src/OzzCodeGen) contains the domain model (`DataModel`, `EntityDefinition`, `BaseProperty`), provider abstractions (`IModelProvider`), and multiple code engines under [CodeEngines](src/OzzCodeGen/CodeEngines).
+- **Providers:** An interactive Empty provider lives in [src/OzzCodeGen/Providers](src/OzzCodeGen/Providers). Providers produce a `DataModel` from a source. The EF Database-First provider (`OzzCodeGen.Ef`) has been removed from the solution.
+- **Localization:** [OzzLocalization](src/OzzLocalization) handles XML vocabularies (see [Vocabularies.cs](src/OzzLocalization/Vocabularies.cs), [Vocabulary.cs](src/OzzLocalization/Vocabulary.cs)).
+- **OzzUtils:** Shared utilities library under [OzzUtils](src/OzzUtils) (e.g., common extensions, helpers such as `FolderPathToNamespace()`, `ToCamelCase()`, `Pluralize()`, and `SavableObject`) consumed by both code generation and localization projects.
 
 ## Architectural Patterns
 - **Project orchestration:** `CodeGenProject` is the central state holder; engines attach to it and react to changes.
-  - See [CodeGenProject.cs](OzzCodeGen/CodeGenProject.cs) for the `_codeEngines` list, `GetCodeEngine()`, and `SaveBoundFiles()`.
-  - `TargetFolder` is relative to the saved project file; resolved via `TargetSolutionDir` in [CodeGenProject.cs](OzzCodeGen/CodeGenProject.cs).
-- **Target platform & shared enums:** Shared enums live in [enums.cs](OzzCodeGen/enums.cs) (`FileGenerationMode`, `DefinitionType`, `FormColumnLayout`, `TargetDotNetPlatform`, `ViewFieldMode`). `CodeGenProject.TargetPlatform` uses `TargetDotNetPlatform`:
+  - See [CodeGenProject.cs](src/OzzCodeGen/CodeGenProject.cs) for the `_codeEngines` list, `GetCodeEngine()`, and `SaveBoundFiles()`.
+  - `TargetFolder` is relative to the saved project file; resolved via `TargetSolutionDir` in [CodeGenProject.cs](src/OzzCodeGen/CodeGenProject.cs).
+- **Target platform & shared enums:** Shared enums live in [enums.cs](src/OzzCodeGen/enums.cs) (`FileGenerationMode`, `DefinitionType`, `FormColumnLayout`, `TargetDotNetPlatform`, `ViewFieldMode`). `CodeGenProject.TargetPlatform` uses `TargetDotNetPlatform`:
   - `DotNetFramework` – classic .NET Framework output (default for backward compatibility).
   - `ModernDotNet` – modern .NET (.NET 6+) output, enabling nullable reference type annotations and other modern conventions.
   - Engines check `Project.TargetPlatform` to adapt generated code (e.g., `BaseCSharpEntitySetting<T>.GetTypeName(bool isNullable)` and `MetadataPropertySetting.GetTypeName()`).
-  - The WPF UI exposes this via a `ComboBox` bound to `{StaticResource TargetPlatformValues}` in [MainWindow.xaml](OzzCodeGen.Wpf/MainWindow.xaml).
-- **Data model:** `DataModel` is an `ObservableCollection<EntityDefinition>` with move/reorder helpers and XML (de)serialization (see [DataModel.cs](OzzCodeGen/DataModel.cs)).
-- **Pluggable engines:** Engine IDs are centralized in [EngineTypes.cs](OzzCodeGen/CodeEngines/EngineTypes.cs); the WPF UI binds to these IDs and injects engine-specific UIs.
+  - The WPF UI exposes this via a `ComboBox` bound to `{StaticResource TargetPlatformValues}` in [MainWindow.xaml](src/OzzCodeGen.Wpf/MainWindow.xaml).
+- **Data model:** `DataModel` is an `ObservableCollection<EntityDefinition>` with move/reorder helpers and XML (de)serialization (see [DataModel.cs](src/OzzCodeGen/DataModel.cs)).
+- **Pluggable engines:** Engine IDs are centralized in [EngineTypes.cs](src/OzzCodeGen/CodeEngines/EngineTypes.cs); the WPF UI binds to these IDs and injects engine-specific UIs.
   - Active IDs: `CS_Model_Class_Generator`, `CS_Sqlite_Repository_Generator`, `Wpf_Mvvm_View_ViewModel_Generator`, `Metadata_Class_Generator`, `AspNetMvc_Controller_View_Generator`, `T-Sql_Scripts_Generator`, `Sqlite_Scripts_Generator`, `Localization_Resource_Generator`, `EF_Technical_Document`.
   - `CsModelClass` (`CSharpModelClassCodeEngine`) is the primary C# model-class path; it generates entity classes (`CSharpModelClassTemplate.tt` with `Cloning` and `OnInitilazed` partial hooks), optional DTOs, `ModelValidator` (`CSharpValidatorTemplate.tt`), `EnumExtension` + `EnumValueItem<T>` (`EnumExtensionTemplate.tt`, controlled by `GenerateEnumExtension`, `ExtensionsFolder`/`TargetExtensionsDirectory`, `ExtensionsNamespaceName`, including `DisplayAttribute.Order` sorting via `GetDisplayOrder`/`GetOrderedValues<T>`), and `QueryParameters` (`QueryParametersTemplate.tt`, with `long TotalCount`, localized `PageInfo`/`RecordsInfo`, separate `IsActive` handling, and per-entity derived classes controlled by `GenerateQueryParam`).
   - `WpfMvvmCodeEngine` (extending `BaseMvvmCodeEngine`) generates WPF Create, Edit, **Detail** (read-only), and **Collection (`{Name}ListVM`)** Views (`XamlViewTemplate.tt`, `CSharpViewTemplate.tt`) and ViewModels (`WpfViewModelTemplate.tt`, `WpfBaseVmTemplate.tt` including `IIsDirty.HasErrors`, `CSharpQueryParamsVmTemplate.tt` with `partial void OnReset()`), Commands (`WpfBaseCommandTemplate.tt`, `WpfCommandTemplate.tt` for Create/Edit/Delete/Detail + `PageCommand` Load/PrevPage/NextPage), Dialog Service (`WpfDialogServcTemplate.tt` -> `IWindowDialogService`/`WindowDialogService`), Lookup Services (`CSharpLookupServiceTemplate.tt` for Interface, DesignTime mock with `FillMockData` hook, and RunTime), and reusable styles (`XamlStylesTemplate.tt` in `XamlResourcesFolder`).
@@ -33,50 +33,50 @@ Use this guide to be productive quickly in this repo. Focus on the concrete patt
   - Storage engine/index generation supports composite indexes through `StorageColumnSetting.CompositeIndexColumns`, `StorageColumnSetting.IsInteger`/`IsText`, and `StorageEntitySetting.GetForeignTables()` (which replaced the `ForeignTables` property); keep parsing/matching logic centralized and preserve original model column casing when generating SQL.
   - Prefer engine-specific entity/property settings instead of generic `EntitySetting` and `PropertySetting` types.
   - Removed engines (return `null` in `GetInstance()`, throw `NotImplementedException` on `OpenFile()`): `EF_DatabaseFirst_DataLayer`, `ObjectiveC_Code_Generator`, `Android_Code_Generator`.
-  - The WPF app injects `Project.CurrentCodeEngine.UiControl` into the layout (see `SetTargetProjectUI()` in [MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs)).
+  - The WPF app injects `Project.CurrentCodeEngine.UiControl` into the layout (see `SetTargetProjectUI()` in [MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs)).
 - **Base class centralization:**
   - `BaseCodeEngine` centralizes lazy cross-engine access to `SqliteStorageCodeEngine` and `TSqlStorageCodeEngine`.
   - `BaseAppInfraCodeEngine` centralizes `InfrastructureFolder`, `InfrastructureNamespaceName`, `BaseClassNamespaceName`, `TargetInfrastructureDirectory`, `HasDifferentFolderForContracts`, `HasDifferentNamespaceForContracts`, `ModelClassCodeEngine`, and `QueryParamNamespaceName`. Use it for app-layer engines that generate shared infrastructure; avoid it for engines that do not (e.g., `CSharpModelClassCodeEngine`, `ResxEngine`, SQL script engines).
   - `BaseCSharpEntitySetting<T>` centralizes nullable type resolution (`GetTypeName`), `ModelClassEntitySetting`, `GenerateQueryParam`, `HasSearchableProperties`, `SearchableProperties`, `SearchableNonRangeProperties`, `SearchableRangeProperties`, and `SearchableSimpleProperties`.
-  - `BaseCsDbRepositoryEngine<T>` (`OzzCodeGen/CodeEngines/CsDbRepository/`) centralizes repository base class/metadata repository naming and filtered `Entities` behavior; `CSharpSqliteRepositoryEngine` builds on these abstractions. Repository contracts (interfaces) can be generated into a separate folder and namespace from the implementations; keep folder/namespace resolution centralized and consistent across engine settings, templates, and UI.
-  - `BaseMvvmCodeEngine`, `BaseMvvmEntitySetting<T>`, `BaseMvvmPropertySetting`, and `IMvvmEntitySetting` (`OzzCodeGen/CodeEngines/Mvvm/`) hold platform-agnostic MVVM settings (`ViewFolder`, `ViewModelFolder`, `CommandFolder`, `LookupFolder`, `PutLookupInInfra`, `DesignTimeFolder`, `AppSettingsFolder`, `XamlResourcesFolder`, `ServicesFolder`, `RepoContractNamespaceName`, `RepositoryNamespaceName`, `LocalizationAssemblyName`, `LocalizationNamespaceName`, `UseLocalizedResx`). `WpfMvvmCodeEngine` (`OzzCodeGen/CodeEngines/WpfMvvm/`) extends them with WPF-specific templates and UI.
-- **Model providers:** Implement `IModelProvider` ([IModelProvider.cs](OzzCodeGen/Providers/IModelProvider.cs)), returning/refreshing a `DataModel`.
-  - Empty provider discovers `.OzzGen` templates under `Defaults/` and opens an interactive dialog (see [EmptyModel.cs](OzzCodeGen/Providers/EmptyModel.cs)).
-- **Templates & T4:** Engine templates are `.tt`-backed with `*.part.cs` companions; [OzzCodeGen.csproj](OzzCodeGen/OzzCodeGen.csproj) wires `DependentUpon` to keep generated `.cs` files grouped under their `.tt` files.
-  - C# model-class templates live under `CodeEngines/CsModelClass/Templates/` and share behavior via `BaseCSharpModelClassTemplate` + engine/settings base classes.
+  - `BaseCsDbRepositoryEngine<T>` (`src/OzzCodeGen/CodeEngines/CsDbRepository/`) centralizes repository base class/metadata repository naming and filtered `Entities` behavior; `CSharpSqliteRepositoryEngine` builds on these abstractions. Repository contracts (interfaces) can be generated into a separate folder and namespace from the implementations; keep folder/namespace resolution centralized and consistent across engine settings, templates, and UI.
+  - `BaseMvvmCodeEngine`, `BaseMvvmEntitySetting<T>`, `BaseMvvmPropertySetting`, and `IMvvmEntitySetting` (`src/OzzCodeGen/CodeEngines/Mvvm/`) hold platform-agnostic MVVM settings (`ViewFolder`, `ViewModelFolder`, `CommandFolder`, `LookupFolder`, `PutLookupInInfra`, `DesignTimeFolder`, `AppSettingsFolder`, `XamlResourcesFolder`, `ServicesFolder`, `RepoContractNamespaceName`, `RepositoryNamespaceName`, `LocalizationAssemblyName`, `LocalizationNamespaceName`, `UseLocalizedResx`). `WpfMvvmCodeEngine` (`src/OzzCodeGen/CodeEngines/WpfMvvm/`) extends them with WPF-specific templates and UI.
+- **Model providers:** Implement `IModelProvider` ([IModelProvider.cs](src/OzzCodeGen/Providers/IModelProvider.cs)), returning/refreshing a `DataModel`.
+  - Empty provider discovers `.OzzGen` templates under `Defaults/` and opens an interactive dialog (see [EmptyModel.cs](src/OzzCodeGen/Providers/EmptyModel.cs)).
+- **Templates & T4:** Engine templates are `.tt`-backed with `*.part.cs` companions; [OzzCodeGen.csproj](src/OzzCodeGen/OzzCodeGen.csproj) wires `DependentUpon` to keep generated `.cs` files grouped under their `.tt` files.
+  - C# model-class templates live under `src/OzzCodeGen/CodeEngines/CsModelClass/Templates/` and share behavior via `BaseCSharpModelClassTemplate` + engine/settings base classes.
   - Keep `QueryParameters` generation support aligned between model-class templates (`QueryParametersTemplate.tt` + `.part.cs`), engine settings, and the model-class WPF UI toggles/namespace-folder configuration; support both base and derived per-entity outputs and use `IsSearchParameter` to control inclusion in generated filtering logic.
-  - SQLite repository templates under `CodeEngines/CsSqliteRepository/Templates/` build on shared `CsDbRepository` base helpers; prefer shared helper logic in `BaseCSharpSqliteRepositoryTemplate.tt` + `BaseCSharpSqliteRepositoryTemplate.part.cs`, including reusable parameter-writing helpers, `SqliteExtensions`-based nullable/scaled decimal parameter handling, custom/safe value-expression support, type-check helpers, foreign-key navigation helpers, modularized method-generation helpers, timestamp-column handling, consistent partial-hook generation (`OnInitialized`/`OnLoaded`/`OnCreated`/`OnUpdated`/`OnAppendingWhere`), and focused per-template rendering logic.
-  - Storage templates under `CodeEngines/Storage/Templates/` should keep index generation logic modular and consistent across T-SQL and SQLite outputs, including composite-index support and correct case-insensitive ` Desc` suffix handling for descending index columns.
+  - SQLite repository templates under `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/` build on shared `CsDbRepository` base helpers; prefer shared helper logic in `BaseCSharpSqliteRepositoryTemplate.tt` + `BaseCSharpSqliteRepositoryTemplate.part.cs`, including reusable parameter-writing helpers, `SqliteExtensions`-based nullable/scaled decimal parameter handling, custom/safe value-expression support, type-check helpers, foreign-key navigation helpers, modularized method-generation helpers, timestamp-column handling, consistent partial-hook generation (`OnInitialized`/`OnLoaded`/`OnCreated`/`OnUpdated`/`OnAppendingWhere`), and focused per-template rendering logic.
+  - Storage templates under `src/OzzCodeGen/CodeEngines/Storage/Templates/` should keep index generation logic modular and consistent across T-SQL and SQLite outputs, including composite-index support and correct case-insensitive ` Desc` suffix handling for descending index columns.
 
 ## Developer Workflows
 - **Build:** Uses .NET 10 SDK.
   - Restore and build from any terminal:
     - `dotnet restore OzzCodeGen.sln`
     - `dotnet build OzzCodeGen.sln -c Debug`
-  - WPF startup projects: set [OzzCodeGen.Wpf](OzzCodeGen.Wpf) or [OzzLocalization.Wpf](OzzLocalization.Wpf) as Startup.
-- **Run (CodeGen):** Launch `OzzCodeGen.Wpf`. Create/open a project (`*.OzzGen`), pick the Empty Model Provider, then add one or more Engines. Use the Refresh button (`btnRefresh_Click`) to sync the model (see [MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs)).
-- **Run (Localization):** Launch `OzzLocalization.Wpf` and edit `vocabulary.??.xml` files (default `notr`). See [Vocabularies.cs](OzzLocalization/Vocabularies.cs) for naming and `OpenVocabularies()`.
-- **Generated outputs:** Engines persist their own settings/files next to the project and write artifacts under `CodeGenProject.TargetFolder` (default `..\Generated Codes`, resolved via `TargetSolutionDir` in [CodeGenProject.cs](OzzCodeGen/CodeGenProject.cs)).
+  - WPF startup projects: set [OzzCodeGen.Wpf](src/OzzCodeGen.Wpf) or [OzzLocalization.Wpf](src/OzzLocalization.Wpf) as Startup.
+- **Run (CodeGen):** Launch `OzzCodeGen.Wpf`. Create/open a project (`*.OzzGen`), pick the Empty Model Provider, then add one or more Engines. Use the Refresh button (`btnRefresh_Click`) to sync the model (see [MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs)).
+- **Run (Localization):** Launch `OzzLocalization.Wpf` and edit `vocabulary.??.xml` files (default `notr`). See [Vocabularies.cs](src/OzzLocalization/Vocabularies.cs) for naming and `OpenVocabularies()`.
+- **Generated outputs:** Engines persist their own settings/files next to the project and write artifacts under `CodeGenProject.TargetFolder` (default `..\Generated Codes`, resolved via `TargetSolutionDir` in [CodeGenProject.cs](src/OzzCodeGen/CodeGenProject.cs)).
 
 ### T4 Templates
-- `.tt` files use `TextTemplatingFilePreprocessor` in [OzzCodeGen.csproj](OzzCodeGen/OzzCodeGen.csproj), which is a **Visual Studio design-time custom tool** (**not** automatically executed by `dotnet build`).
+- `.tt` files use `TextTemplatingFilePreprocessor` in [OzzCodeGen.csproj](src/OzzCodeGen/OzzCodeGen.csproj), which is a **Visual Studio design-time custom tool** (**not** automatically executed by `dotnet build`).
 - `dotnet build` compiles the checked-in generated `.cs` companions alongside `*.part.cs`. Whenever a `.tt` file is edited, regenerate its `.cs` companion in Visual Studio (right-click `.tt` file → **Run Custom Tool**).
 - Keep reusable logic in `*.part.cs` and base template classes where practical so changes don't unnecessarily require T4 regeneration.
-- `MainWindow.DefaultTitle` in [MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs) displays the executing assembly version (`Assembly.GetExecutingAssembly().GetName().Version`).
+- `MainWindow.DefaultTitle` in [MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs) displays the executing assembly version (`Assembly.GetExecutingAssembly().GetName().Version`).
 
 ### Quick Start (Localization → ResxEngine)
-- Build the solution, then create `vocabulary.notr.xml` in a folder alongside your `.OzzGen` project file (use [OzzLocalization.Wpf](OzzLocalization.Wpf)).
-- In [OzzCodeGen.Wpf](OzzCodeGen.Wpf): create a project, add `Localization_Resource_Generator`, and save the project to establish `TargetSolutionDir`.
+- Build the solution, then create `vocabulary.notr.xml` in a folder alongside your `.OzzGen` project file (use [OzzLocalization.Wpf](src/OzzLocalization.Wpf)).
+- In [OzzCodeGen.Wpf](src/OzzCodeGen.Wpf): create a project, add `Localization_Resource_Generator`, and save the project to establish `TargetSolutionDir`.
 - In the engine UI: set `TargetFolder` (default `$"{Project.TargetFolder}\\{Project.Name}.i18n"`) and `VocabularyFolder` relative to the project file.
 - `SingleResx` combined output uses `SingleResxFilename` with default value `LocalizedStrings`.
-- Choose `SingleResx` for combined resources or per-entity; render to generate `.resx` under `TargetSolutionDir/TargetFolder` (see `ResxEngine.cs`).
+- Choose `SingleResx` for combined resources or per-entity; render to generate `.resx` under `TargetSolutionDir/TargetFolder` (see `src/OzzCodeGen/CodeEngines/Localization/ResxEngine.cs`).
 
 ## Engine Lifecycle
 - **Instantiation:** `EngineTypes.GetInstance()` creates an engine from its ID; engines store settings in XML files next to the project.
 - **Refresh:** When the data model changes, `RefreshFromProject()` is called on each active engine to sync state from the `CodeGenProject`.
 - **Template rendering:** Engines expose template selection and rendering via their UI control (`UiControl`). Templates execute with access to the current `DataModel` and engine settings.
 - **Output generation:** Rendered output is written to `CodeGenProject.TargetFolder`. Engines control file naming, encoding, and organization.
-- **Settings persistence:** Engine state (UI selections, paths, flags) is saved via `SaveToFile()` when the project is saved (see `SaveBoundFiles()` in [CodeGenProject.cs](OzzCodeGen/CodeGenProject.cs)).
+- **Settings persistence:** Engine state (UI selections, paths, flags) is saved via `SaveToFile()` when the project is saved (see `SaveBoundFiles()` in [CodeGenProject.cs](src/OzzCodeGen/CodeGenProject.cs)).
 
 ## XML Serialization Patterns
 - **Serialization attributes:** Domain classes (`DataModel`, `EntityDefinition`, `BaseProperty`, `Vocabulary`) use `[XmlRoot]`, `[XmlElement]`, `[XmlAttribute]` for controlled serialization, and concrete engines use `[XmlInclude(typeof(<EntitySetting>))]` for polymorphic `EntitySettings`.
@@ -85,11 +85,11 @@ Use this guide to be productive quickly in this repo. Focus on the concrete patt
 - **Round-trip:** Ensure read/write cycles preserve data. Test by saving, closing, and reopening a project to verify no loss.
 
 ## Conventions & Integration Points
-- **Engine ID-first design:** UI and persistence use engine IDs; adding an engine requires updating `EngineTypes.GetInstance()`, `EngineTypes.OpenFile()` ([EngineTypes.cs](OzzCodeGen/CodeEngines/EngineTypes.cs)), and `GetCodeEngines()` ([MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs)) so it appears in the Add Engine dialog.
-- **Engine UI contract:** Engines expose a WPF `UserControl` via `UiControl` and an optional settings dialog via `GetSettingsDlgUI()`; the host injects the control (see `SetTargetProjectUI()` in [MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs)).
+- **Engine ID-first design:** UI and persistence use engine IDs; adding an engine requires updating `EngineTypes.GetInstance()`, `EngineTypes.OpenFile()` ([EngineTypes.cs](src/OzzCodeGen/CodeEngines/EngineTypes.cs)), and `GetCodeEngines()` ([MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs)) so it appears in the Add Engine dialog.
+- **Engine UI contract:** Engines expose a WPF `UserControl` via `UiControl` and an optional settings dialog via `GetSettingsDlgUI()`; the host injects the control (see `SetTargetProjectUI()` in [MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs)).
 - **Provider UX:** `EmptyModel` uses a WinForms dialog; sets `CodeGenProject.ModelProvider` and feeds `DataModel` back to the project.
-- **Serialization:** Project, data model, and vocabularies use XML serializers. Saving a project triggers engine-bound file saves (see `SaveBoundFiles()` in [CodeGenProject.cs](OzzCodeGen/CodeGenProject.cs)).
-- **Defaults discovery:** The empty provider scans `Defaults/` recursively for `.OzzGen` files; the WPF app prompts for the folder if missing (see `GetDefaultsFolder()` in [MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs) and [EmptyModel.cs](OzzCodeGen/Providers/EmptyModel.cs)).
+- **Serialization:** Project, data model, and vocabularies use XML serializers. Saving a project triggers engine-bound file saves (see `SaveBoundFiles()` in [CodeGenProject.cs](src/OzzCodeGen/CodeGenProject.cs)).
+- **Defaults discovery:** The empty provider scans `Defaults/` recursively for `.OzzGen` files; the WPF app prompts for the folder if missing (see `GetDefaultsFolder()` in [MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs) and [EmptyModel.cs](src/OzzCodeGen/Providers/EmptyModel.cs)).
 
 ## Naming Conventions
 - **Base class naming:** Prefix base classes with 'Base' (e.g., `BaseModelClassPropertySetting`, `BaseModelClassCodeEngine`) to group related base classes together in Solution Explorer for improved readability.
@@ -106,7 +106,7 @@ Use this guide to be productive quickly in this repo. Focus on the concrete patt
 - **Path and Directory usage:** Use 'Directory' mostly for full target directory paths and 'Path' for full file paths; keep property name as `XamlResourcesFolder`.
 
 ## File Generation Mode
-- Use `FileGenerationMode` (defined in [enums.cs](OzzCodeGen/enums.cs)) across code engines for consistent file generation/overwrite behavior:
+- Use `FileGenerationMode` (defined in [enums.cs](src/OzzCodeGen/enums.cs)) across code engines for consistent file generation/overwrite behavior:
   - `DoNotGenerate = 0`
   - `SkipManuallyEdited = 1`
   - `GenerateIfNotExists = 2`
@@ -114,7 +114,7 @@ Use this guide to be productive quickly in this repo. Focus on the concrete patt
 
 ## Extending This Repo
 - **Add a model provider:** Implement `IModelProvider`, wire UI selection, and set `CodeGenProject.ModelProvider`. Provide `SelectSource()` for source picking and `RefreshDataModel()` for schema sync.
-- **Add a code engine:** Create a `BaseCodeEngine` subclass with `EngineId`, `ProjectTypeName`, `CreateEntitySetting()`, `DefaultFileName`, `OpenFile()`, `RefreshFromProject()`, `GetTemplateList()`, and a `UiControl` user control under `CodeEngines/<Engine>/UI`. Register in [EngineTypes.cs](OzzCodeGen/CodeEngines/EngineTypes.cs) and `GetCodeEngines()` in [MainWindow.xaml.cs](OzzCodeGen.Wpf/MainWindow.xaml.cs). If the engine needs shared app-layer infrastructure output behavior, derive from `BaseAppInfraCodeEngine` instead of directly from `BaseCodeEngine`.
+- **Add a code engine:** Create a `BaseCodeEngine` subclass with `EngineId`, `ProjectTypeName`, `CreateEntitySetting()`, `DefaultFileName`, `OpenFile()`, `RefreshFromProject()`, `GetTemplateList()`, and a `UiControl` user control under `src/OzzCodeGen/CodeEngines/<Engine>/UI`. Register in [EngineTypes.cs](src/OzzCodeGen/CodeEngines/EngineTypes.cs) and `GetCodeEngines()` in [MainWindow.xaml.cs](src/OzzCodeGen.Wpf/MainWindow.xaml.cs). If the engine needs shared app-layer infrastructure output behavior, derive from `BaseAppInfraCodeEngine` instead of directly from `BaseCodeEngine`.
 
 ### Code Engine Essentials
 - When adding or substantially modifying a code engine, follow `.github/instructions/code-engine-development-guide.md`.
@@ -126,7 +126,7 @@ Use this guide to be productive quickly in this repo. Focus on the concrete patt
 - Keep output paths relative to `CodeGenProject.TargetSolutionDir` by using `TargetFolder`/`TargetDirectory` patterns instead of absolute persisted paths.
 - For app-language engines that generate shared base/contracts infrastructure, prefer `BaseAppInfraCodeEngine` so `InfrastructureFolder`/`TargetInfrastructureDirectory` behavior stays centralized and consistent.
 - For repository engines, build on `CsDbRepository` base classes (`BaseCsDbRepositoryEngine<T>`, `BaseCsDbRepositoryEntitySetting<T>`, `BaseCsDbRepositoryPropertySetting`) and keep contract (interface) generation configurable with separate folder/namespace settings.
-- If the engine uses T4 templates, include the `.tt` and generated companions in `OzzCodeGen.csproj` with the same `DependentUpon` pattern used by existing engines, and regenerate `.cs` companions via **Run Custom Tool** in Visual Studio after editing `.tt` files.
+- If the engine uses T4 templates, include the `.tt` and generated companions in `src/OzzCodeGen/OzzCodeGen.csproj` with the same `DependentUpon` pattern used by existing engines, and regenerate `.cs` companions via **Run Custom Tool** in Visual Studio after editing `.tt` files.
 - For SQLite repository generation, build on `BaseCSharpSqliteRepositoryTemplate` + `CsDbRepository` helpers, centralize parameter/mapping helpers via `SqliteExtensions` (including nullable enum and scaled decimal handling), keep `AppendWhere` + `OnAppendingWhere` shared between SELECT and COUNT queries, and support `CanDeleteAsync`, `AnyByForeignKey`, and autoload navigation guards consistently.
 - For storage DDL generation, keep index generation helpers centralized and ensure both MSSQL and SQLite templates support composite-index fields consistently.
 
@@ -158,7 +158,7 @@ Use this guide to be productive quickly in this repo. Focus on the concrete patt
   - `OzzLocalization` and `OzzLocalization.Wpf` are expected to change infrequently and should normally advance with small monotonic patch increments (for example `2.1.6` -> `2.1.7` -> `2.1.8`) unless there is a real feature-driven or breaking-change reason to change minor or major versions.
 - `AspNetMvc` templates have been updated for Bootstrap 5 compatibility, but not all templates have been fully checked yet.
 - Existing template code should remain compatible with Font Awesome 4.7.0 until a later modernization pass.
-- `OzzCodeGen.Wpf` UI icons use Bootstrap path resources declared in `OzzCodeGen/Resources/BootstrapIcons.xaml` (in the `OzzCodeGen` library project). Icon pack: **Bootstrap Icons v1.13.1** (source: https://icons.getbootstrap.com, license: MIT).
+- `OzzCodeGen.Wpf` UI icons use Bootstrap path resources declared in `src/OzzCodeGen/Resources/BootstrapIcons.xaml` (in the `OzzCodeGen` library project). Icon pack: **Bootstrap Icons v1.13.1** (source: https://icons.getbootstrap.com, license: MIT).
 
 ## Code Engine Development Guide
 For detailed checklists and guidelines on developing code engines, refer to `.github/instructions/code-engine-development-guide.md`. Keep essential stable rules in this document for quick reference.

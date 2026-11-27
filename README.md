@@ -34,7 +34,7 @@ See [`CHANGELOG.md`](CHANGELOG.md) for the full release history (including `2.3.
 - Source: https://icons.getbootstrap.com
 - Repository: https://github.com/twbs/icons
 - License: **MIT**
-- Geometry resources are stored in `OzzCodeGen/Resources/BootstrapIcons.xaml`.
+- Geometry resources are stored in `src/OzzCodeGen/Resources/BootstrapIcons.xaml`.
 
 ## Prerequisites
 - **.NET 10 SDK** – Download from [dotnet.microsoft.com](https://dotnet.microsoft.com/download/dotnet/10.0)
@@ -44,23 +44,26 @@ See [`CHANGELOG.md`](CHANGELOG.md) for the full release history (including `2.3.
 ## Components
 
 ```
-OzzUtils (Shared Utilities)
-    ↓
-OzzLocalization ←→ OzzLocalization.Wpf
-    ↓
-OzzCodeGen ←→ OzzCodeGen.Wpf
+src/
+├── OzzUtils (Shared Utilities)
+│       ↓
+├── OzzLocalization ←→ OzzLocalization.Wpf
+│       ↓
+└── OzzCodeGen ←→ OzzCodeGen.Wpf
     ├── CodeEngines (Pluggable generators)
     └── Providers (Empty)
 ```
 
-- **OzzUtils**: Shared utilities library (extensions, helpers) consumed by code generation and localization projects.
-- **OzzCodeGen**: Core library with domain model (`DataModel`, `EntityDefinition`, `BaseProperty`), provider abstractions (`IModelProvider`), and multiple code engines under `OzzCodeGen/CodeEngines`.
-- **OzzCodeGen.Wpf**: WPF application for creating/opening a `CodeGenProject`, selecting a Model Provider, adding Code Engines, and generating artifacts.
-- **OzzLocalization**: Library that manages XML vocabularies (see `OzzLocalization/Vocabularies.cs`, `OzzLocalization/Vocabulary.cs`). Provides `vocabulary.??.xml` files consumed by resource-related engines.
-- **OzzLocalization.Wpf**: WPF application for editing and organizing vocabularies used by OzzCodeGen.
+All five projects live under `src/`:
+
+- **OzzUtils** (`src/OzzUtils`): Shared utilities library (extensions, helpers) consumed by code generation and localization projects.
+- **OzzCodeGen** (`src/OzzCodeGen`): Core library with domain model (`DataModel`, `EntityDefinition`, `BaseProperty`), provider abstractions (`IModelProvider`), and multiple code engines under `src/OzzCodeGen/CodeEngines`.
+- **OzzCodeGen.Wpf** (`src/OzzCodeGen.Wpf`): WPF application for creating/opening a `CodeGenProject`, selecting a Model Provider, adding Code Engines, and generating artifacts.
+- **OzzLocalization** (`src/OzzLocalization`): Library that manages XML vocabularies (see `src/OzzLocalization/Vocabularies.cs`, `src/OzzLocalization/Vocabulary.cs`). Provides `vocabulary.??.xml` files consumed by resource-related engines.
+- **OzzLocalization.Wpf** (`src/OzzLocalization.Wpf`): WPF application for editing and organizing vocabularies used by OzzCodeGen.
 
 ## Solutions
-- **OzzCodeGen.sln**: Complete tooling solution containing code generation and vocabulary management (all projects listed above).
+- **OzzCodeGen.sln**: Complete tooling solution containing code generation and vocabulary management (all projects listed above under `src/`).
 
 ## Build
 Use .NET 10 SDK. `OzzCodeGen` and `OzzCodeGen.Wpf` target `net10.0-windows10.0.19041.0`; `OzzLocalization`, `OzzLocalization.Wpf`, and `OzzUtils` target `net10.0-windows`.
@@ -88,7 +91,7 @@ Use .NET 10 SDK. `OzzCodeGen` and `OzzCodeGen.Wpf` target `net10.0-windows10.0.1
 5. Press **F5** to run or **Ctrl+F5** to run without debugging
 
 ### Adding a Custom Engine
-1. Create a new folder under `OzzCodeGen/CodeEngines/<YourEngineName>/`.
+1. Create a new folder under `src/OzzCodeGen/CodeEngines/<YourEngineName>/`.
 2. Create an engine class deriving from the appropriate base (`BaseAppInfraCodeEngine`, `BaseModelClassCodeEngine`, `BaseCsDbRepositoryEngine<T>`, `BaseMvvmCodeEngine`, or `BaseCodeEngine`) with:
    - `[XmlInclude(typeof(<YourEntitySetting>))]` for polymorphic XML serialization
    - `EngineId` property (unique identifier)
@@ -99,19 +102,19 @@ Use .NET 10 SDK. `OzzCodeGen` and `OzzCodeGen.Wpf` target `net10.0-windows10.0.1
    - `GetTemplateList()` for explicit template selection
    - `UiControl` property exposing a WPF `UserControl` for UI
 3. Prefer engine-specific entity and property settings instead of generic `EntitySetting` and `PropertySetting` types.
-4. Add UI folder: `OzzCodeGen/CodeEngines/<YourEngineName>/UI/` with your control.
-5. Register the engine in `OzzCodeGen/CodeEngines/EngineTypes.cs` (`GetInstance()` and `OpenFile()`) and `OzzCodeGen.Wpf/MainWindow.xaml.cs` (`GetCodeEngines()`) so it appears in the Add Engine (`SelectEngine`) dialog.
-6. For templates, use the `.tt` (T4 template) + `*.part.cs` pattern and wire `DependentUpon` in `OzzCodeGen/OzzCodeGen.csproj`. In-progress template scaffolds are acceptable while the engine contract is still being shaped.
+4. Add UI folder: `src/OzzCodeGen/CodeEngines/<YourEngineName>/UI/` with your control.
+5. Register the engine in `src/OzzCodeGen/CodeEngines/EngineTypes.cs` (`GetInstance()` and `OpenFile()`) and `src/OzzCodeGen.Wpf/MainWindow.xaml.cs` (`GetCodeEngines()`) so it appears in the Add Engine (`SelectEngine`) dialog.
+6. For templates, use the `.tt` (T4 template) + `*.part.cs` pattern and wire `DependentUpon` in `src/OzzCodeGen/OzzCodeGen.csproj`. In-progress template scaffolds are acceptable while the engine contract is still being shaped.
 
 ### Adding a Custom Model Provider
-1. Implement `IModelProvider` interface (see `OzzCodeGen/Providers/IModelProvider.cs`)
+1. Implement `IModelProvider` interface (see `src/OzzCodeGen/Providers/IModelProvider.cs`)
 2. Implement `SelectSource()` for source selection UI
 3. Implement `RefreshDataModel()` to return/update a `DataModel`
-4. Wire provider selection in `OzzCodeGen.Wpf/MainWindow.xaml.cs` or provider dialog
+4. Wire provider selection in `src/OzzCodeGen.Wpf/MainWindow.xaml.cs` or provider dialog
 
 ### Template Development
 - Templates are `.tt` (T4) files using `TextTemplatingFilePreprocessor` with accompanying `*.part.cs` files and checked-in `.cs` companions.
-- Example: `OzzCodeGen/CodeEngines/Localization/Templates/LocalizationResx.tt` + `OzzCodeGen/CodeEngines/Localization/Templates/LocalizationResx.part.cs`
+- Example: `src/OzzCodeGen/CodeEngines/Localization/Templates/LocalizationResx.tt` + `src/OzzCodeGen/CodeEngines/Localization/Templates/LocalizationResx.part.cs`
 - **Important:** `dotnet build` compiles the checked-in `.cs` companions and does **not** automatically re-run T4 preprocessing. After editing any `.tt` file, regenerate its `.cs` companion in Visual Studio: right-click the `.tt` file → **Run Custom Tool**.
 
 ## Quick Start
@@ -128,7 +131,7 @@ Use .NET 10 SDK. `OzzCodeGen` and `OzzCodeGen.Wpf` target `net10.0-windows10.0.1
 	- Click Render to generate `.resx` files under `TargetSolutionDir/TargetFolder`.
 
 ## Localization Flow Example (ResxEngine)
-- Engine ID: `Localization_Resource_Generator` (see `OzzCodeGen/CodeEngines/EngineTypes.cs`).
+- Engine ID: `Localization_Resource_Generator` (see `src/OzzCodeGen/CodeEngines/EngineTypes.cs`).
 - Vocabulary discovery: ResxEngine loads vocabularies from `VocabularyDir` resolved from `CodeGenProject.SavedFileName` + `VocabularyFolder` (see `ResxEngine.VocabularyDir`).
 - Outputs:
   - Default target folder is `$"{Project.TargetFolder}\\{Project.Name}.i18n"` (see `ResxEngine.GetDefaultTargetFolder`).
@@ -142,7 +145,7 @@ Use .NET 10 SDK. `OzzCodeGen` and `OzzCodeGen.Wpf` target `net10.0-windows10.0.1
 
 ## Target Platform
 
-`CodeGenProject.TargetPlatform` controls the target .NET platform for generated code via the `TargetDotNetPlatform` enum (defined in `OzzCodeGen/enums.cs`):
+`CodeGenProject.TargetPlatform` controls the target .NET platform for generated code via the `TargetDotNetPlatform` enum (defined in `src/OzzCodeGen/enums.cs`):
 
 | Value | Description |
 |---|---|
@@ -178,45 +181,45 @@ Engines check `Project.TargetPlatform` to adapt generated code. For example, `Ba
   3. Remove legacy engine usage only after save/load and generated output parity checks pass.
 
 ## Key Patterns
-- Engine IDs and registration: see `OzzCodeGen/CodeEngines/EngineTypes.cs` and `GetCodeEngines()` in `OzzCodeGen.Wpf/MainWindow.xaml.cs`.
+- Engine IDs and registration: see `src/OzzCodeGen/CodeEngines/EngineTypes.cs` and `GetCodeEngines()` in `src/OzzCodeGen.Wpf/MainWindow.xaml.cs`.
 - Model-class primary stack:
-  - `OzzCodeGen/CodeEngines/CsModelClass/CSharpModelClassCodeEngine.cs`
-  - `OzzCodeGen/CodeEngines/CsModelClass/BaseModelClassCodeEngine.cs`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/BaseCSharpModelClassTemplate.cs`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/CSharpModelClassTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/CSharpValidatorTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/QueryParametersTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsModelClass/Templates/EnumExtensionTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/CSharpModelClassCodeEngine.cs`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/BaseModelClassCodeEngine.cs`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/Templates/BaseCSharpModelClassTemplate.cs`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/Templates/CSharpModelClassTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/Templates/CSharpValidatorTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/Templates/QueryParametersTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsModelClass/Templates/EnumExtensionTemplate.tt`
 - SQLite repository stack:
-  - `OzzCodeGen/CodeEngines/CsDbRepository/BaseCsDbRepositoryEngine.cs`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/CSharpSqliteRepositoryEngine.cs`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/BaseCSharpSqliteRepositoryTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/BaseCSharpSqliteRepositoryTemplate.part.cs`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteBaseRepositoryTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteBaseRepositoryTemplate.part.cs`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteExtensionsTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteMetadataRepositoryTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteRepositoryTemplate.tt`
-  - `OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteRepositoryTemplate.part.cs`
+  - `src/OzzCodeGen/CodeEngines/CsDbRepository/BaseCsDbRepositoryEngine.cs`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/CSharpSqliteRepositoryEngine.cs`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/BaseCSharpSqliteRepositoryTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/BaseCSharpSqliteRepositoryTemplate.part.cs`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteBaseRepositoryTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteBaseRepositoryTemplate.part.cs`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteExtensionsTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteMetadataRepositoryTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteRepositoryTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/CsSqliteRepository/Templates/CSharpSqliteRepositoryTemplate.part.cs`
 - WPF MVVM stack (shared base in `Mvvm/`, WPF-specific in `WpfMvvm/`):
-  - `OzzCodeGen/CodeEngines/Mvvm/BaseMvvmCodeEngine.cs` (platform-agnostic base)
-  - `OzzCodeGen/CodeEngines/Mvvm/BaseMvvmEntitySetting.cs`
-  - `OzzCodeGen/CodeEngines/Mvvm/BaseMvvmPropertySetting.cs`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/WpfMvvmCodeEngine.cs`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/XamlViewTemplate.tt` & `OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpViewTemplate.tt`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/XamlStylesTemplate.tt`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfViewModelTemplate.tt` & `OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpQueryParamsVmTemplate.tt`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfBaseVmTemplate.tt` (base ViewModels & `IIsDirty`)
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfCommandTemplate.tt` & `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfBaseCommandTemplate.tt`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfDialogServcTemplate.tt`
-  - `OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpLookupServiceTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/Mvvm/BaseMvvmCodeEngine.cs` (platform-agnostic base)
+  - `src/OzzCodeGen/CodeEngines/Mvvm/BaseMvvmEntitySetting.cs`
+  - `src/OzzCodeGen/CodeEngines/Mvvm/BaseMvvmPropertySetting.cs`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/WpfMvvmCodeEngine.cs`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/XamlViewTemplate.tt` & `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpViewTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/XamlStylesTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfViewModelTemplate.tt` & `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpQueryParamsVmTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfBaseVmTemplate.tt` (base ViewModels & `IIsDirty`)
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfCommandTemplate.tt` & `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfBaseCommandTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/WpfDialogServcTemplate.tt`
+  - `src/OzzCodeGen/CodeEngines/WpfMvvm/Templates/CSharpLookupServiceTemplate.tt`
 - Metadata compatibility stack:
-  - `OzzCodeGen/CodeEngines/Metadata/MetadataCodeEngine.cs`
-- Project orchestration: see `OzzCodeGen/CodeGenProject.cs`.
-- Shared enums: see `OzzCodeGen/enums.cs` (`TargetDotNetPlatform`, `FileGenerationMode`, `ViewFieldMode`, `FormColumnLayout`).
-- Data model serialization and helpers: see `OzzCodeGen/DataModel.cs`.
-- Model provider implementation (Empty): see `OzzCodeGen/Providers/EmptyModel.cs`.
-- Vocabulary loading/saving: see `OzzLocalization/Vocabularies.cs` and `OzzLocalization/Vocabulary.cs`.
+  - `src/OzzCodeGen/CodeEngines/Metadata/MetadataCodeEngine.cs`
+- Project orchestration: see `src/OzzCodeGen/CodeGenProject.cs`.
+- Shared enums: see `src/OzzCodeGen/enums.cs` (`TargetDotNetPlatform`, `FileGenerationMode`, `ViewFieldMode`, `FormColumnLayout`).
+- Data model serialization and helpers: see `src/OzzCodeGen/DataModel.cs`.
+- Model provider implementation (Empty): see `src/OzzCodeGen/Providers/EmptyModel.cs`.
+- Vocabulary loading/saving: see `src/OzzLocalization/Vocabularies.cs` and `src/OzzLocalization/Vocabulary.cs`.
 
 ## Troubleshooting
 

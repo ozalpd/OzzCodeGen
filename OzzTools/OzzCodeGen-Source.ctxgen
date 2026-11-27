@@ -1,0 +1,2259 @@
+﻿{
+  "ProfileName": "Default Profile",
+  "TargetSourcePath": "..\\",
+  "LatestSourceWriteAt": "2026-11-27T20:24:56.2846874+03:00",
+  "LastPackedAt": "2026-11-27T20:26:26.8698488+03:00",
+  "RepoUrl": "",
+  "License": "",
+  "IsOpenSource": null,
+  "Description": "",
+  "SystemPrompt": "",
+  "Layout": 0,
+  "LayoutHeader": "",
+  "SelectedSuffixes": [],
+  "ExcludedFolders": [
+    "bin",
+    "obj",
+    ".git",
+    ".vs",
+    ".vscode",
+    "packages",
+    "node_modules",
+    "GeneratedCodes",
+    "Library",
+    "Temp",
+    "UserSettings",
+    "Logs",
+    "Build",
+    "Builds",
+    "Obsolete-CodeEngines",
+    "SampleData",
+    "Defaults"
+  ],
+  "TrackedFiles": {
+    "OzzCodeGen.sln": {
+      "RelativePath": "OzzCodeGen.sln",
+      "LastWriteTime": "2026-11-27T19:19:12.6921873+03:00",
+      "FileHash": "98788D0A70DF9202E285B7FFA1FEB862C3435C52F28835CD53AF0F38A7840464",
+      "FileSize": 3368,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "CHANGELOG.md": {
+      "RelativePath": "CHANGELOG.md",
+      "LastWriteTime": "2026-06-04T22:49:39.9161339+03:00",
+      "FileHash": "51D14E510811BAC92033BA8BB292563B18255215B9F15259BF6DA431A12BF6B1",
+      "FileSize": 45481,
+      "ContextNote": "This file is a markdown document and may not contain source code.",
+      "PackingMode": 10
+    },
+    "GEMINI.md": {
+      "RelativePath": "GEMINI.md",
+      "LastWriteTime": "2026-11-27T18:07:42.2963244+03:00",
+      "FileHash": "76C0C0841C347E7CA4DDF09C3C577673AFC1979B0CB1EB96125F624E8D89770E",
+      "FileSize": 5583,
+      "ContextNote": "This file is a markdown document and may not contain source code.",
+      "PackingMode": 10
+    },
+    "README.md": {
+      "RelativePath": "README.md",
+      "LastWriteTime": "2026-11-27T18:10:30.9071641+03:00",
+      "FileHash": "D8AF6E149287D7D751F877AF66C768329AC89DEB3922CF46D8356F252A245449",
+      "FileSize": 17017,
+      "ContextNote": "This file is a markdown document and may not contain source code.",
+      "PackingMode": 10
+    },
+    ".github\\copilot-instructions.md": {
+      "RelativePath": ".github\\copilot-instructions.md",
+      "LastWriteTime": "2026-11-27T18:07:42.2287952+03:00",
+      "FileHash": "B6ECF14BC7B5263520A018E232EE52120F4C853F98D65B28522616799E7C3F49",
+      "FileSize": 26911,
+      "ContextNote": "This file is a markdown document and may not contain source code.",
+      "PackingMode": 10
+    },
+    ".github\\instructions\\code-engine-development-guide.md": {
+      "RelativePath": ".github\\instructions\\code-engine-development-guide.md",
+      "LastWriteTime": "2026-11-27T18:07:42.319325+03:00",
+      "FileHash": "D7425FABAB982572BB1C7FA36BFD23C3A0FF4639763A8C44D86262CA73DC5E10",
+      "FileSize": 15244,
+      "ContextNote": "This file is a markdown document and may not contain source code.",
+      "PackingMode": 10
+    },
+    "OzzTools\\OzzCodeGen-Source.ctxgen": {
+      "RelativePath": "OzzTools\\OzzCodeGen-Source.ctxgen",
+      "LastWriteTime": "2026-11-27T20:24:56.2846874+03:00",
+      "FileHash": "4BC22B0914C81BC00030636CAB5534EE93B0CD322E4F764378A09B6A0B47CC62",
+      "FileSize": 110678,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\OzzCodeGen.csproj": {
+      "RelativePath": "src\\OzzCodeGen\\OzzCodeGen.csproj",
+      "LastWriteTime": "2026-06-01T14:49:42.9572518+03:00",
+      "FileHash": "E5443DB636518DBFF9FE628B08F38019CDCEE80EF9D6CE244CB2867D63EE102A",
+      "FileSize": 19739,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeGenProject.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeGenProject.cs",
+      "LastWriteTime": "2026-03-14T21:41:53.8543989+03:00",
+      "FileHash": "7B1792D10D15452ED360733D3AE97223CF60D61E1661A41402ECC60BA6B109DA",
+      "FileSize": 13314,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\DataModel.cs": {
+      "RelativePath": "src\\OzzCodeGen\\DataModel.cs",
+      "LastWriteTime": "2026-05-02T16:53:03.3290113+03:00",
+      "FileHash": "68BA9CB657C6801C946980C4E5B1AEB5F6EDA906AB7BF62C856B71AAA5236A1D",
+      "FileSize": 2503,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\enums.cs": {
+      "RelativePath": "src\\OzzCodeGen\\enums.cs",
+      "LastWriteTime": "2026-05-26T16:41:45.5034646+03:00",
+      "FileHash": "C19060705B377DA78F159F534C43BA9D99FEF0CF8E54B01DB425C7151459D97F",
+      "FileSize": 1447,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AbstractEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AbstractEntitySetting.cs",
+      "LastWriteTime": "2026-05-02T17:14:08.6010302+03:00",
+      "FileHash": "EADB6F12D079629047677818165D9E339DA4CF6232A5B32A3674D8FF004D9495",
+      "FileSize": 3839,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\BaseAppInfraCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\BaseAppInfraCodeEngine.cs",
+      "LastWriteTime": "2026-05-23T13:31:45.151005+03:00",
+      "FileHash": "2BC557864F94A02F8E2BB0FBD5CD3AD425C67F9A04EC845A51D047303895D336",
+      "FileSize": 5083,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\BaseCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\BaseCodeEngine.cs",
+      "LastWriteTime": "2026-05-22T19:01:55.1483732+03:00",
+      "FileHash": "FC652E97D69C46C4FFDBA6FAC6D7E0ADB96ECEE348DDDB230C82DE81E432798D",
+      "FileSize": 13691,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\BaseEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\BaseEntitySetting.cs",
+      "LastWriteTime": "2026-05-02T17:13:42.0796653+03:00",
+      "FileHash": "ACF6254DE446C36A9E5F728FD49DED5B41F38D07751AA03BA06604BD53381F29",
+      "FileSize": 2920,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\BasePropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\BasePropertySetting.cs",
+      "LastWriteTime": "2026-05-25T15:53:22.8465037+03:00",
+      "FileHash": "5F7FB68E9AFA3B842AD40F0FA1C2757FBB8C1B830A78E52C941D887E8269BC78",
+      "FileSize": 11210,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\EngineTypes.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\EngineTypes.cs",
+      "LastWriteTime": "2026-04-19T17:34:45.4307538+03:00",
+      "FileHash": "E9BF8F2C65FEEA228C9E2DDD82834D51877F352FDE3FAE69D68C88DCD71DE3FE",
+      "FileSize": 7040,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TargetLanguage.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TargetLanguage.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9397693+03:00",
+      "FileHash": "F621FDBA1DEFEABF115DA8A9B3B28AE3374B5AEB4F656889F08548456306FDEE",
+      "FileSize": 209,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEngine.cs",
+      "LastWriteTime": "2026-03-31T16:08:45.7339036+03:00",
+      "FileHash": "7B6F3BB99A5465ECA6E1558358D67B30582D75044DFFE7C269A77F414825FC90",
+      "FileSize": 24007,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEngine.Helpers.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEngine.Helpers.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9159241+03:00",
+      "FileHash": "CBEB8C18E728948DF81FDC6E955017D461E10F5A38861A354119C2F9F4CF8DC8",
+      "FileSize": 11028,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEngine.Render.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEngine.Render.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "516A790AC0D5F5F1D33C4A7502BA2DFEC513B2344984F969D8EC89C8DFF6E715",
+      "FileSize": 7274,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcEntitySetting.cs",
+      "LastWriteTime": "2026-03-31T16:06:45.9756614+03:00",
+      "FileHash": "0EAB5983E7F7C1A39E39ECB6399CA674693090DA3E1A4B7FF97DEE997371A937",
+      "FileSize": 27405,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\AspNetMvcPropertySetting.cs",
+      "LastWriteTime": "2026-05-24T14:58:07.6520326+03:00",
+      "FileHash": "E4F60BFF9A14CB1D38ADF4C8D2064BA6B3003955C3478ECA66CC3C629840FD7C",
+      "FileSize": 7903,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\MvcFilterType.enum.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\MvcFilterType.enum.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "84B9AB79DB6EC4B5357C7075759296FCDAA04CA38E4FD9F6B1684EBAA10EB913",
+      "FileSize": 606,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\MvcView.Enums.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\MvcView.Enums.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "EE2BC0E0D9AD6386166815A6F0BE3B6899B6E805B80A9BCD01AC706D8EE4B63F",
+      "FileSize": 512,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstracMvcIndexView.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstracMvcIndexView.part.cs",
+      "LastWriteTime": "2026-04-20T14:40:34.5377683+03:00",
+      "FileHash": "9D1971E2E26711831433BF5F02A62ED1102E885FF36EDD04A220C07401785410",
+      "FileSize": 4997,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcController.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcController.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "A93968BBDD01E4B50EEAE403D4807568D502307E56225FD64349E6EF5FAFDA66",
+      "FileSize": 4917,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcPartialSelect.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcPartialSelect.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "D806361684670A2061E9989EA2CF0D1D108037E4A21DA9ADB13812FFBA789EA9",
+      "FileSize": 2126,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcView.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcView.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8069666+03:00",
+      "FileHash": "1AEB36D5F6B97CB90B097CA5B8AB11FAB40BE00D344717CE492DEA8980E248A7",
+      "FileSize": 2528,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcView.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\AbstractMvcView.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "BE4E4E4A1AC8F1E29E7A7211E742321169C4F2692CA6D590F6C3958C5DBFEC7D",
+      "FileSize": 4741,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcAgGridIndexView.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcAgGridIndexView.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8069666+03:00",
+      "FileHash": "9E1CD7521CEDEABFC88D8EAF7917B37AE2EB58BAC35070369D3E2D66F401D536",
+      "FileSize": 24156,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcAgGridIndexView.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcAgGridIndexView.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7232309+03:00",
+      "FileHash": "C1E468EF9470AB4B1C10D8B8B10914BEC156BA95B652472C0BDB750D693C022D",
+      "FileSize": 821,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcBaseController.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcBaseController.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8109974+03:00",
+      "FileHash": "D9C92AF7C4E19E7834844F860C259105D68AEEF266EA23F653390A38FD69196B",
+      "FileSize": 33000,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcBaseController.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcBaseController.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7388612+03:00",
+      "FileHash": "0788D49682DF0BEEFE8C58B51312E93638C40EB714BB9673AFCBFF372CB106E2",
+      "FileSize": 590,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcController.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcController.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8109974+03:00",
+      "FileHash": "89675EC32519D450B605AF848021D1A69D5F761CA6DFF879010EA7FEA082747F",
+      "FileSize": 148936,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcController.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcController.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7388612+03:00",
+      "FileHash": "D85476C85CC88165204286FBC55CA43DFFBEF968B35464B34D46BD51AB715E64",
+      "FileSize": 4631,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDetailsView.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDetailsView.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8109974+03:00",
+      "FileHash": "334A89C269DDD7DDD3221249B711BA8026813DEB6A5FC38E6D5CB4B4F11087EF",
+      "FileSize": 9285,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDetailsView.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDetailsView.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7388612+03:00",
+      "FileHash": "8D1BF6A44C24D820C9DD872360223A44C42AB7B383F4DF122E801C69495FD33A",
+      "FileSize": 1462,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDisplayTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDisplayTemplate.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8149876+03:00",
+      "FileHash": "E18B40A9EC9E8B7094A944FC67E2EFA9C3AA8799F42050A4C83B1BA835DC2390",
+      "FileSize": 3356,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDisplayTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcDisplayTemplate.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7388612+03:00",
+      "FileHash": "D79F3AC8876FDCB868BA46A23AF8F5387CD93D721B90CEA3573F269FEAE96B85",
+      "FileSize": 667,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcEditView.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcEditView.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8149876+03:00",
+      "FileHash": "A298521291080C52CDCCBEB0C6081C99936F116ADC11F8983FF0C78FA316D356",
+      "FileSize": 20298,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcEditView.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcEditView.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7388612+03:00",
+      "FileHash": "45F8470ADD5E6D9E0DA111AFDD7703BE19769C9161C800B36896201413245F41",
+      "FileSize": 2162,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcIndexView.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcIndexView.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8149876+03:00",
+      "FileHash": "1866B6C8C2032896C27F9B755BC2760F32FD827FF9D02E010A9E7E5929601040",
+      "FileSize": 36300,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcIndexView.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcIndexView.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7388612+03:00",
+      "FileHash": "11D8866661253F0FB4294377F566BC88751338C9424753632038612892F00088",
+      "FileSize": 340,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQueryAutoComplete.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQueryAutoComplete.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8178714+03:00",
+      "FileHash": "E9EF124E3C6694B5E1D4EE03A5821B57804DB075444270438A59A1403FC1768E",
+      "FileSize": 11531,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQueryAutoComplete.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQueryAutoComplete.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7544896+03:00",
+      "FileHash": "DB9EBD247D26A65EE10946EA3A232D96C93FC69B7D3AD8BEA1B58B217045FE14",
+      "FileSize": 837,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQuerySelectList.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQuerySelectList.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8178714+03:00",
+      "FileHash": "1EED392FEFCA5B8E3AC1E969C03252F93A1A989B3FA73C80FD354B4BE7D98BDE",
+      "FileSize": 9344,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQuerySelectList.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcJQuerySelectList.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7544896+03:00",
+      "FileHash": "3AEBA0C7211F59C632331AAFEF9D8E1C76419596D007FD11EDA4E32A0FA2B330",
+      "FileSize": 819,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialAgGridScripts.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialAgGridScripts.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9241022+03:00",
+      "FileHash": "7CA9D81BA92E6DF693EB64A28AC1D0AC8E30ADB093B123DDC0A712E7BBF5F7D6",
+      "FileSize": 2561,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialAgGridScripts.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialAgGridScripts.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7544896+03:00",
+      "FileHash": "BCD8EF3D9053F664247A42EE08D7D262987AEA4DF5984251D02BE3CFDC50A49E",
+      "FileSize": 592,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialDetailFormButtons.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialDetailFormButtons.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9241022+03:00",
+      "FileHash": "188FA5B7A934BF1FB607F5F88EBFF6083996BA8F0B64E1E86BEC63D8BADEAB9A",
+      "FileSize": 1847,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialDetailFormButtons.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialDetailFormButtons.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7544896+03:00",
+      "FileHash": "92DD87ACAC33E8FAF0DF135BF487B6E5C22099CD29EF77980DC56D2A4FA8914F",
+      "FileSize": 481,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialIndexScripts.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialIndexScripts.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9282527+03:00",
+      "FileHash": "99F50A0891D0623C55D71A557EB68F4B09EF7A4179AB92EC5773BECBD458893A",
+      "FileSize": 7057,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialIndexScripts.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialIndexScripts.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7544896+03:00",
+      "FileHash": "424CA52A5C714C09551445A8751EADF9944360F6EC8F6C473BAFE718CC562538",
+      "FileSize": 466,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialModalDialog.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialModalDialog.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9282527+03:00",
+      "FileHash": "D3E579479FA56762E061EFD05C569389253BDE13181C2DBEC306D67B5C8F653E",
+      "FileSize": 5815,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialModalDialog.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialModalDialog.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7544896+03:00",
+      "FileHash": "5C2C605A69D744532E209AA44AB0AA2C52430F5BAAE7C45587A4BEA1AACF1A3A",
+      "FileSize": 480,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialPager.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialPager.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9282527+03:00",
+      "FileHash": "8B31CE4368C326DB3ED05571DD04C3C19271CACEFB0DE16B4EDD632E943420CD",
+      "FileSize": 6243,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialPager.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialPager.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "5AE36A4BE3D14CAAC12F85EE6C3DDB04DD72F9CE194567D9B8839E00BC11DB59",
+      "FileSize": 463,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSaveButtons.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSaveButtons.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9282527+03:00",
+      "FileHash": "01EA219DA813BF24013D49C8E5EC1B01B390A752C9177F2794BEE65ED9C4278B",
+      "FileSize": 1967,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSaveButtons.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSaveButtons.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "F7B0A2D9A5A194C392E4EC37F35964ABBF82DACC4BFDC4464D0EA11FBEC82F05",
+      "FileSize": 463,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSearchBox.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSearchBox.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9282527+03:00",
+      "FileHash": "ACEBFF2686DEC38379497A0F83D482137161A54A11E72B92C50983D7BEE6F1C5",
+      "FileSize": 1903,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSearchBox.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcPartialSearchBox.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "39E8D1B5282E7BA2D649A21F69B383C57431CF5C9BA6505DCFEEF143CEC0300D",
+      "FileSize": 580,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcSecurityRoles.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcSecurityRoles.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9282527+03:00",
+      "FileHash": "8E1ED5FF4122F8EEA173AC117DD525E7591C8D52A4BA579D661519D84A32DDEE",
+      "FileSize": 4776,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcSecurityRoles.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcSecurityRoles.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "B7DE99AB27E2C895539678EFF8CD1EAB78AB6CA36BBDDA6CCFF67A1EE76711A5",
+      "FileSize": 710,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcViewSnippets.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcViewSnippets.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8191766+03:00",
+      "FileHash": "925B62174E3E8E59BF4CB46D4B843B87C353DEB1D4B6FDB3F39BD696AEEE437F",
+      "FileSize": 24180,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcViewSnippets.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\Templates\\MvcViewSnippets.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "C219BE4ED170DBDC7DD9E7A1E398A29AA35CD4888FBA636BC4AEAACDEEDC5384",
+      "FileSize": 761,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineSettingsUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineSettingsUI.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "0DE07BE9E2FBD0CED915CE15713F6A3C0129137A132FEC2CCFE8B511D880BCC0",
+      "FileSize": 4296,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineSettingsUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineSettingsUI.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "5C725170EB82673682B5214D5335DF83D3B36E31215F2573B5F660BF24A9FAE8",
+      "FileSize": 2778,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineUI.xaml",
+      "LastWriteTime": "2026-04-21T14:55:54.5883123+03:00",
+      "FileHash": "557CE793CFF647A0B12391C56993695231CA555C4885DA0431EECCE44119EF14",
+      "FileSize": 44610,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\AspNetMvc\\UI\\MvcEngineUI.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.7701228+03:00",
+      "FileHash": "AD4088A3D57A08C3F8B99BD60E9B1986FEE1EF23E0AF90C9CCF6E3E2A90E476E",
+      "FileSize": 3953,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\BaseCsDbRepositoryEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\BaseCsDbRepositoryEngine.cs",
+      "LastWriteTime": "2026-05-22T19:06:20.6618342+03:00",
+      "FileHash": "A6A04CF9AC7005A4D232C10932728011AA17BF3E4C7C01A05B156522AD7F823B",
+      "FileSize": 2538,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\BaseCsDbRepositoryEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\BaseCsDbRepositoryEntitySetting.cs",
+      "LastWriteTime": "2026-05-22T18:59:07.611603+03:00",
+      "FileHash": "B08CBC39877617092CB4D39E4934FAFDF4A038CD3E87790D6486D63F1320C256",
+      "FileSize": 4438,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\BaseCsDbRepositoryPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\BaseCsDbRepositoryPropertySetting.cs",
+      "LastWriteTime": "2026-04-26T23:35:21.5911949+03:00",
+      "FileHash": "5139FD98A97ECAB87CC3D46796D6C26B1CA096E8D44339368DB603A649D3C5DF",
+      "FileSize": 6982,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\enums.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\enums.cs",
+      "LastWriteTime": "2026-05-02T12:05:11.153227+03:00",
+      "FileHash": "C09A1EACDDA7ABD76FCBB5C21CFE59680905A29F95DF611E707838D9C48508F0",
+      "FileSize": 356,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\Templates\\BaseCsDbRepositoryTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\Templates\\BaseCsDbRepositoryTemplate.cs",
+      "LastWriteTime": "2026-05-22T19:55:07.7658216+03:00",
+      "FileHash": "A6B2EDB74CCC27BF7F9308163DA0786D781FAA3533C573F0B2AD1D447648583E",
+      "FileSize": 5823,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\Templates\\CsDbRepositoryContractsTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\Templates\\CsDbRepositoryContractsTemplate.cs",
+      "LastWriteTime": "2026-04-27T01:11:06.1748216+03:00",
+      "FileHash": "61A121C2BD7A325D91AB4C8262A1C2537E256873FA0D107CF3A44939F771090E",
+      "FileSize": 3829,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\Templates\\CsDbRepositoryContractsTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsDbRepository\\Templates\\CsDbRepositoryContractsTemplate.part.cs",
+      "LastWriteTime": "2026-05-22T18:54:16.4486277+03:00",
+      "FileHash": "EE92735D89CF1268E402E748ABB07921945C90F368063DC5D4087D539B147B07",
+      "FileSize": 3441,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CSharp\\BaseCSharpEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CSharp\\BaseCSharpEntitySetting.cs",
+      "LastWriteTime": "2026-05-22T20:51:00.6401872+03:00",
+      "FileHash": "EB7171C4DD31700CADE00D98CF5BCF7C02AC803361A44B36D823F850EE708113",
+      "FileSize": 5427,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CSharp\\BaseCSharpPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CSharp\\BaseCSharpPropertySetting.cs",
+      "LastWriteTime": "2026-04-16T07:12:20.4964844+03:00",
+      "FileHash": "24A273267A7A239094A389E73AAAEE327459C4326828AAB3D86D14556D64AEE2",
+      "FileSize": 2413,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\BaseModelClassCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\BaseModelClassCodeEngine.cs",
+      "LastWriteTime": "2026-04-14T12:19:56.4902364+03:00",
+      "FileHash": "0393D05E90314880D0E168C6CE3BC644A5D90E34CB3D003F44AB85202F5B215C",
+      "FileSize": 4913,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\BaseModelClassEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\BaseModelClassEntitySetting.cs",
+      "LastWriteTime": "2026-04-02T20:06:52.16887+03:00",
+      "FileHash": "93E96DA93E38DE6C3861122EC3563735F4DC972640FB1579FC8296C2A5639738",
+      "FileSize": 3014,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\BaseModelClassPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\BaseModelClassPropertySetting.cs",
+      "LastWriteTime": "2026-04-17T13:54:05.6105698+03:00",
+      "FileHash": "4110EA29B588233BD261E8D646A8F283ABADB8B187FA1998D533CC33E30C416E",
+      "FileSize": 10320,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\CSharpModelClassCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\CSharpModelClassCodeEngine.cs",
+      "LastWriteTime": "2026-05-22T15:40:44.8490577+03:00",
+      "FileHash": "0CA233D382C4196E0A484287CB8F19B355CB7C5CBF973806196D4E611A6EE005",
+      "FileSize": 16115,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\DataTypes.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\DataTypes.cs",
+      "LastWriteTime": "2026-03-30T14:37:36.7582863+03:00",
+      "FileHash": "323895C9C64724DCCE802E5C57E9C3629FFF76C5A17E336911661B6B551B7018",
+      "FileSize": 1842,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\ModelClassEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\ModelClassEntitySetting.cs",
+      "LastWriteTime": "2026-05-22T20:39:58.1351562+03:00",
+      "FileHash": "7F9A1988F8BC4530D53E337C317CABBED4E21BDCE9E94D68D04F362ECDE82600",
+      "FileSize": 3465,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\ModelPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\ModelPropertySetting.cs",
+      "LastWriteTime": "2026-04-20T14:38:51.1390454+03:00",
+      "FileHash": "15A13B2D0D79967454C266AC745B76FC227E9222427058BD98CF34A433EFC5C4",
+      "FileSize": 1000,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\BaseCSharpModelClassTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\BaseCSharpModelClassTemplate.cs",
+      "LastWriteTime": "2026-04-13T20:28:16.7557644+03:00",
+      "FileHash": "3DCEAFFAD57CA8853FEFD6841ABDBE2164DE1E61AB79FD93F6D573C0C41D1FBE",
+      "FileSize": 13199,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpModelClassTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpModelClassTemplate.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8191766+03:00",
+      "FileHash": "4D1985CBC532CA453BE4A2475F6C5A17BE71CB2446C4DB16A4AF3AA009934ED3",
+      "FileSize": 16385,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpModelClassTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpModelClassTemplate.part.cs",
+      "LastWriteTime": "2026-03-30T14:37:36.7425304+03:00",
+      "FileHash": "3824446A37BAAC7D614CDC4362BAEAEFAEE43C1F2334ABC32387755A8B108B21",
+      "FileSize": 913,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpValidatorTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpValidatorTemplate.cs",
+      "LastWriteTime": "2026-05-30T00:37:47.4387665+03:00",
+      "FileHash": "C905FC7D00F860F4AE924A95592006BB11108B707C5427D44688B3D5C8C3EFB2",
+      "FileSize": 6764,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpValidatorTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\CSharpValidatorTemplate.part.cs",
+      "LastWriteTime": "2026-05-22T15:37:02.9946799+03:00",
+      "FileHash": "8C38B596A6E87331F68528D7F153DBD6EB3F111041F7F7BD609363705D83A44C",
+      "FileSize": 1424,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\EnumExtensionTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\EnumExtensionTemplate.cs",
+      "LastWriteTime": "2026-06-01T14:44:38.345411+03:00",
+      "FileHash": "9B51D66FB705252FC8EF274FA6854174E2471EC000FAB3CA2560822F7C410946",
+      "FileSize": 10681,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\EnumExtensionTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\EnumExtensionTemplate.part.cs",
+      "LastWriteTime": "2026-05-16T23:04:36.6286461+03:00",
+      "FileHash": "B6C4C2595FB4DDC5C4C79CD051A364FCECB7D5D363BDACCB7FA82B89433501B5",
+      "FileSize": 1020,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\QueryParametersTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\QueryParametersTemplate.cs",
+      "LastWriteTime": "2026-05-24T14:00:57.9305053+03:00",
+      "FileHash": "24BDFE396BEFD441B89542F5740EB050EF1B5D5B0687DD688095B6CE3082DEFA",
+      "FileSize": 29368,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\QueryParametersTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\Templates\\QueryParametersTemplate.part.cs",
+      "LastWriteTime": "2026-04-14T12:19:56.4936059+03:00",
+      "FileHash": "E421793A6895533A130E7171A0F02B3EDACC463CCE8069F4953C3D47380D0A70",
+      "FileSize": 913,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\UI\\ModelClassEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\UI\\ModelClassEngineUI.xaml",
+      "LastWriteTime": "2026-05-16T15:47:21.8311082+03:00",
+      "FileHash": "FF62BA74D15A6F6F8E1F21A7AB2A79FC3CEC49D689442BAC77515C5BAE95EB04",
+      "FileSize": 13983,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\UI\\ModelClassEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsModelClass\\UI\\ModelClassEngineUI.xaml.cs",
+      "LastWriteTime": "2026-05-28T16:57:43.7055592+03:00",
+      "FileHash": "1E7013CC1BD1948F5D79154A13B7CC2A1947697C039C5C8E023DE2B8CAAE655A",
+      "FileSize": 2134,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\CSharpSqliteRepositoryEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\CSharpSqliteRepositoryEngine.cs",
+      "LastWriteTime": "2026-04-26T22:27:49.049676+03:00",
+      "FileHash": "7A57FC66AF77603CAB7E00FCD10CB8DFE35ADB3BC8F0FC050680E1A31180879E",
+      "FileSize": 9012,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\SqliteRepositoryEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\SqliteRepositoryEntitySetting.cs",
+      "LastWriteTime": "2026-04-26T22:28:02.9230412+03:00",
+      "FileHash": "16458EDEE3B448C05F3BC473669D5D6950FEF2A5DCDF8B7585EEB60205A79A1B",
+      "FileSize": 9249,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\SqliteRepositoryPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\SqliteRepositoryPropertySetting.cs",
+      "LastWriteTime": "2026-04-26T23:35:25.0641296+03:00",
+      "FileHash": "7076C31139BFA0178E650806156119B03CA657CE6E92BB1AD3561C8A1F45E9C9",
+      "FileSize": 2854,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\BaseCSharpSqliteRepositoryTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\BaseCSharpSqliteRepositoryTemplate.cs",
+      "LastWriteTime": "2026-10-12T12:47:33.8619375+03:00",
+      "FileHash": "3B5B8907663DE71FB89741828AF71C76EC8E0545DEB23DF4348F6C56102A0DDF",
+      "FileSize": 32071,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\BaseCSharpSqliteRepositoryTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\BaseCSharpSqliteRepositoryTemplate.part.cs",
+      "LastWriteTime": "2026-05-22T18:20:15.575741+03:00",
+      "FileHash": "40F626B60274E6103DF39B5C5B2410498F73065F189517A0C6D25FDA291A5315",
+      "FileSize": 16495,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteBaseRepositoryTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteBaseRepositoryTemplate.cs",
+      "LastWriteTime": "2026-05-22T15:41:22.9280514+03:00",
+      "FileHash": "EAC7FC76F3014BDC4616CBC3C6A02E93F6DC614EA512C611BC7B5E9A1C98BBF7",
+      "FileSize": 12438,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteBaseRepositoryTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteBaseRepositoryTemplate.part.cs",
+      "LastWriteTime": "2026-04-01T20:36:57.5940169+03:00",
+      "FileHash": "DB4A58AE678A991265F6CFB7E735880EDED24993908886A52535F17AF6FB6A0A",
+      "FileSize": 475,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteExtensionsTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteExtensionsTemplate.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8233325+03:00",
+      "FileHash": "031E4280E06FD89684BC6B854356B25F217AC274CCD3E3401E271BB49C839171",
+      "FileSize": 28671,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteExtensionsTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteExtensionsTemplate.part.cs",
+      "LastWriteTime": "2026-04-15T20:23:50.935187+03:00",
+      "FileHash": "4C628A3C4B04ABC130143209D617379271EFD20FFA4F9C419CE05C1AC05490A4",
+      "FileSize": 409,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteMetadataRepositoryTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteMetadataRepositoryTemplate.cs",
+      "LastWriteTime": "2026-04-18T20:59:36.803094+03:00",
+      "FileHash": "08E4E7CD5C6289D3D1867C2811FD30FA6D3B2C650EB2036682450FB5550381C0",
+      "FileSize": 11916,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteMetadataRepositoryTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteMetadataRepositoryTemplate.part.cs",
+      "LastWriteTime": "2026-04-01T20:59:37.1281033+03:00",
+      "FileHash": "885AF1E1CF2F3B1A84C2F0E8E37B109FB1DEF72665340194CB9C0CFB49EF379A",
+      "FileSize": 464,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteRepositoryTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteRepositoryTemplate.cs",
+      "LastWriteTime": "2026-06-02T17:52:22.1355708+03:00",
+      "FileHash": "ECCFBE912697DD3A68B8A99634805802F66D47AB64C08B874E9C81EACCC9657F",
+      "FileSize": 140114,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteRepositoryTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\Templates\\CSharpSqliteRepositoryTemplate.part.cs",
+      "LastWriteTime": "2026-05-02T13:54:13.773377+03:00",
+      "FileHash": "747419696526D94456BBFDA55F9337ED5E3E8C0D8434D6DEF5611233C53826F1",
+      "FileSize": 6680,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\UI\\SqliteRepositoryEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\UI\\SqliteRepositoryEngineUI.xaml",
+      "LastWriteTime": "2026-05-02T10:15:08.8270585+03:00",
+      "FileHash": "22156FC83749E2CFFECE007B4668D469FBCA20A916978E4860ABAF1296638B44",
+      "FileSize": 17684,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\UI\\SqliteRepositoryEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\CsSqliteRepository\\UI\\SqliteRepositoryEngineUI.xaml.cs",
+      "LastWriteTime": "2026-05-28T17:00:43.1833768+03:00",
+      "FileHash": "3E55D0326E8FF9237219936335365756A7591420D84FCCF27C3C790EEB130A6D",
+      "FileSize": 2442,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\LocalizationEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\LocalizationEntitySetting.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9343642+03:00",
+      "FileHash": "6A26B3BAF58F5D9423D2CD2CAD719557FB081673A55735CF6D6A8E75A319C1E2",
+      "FileSize": 1585,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\LocalizationPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\LocalizationPropertySetting.cs",
+      "LastWriteTime": "2026-03-31T17:01:24.2802467+03:00",
+      "FileHash": "2599C99F108685EEEA2036E087D8E84AE8BF0C1642A97976F479327082568B6E",
+      "FileSize": 876,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\ResxEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\ResxEngine.cs",
+      "LastWriteTime": "2026-03-31T17:02:44.0815498+03:00",
+      "FileHash": "5486669FA8CC6963AE3B72D8B8FE3CAFB188972675D9FE1710BFBE7FF71F47B3",
+      "FileSize": 21240,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\Templates\\LocalizationResx.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\Templates\\LocalizationResx.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9343642+03:00",
+      "FileHash": "B3BBC979663A02D85C61381E4D8622EE59F1CB184D762730611A89C897BF8637",
+      "FileSize": 10317,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\Templates\\LocalizationResx.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\Templates\\LocalizationResx.part.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8013811+03:00",
+      "FileHash": "B42E48B43895C2EAC8869B9BF1DDBF3D2A25EE078FEBD6A7A94BF1D4886D02DA",
+      "FileSize": 5310,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\UI\\ResxEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\UI\\ResxEngineUI.xaml",
+      "LastWriteTime": "2026-04-24T15:17:40.8796296+03:00",
+      "FileHash": "9C8409D2B28D6307E922A951D0F79DBC0DF019FCA2FCE6B498D6DAED67C623AC",
+      "FileSize": 11917,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Localization\\UI\\ResxEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Localization\\UI\\ResxEngineUI.xaml.cs",
+      "LastWriteTime": "2026-04-24T15:25:38.7695104+03:00",
+      "FileHash": "41904DA11DEB3E3C1C9D3E39C970809E1205AE418CF7D5F87DAD93120F65973E",
+      "FileSize": 6471,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\MetadataCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\MetadataCodeEngine.cs",
+      "LastWriteTime": "2026-03-31T16:36:53.4911915+03:00",
+      "FileHash": "BBC956462B9F0C6793170B43F94CDCF1F3E24712F7B8D555DEC1ACB32C6A6825",
+      "FileSize": 8193,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\MetadataEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\MetadataEntitySetting.cs",
+      "LastWriteTime": "2026-03-30T14:37:36.8137518+03:00",
+      "FileHash": "88582B534AE11AB4A805AABF0CC12E74C5276F839396096C032378B1451E5882",
+      "FileSize": 708,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\MetadataPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\MetadataPropertySetting.cs",
+      "LastWriteTime": "2026-03-31T16:17:18.6216638+03:00",
+      "FileHash": "CE35A7C03E08363E64396C75934E7EAB10D75A0BBC246D98E5160BB255836470",
+      "FileSize": 385,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\Templates\\MetadataClassTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\Templates\\MetadataClassTemplate.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8275207+03:00",
+      "FileHash": "25FAADFCE4D63DEE6C876C71D58D99205B95FE63D38442FF908302C6C6749B62",
+      "FileSize": 9710,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\Templates\\MetadataClassTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\Templates\\MetadataClassTemplate.part.cs",
+      "LastWriteTime": "2026-03-30T14:37:36.7306547+03:00",
+      "FileHash": "F951112D18B605CA797AC1268C838451DCC086D198B17F6CF54899F6CA958EDE",
+      "FileSize": 1351,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\UI\\MetadataEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\UI\\MetadataEngineUI.xaml",
+      "LastWriteTime": "2026-05-03T10:25:38.397826+03:00",
+      "FileHash": "8A351CA191715FEED666F54472EDE6C54EA734152AC6954FCCCF96206EBE3CC9",
+      "FileSize": 10267,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Metadata\\UI\\MetadataEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Metadata\\UI\\MetadataEngineUI.xaml.cs",
+      "LastWriteTime": "2026-03-31T19:54:32.4201896+03:00",
+      "FileHash": "3F9311C626A94698124E965095580983085E54FE492F8BB2C5B0FA0A6509F670",
+      "FileSize": 1456,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\BaseMvvmCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\BaseMvvmCodeEngine.cs",
+      "LastWriteTime": "2026-05-23T13:31:20.0801981+03:00",
+      "FileHash": "F2A3879AA919C06821D931E2194D1C2B21AE13EBEC8F09F17689FCD14B039DE7",
+      "FileSize": 13839,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\BaseMvvmEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\BaseMvvmEntitySetting.cs",
+      "LastWriteTime": "2026-05-26T19:09:22.9675397+03:00",
+      "FileHash": "FF4E0F33A2C0E06FE34854FE5F440490C85769B7B863CD6A8E3B6A8011910A6E",
+      "FileSize": 20419,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\BaseMvvmPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\BaseMvvmPropertySetting.cs",
+      "LastWriteTime": "2026-05-26T13:47:00.790314+03:00",
+      "FileHash": "0C1F738BF985A40760ECFAD24F4C71681D9D62C1EADF0426CE8E7DE4140CA751",
+      "FileSize": 7939,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\enums.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\enums.cs",
+      "LastWriteTime": "2026-05-26T13:47:00.790314+03:00",
+      "FileHash": "F298CB9AEC86C1E31427AFCF138F9A8B385D4AC97582510809905DA331D1C371",
+      "FileSize": 1438,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\IMvvmEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\IMvvmEntitySetting.cs",
+      "LastWriteTime": "2026-05-13T12:26:31.3142415+03:00",
+      "FileHash": "CD3D34D8B6EBC6817D35B06210CA0C85464EB027138B7A31F279E3FCB2C06A09",
+      "FileSize": 565,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\Templates\\BaseCSharpMvvmTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\Templates\\BaseCSharpMvvmTemplate.cs",
+      "LastWriteTime": "2026-05-01T21:01:38.3176394+03:00",
+      "FileHash": "067DDC8B9B1B7C3E7DF738AA29C5298A7DDDCF71CFC8E28AB49B5FE4078C30C8",
+      "FileSize": 163,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Mvvm\\Templates\\BaseXamlViewTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Mvvm\\Templates\\BaseXamlViewTemplate.cs",
+      "LastWriteTime": "2026-04-20T01:12:09.9554503+03:00",
+      "FileHash": "B0401983BF74259A065E3795284345747A350FBF22E52DB122D4456D27C16A63",
+      "FileSize": 129,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Enums.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Enums.cs",
+      "LastWriteTime": "2023-02-28T18:05:17.4541308+03:00",
+      "FileHash": "F5E89429F20D5E27856BFDF8649D900853AAF286B195AFAD7DA0615C6FD6DFE1",
+      "FileSize": 1538,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\SqliteScriptsEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\SqliteScriptsEngine.cs",
+      "LastWriteTime": "2026-04-16T08:21:58.323141+03:00",
+      "FileHash": "AC7E68F8C63C2FC46E0B6C82BB323CE6DFDE74F8C08B863CC79545952C60BA77",
+      "FileSize": 4513,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\StorageCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\StorageCodeEngine.cs",
+      "LastWriteTime": "2026-05-02T18:56:53.8048472+03:00",
+      "FileHash": "5594647D9855058C0617E2E720DAD658EBAFBA2045AE7A7EBE3940567F273E0F",
+      "FileSize": 18556,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\StorageColumnSetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\StorageColumnSetting.cs",
+      "LastWriteTime": "2026-04-16T08:21:03.8058478+03:00",
+      "FileHash": "0B6BBE6F9A32D8864AED1FD5FBD47D979F5C4408F929999F64DB0D53911280F7",
+      "FileSize": 20355,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\StorageEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\StorageEntitySetting.cs",
+      "LastWriteTime": "2026-05-02T19:01:19.6016481+03:00",
+      "FileHash": "9F06BD54176DBFA6BB4446DAE0CB162D641E455399DB9735850ABFDB93DCC71D",
+      "FileSize": 11079,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\TSqlScriptsEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\TSqlScriptsEngine.cs",
+      "LastWriteTime": "2026-05-02T17:27:21.2440044+03:00",
+      "FileHash": "6E3E91E7D28E28C78657EC5C24C32025B2E37C542544A69665BF4B7E9A35D478",
+      "FileSize": 12339,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\AbstractStorageTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\AbstractStorageTemplate.part.cs",
+      "LastWriteTime": "2026-05-02T15:45:47.7546773+03:00",
+      "FileHash": "287F905D4924FB08D53D6F067D81C7929D74DEE2B62DAE7E54F31E447C552F80",
+      "FileSize": 1077,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Additionals.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Additionals.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8275207+03:00",
+      "FileHash": "8FD6080F4BFD850C8258319F14EEF6649680812919B9CFC947671BA22A09DC23",
+      "FileSize": 2815,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Additionals.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Additionals.part.cs",
+      "LastWriteTime": "2026-01-31T13:38:34.4537511+03:00",
+      "FileHash": "603C42F699689FDCB45FFCCE9E671D23EE0C8BC9924FF4809017BE30128B21F5",
+      "FileSize": 332,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateMsSqlDb.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateMsSqlDb.cs",
+      "LastWriteTime": "2026-05-02T10:15:08.8275207+03:00",
+      "FileHash": "913707C406C2DDCCD3F5368B37DECA221B4A617918277397FF061EA3FEF843D5",
+      "FileSize": 10148,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateMsSqlDb.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateMsSqlDb.part.cs",
+      "LastWriteTime": "2026-01-31T13:39:30.474495+03:00",
+      "FileHash": "F20D23B9C1DF6B3744866323EEADCE2B282B510F7F5E878BF44D5BE092B75D40",
+      "FileSize": 378,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateTSqlTable.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateTSqlTable.cs",
+      "LastWriteTime": "2026-04-11T21:38:31.3265728+03:00",
+      "FileHash": "CEEC85878E73EC8A960642304B8A2F81707E5AAC1FE694FAEB7AAC6F36E2C4C3",
+      "FileSize": 19397,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateTSqlTable.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\CreateTSqlTable.part.cs",
+      "LastWriteTime": "2026-04-12T12:43:43.9354998+03:00",
+      "FileHash": "A6387C213382258ACAA7014782CC6F4E72DE2FEFBAB535ECC33A92C2F5370E1B",
+      "FileSize": 3222,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\DropMsSqlDb.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\DropMsSqlDb.cs",
+      "LastWriteTime": "2026-01-31T12:52:12.1702671+03:00",
+      "FileHash": "589810EE5A3E22B02FABBF109955A84C352A4F4404CEB814112231C408B61C43",
+      "FileSize": 2784,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\DropMsSqlDb.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\DropMsSqlDb.part.cs",
+      "LastWriteTime": "2026-01-31T13:39:10.6287544+03:00",
+      "FileHash": "9BE09EF7787579EAD8E02EE6142DBC5473C6D9941802B1A73FEFFDA90D779D78",
+      "FileSize": 379,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\TsqlStoredProcs.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\TsqlStoredProcs.cs",
+      "LastWriteTime": "2026-05-02T16:46:29.7835068+03:00",
+      "FileHash": "B39071AFEE3880F021B8913EBB45402468418337696C4083DFDCCCA2BDC3FF5E",
+      "FileSize": 108426,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\TsqlStoredProcs.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\MsSql\\TsqlStoredProcs.part.cs",
+      "LastWriteTime": "2026-01-31T13:38:20.1165753+03:00",
+      "FileHash": "F55679D51571ECECBE429263A0BA0072C12EF73590475C2BE46C7D31D2699BD2",
+      "FileSize": 416,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Sqlite\\CreateSqliteTable.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Sqlite\\CreateSqliteTable.cs",
+      "LastWriteTime": "2026-03-12T15:20:15.2681454+03:00",
+      "FileHash": "78964EC5A3DCAD39EA47825BBCDC72B989EB86E5E48451275899D881DD6211D8",
+      "FileSize": 5550,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Sqlite\\CreateSqliteTable.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\Templates\\Sqlite\\CreateSqliteTable.part.cs",
+      "LastWriteTime": "2026-04-11T21:09:56.6533493+03:00",
+      "FileHash": "3001DDB15F8C1F8B6FA80E0DB01A44D5342EF3AEE5CF087B0C7DA00D4515BBD8",
+      "FileSize": 1882,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineSettingsUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineSettingsUI.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.8795283+03:00",
+      "FileHash": "452643CA1992FBFBB2A06574EF8F304167C24F31CFEA592D29129701E9D67439",
+      "FileSize": 2227,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineSettingsUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineSettingsUI.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8795283+03:00",
+      "FileHash": "FA80A67810B54F9C8E5CB70DEBCA2F61F250A3054D0149AE1274CAFB3E609603",
+      "FileSize": 759,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineUI.xaml",
+      "LastWriteTime": "2026-05-17T08:57:47.7227601+03:00",
+      "FileHash": "0EC7C347E1C42C20DAE121A7B7F158F13E441622CDACF69CE72A3612F3BE3BB3",
+      "FileSize": 15904,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\Storage\\UI\\StorageEngineUI.xaml.cs",
+      "LastWriteTime": "2026-06-16T21:50:47.5296252+03:00",
+      "FileHash": "83E37C419CB376A81485A0ECF1D01542C6C84647813A8945325002CDB5BCFC23",
+      "FileSize": 2716,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\TechDocEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\TechDocEntitySetting.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9397693+03:00",
+      "FileHash": "C8F3E1BE764DB45E246BF6C360013695E03611EA4E2713FB96613DE8999DCFAA",
+      "FileSize": 2894,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\TechDocPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\TechDocPropertySetting.cs",
+      "LastWriteTime": "2026-05-28T21:22:25.2081542+03:00",
+      "FileHash": "66AAB429C2C9257FFCFD8D954E104FF8642C8DA0CC996953189BD0FC9B05A66C",
+      "FileSize": 12106,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\TechDocumentEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\TechDocumentEngine.cs",
+      "LastWriteTime": "2026-03-31T16:22:03.2709121+03:00",
+      "FileHash": "C25EBB7E9295C856B8824C8159462D192C7F04273BC3C62DBB861D82202BE47F",
+      "FileSize": 10051,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\Templates\\TechDocTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\Templates\\TechDocTemplate.cs",
+      "LastWriteTime": "2026-05-28T21:01:07.1138333+03:00",
+      "FileHash": "E9C61EDD520B391CC48646A58EC5B8D2C93F84333AFB143E62B507F819CF4864",
+      "FileSize": 5221,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\Templates\\TechDocTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\Templates\\TechDocTemplate.part.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.940751+03:00",
+      "FileHash": "3DAE4614F07CE4C776CFE5AFA233475783697BF2038934ACFF952B49A20A1440",
+      "FileSize": 476,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\UI\\TechDocEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\UI\\TechDocEngineUI.xaml",
+      "LastWriteTime": "2026-04-19T20:03:22.9698998+03:00",
+      "FileHash": "8822E8C7849D570A95BC6916D68F031A0CEF358D5F05A7E2D91126654F1849EB",
+      "FileSize": 5321,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\TechDocument\\UI\\TechDocEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\TechDocument\\UI\\TechDocEngineUI.xaml.cs",
+      "LastWriteTime": "2026-01-11T20:35:21.2944261+03:00",
+      "FileHash": "961ADAB5A22E44DCBCF644BCBE1A8462738B25BAB4AB67C5484151EE5AC49B93",
+      "FileSize": 1285,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\WpfMvvmCodeEngine.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\WpfMvvmCodeEngine.cs",
+      "LastWriteTime": "2026-05-27T01:08:06.5097352+03:00",
+      "FileHash": "A4C0AA153C432A58DB8C93B999D0A88EC06C1D4F7639F7B12E091751872FE958",
+      "FileSize": 15559,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\WpfMvvmEntitySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\WpfMvvmEntitySetting.cs",
+      "LastWriteTime": "2026-05-17T21:35:40.9104954+03:00",
+      "FileHash": "348DCCE2D4134A380EBE8290948F2A71AE70594F5A8CAC78016FC6855D751AFE",
+      "FileSize": 3185,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\WpfMvvmPropertySetting.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\WpfMvvmPropertySetting.cs",
+      "LastWriteTime": "2026-05-12T12:17:09.1892257+03:00",
+      "FileHash": "8EC64F5CC5E6593F401049C768A07ADA4B86565B07FB6C8F37F2A7FE46AD8C31",
+      "FileSize": 1241,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\BaseCSharpWpfMvvmTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\BaseCSharpWpfMvvmTemplate.cs",
+      "LastWriteTime": "2026-05-27T01:05:41.2422945+03:00",
+      "FileHash": "4CDB5714A49B395516D7604ED3D81EFB16D7E15DDD741BCCD50EE03A91090AE0",
+      "FileSize": 16482,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpLookupServiceTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpLookupServiceTemplate.cs",
+      "LastWriteTime": "2026-05-17T15:10:51.5857671+03:00",
+      "FileHash": "EEA882FD48CAB16B760050AE5EDB9863C080F94A1DFA71323B36A076FD83352F",
+      "FileSize": 23793,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpLookupServiceTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpLookupServiceTemplate.part.cs",
+      "LastWriteTime": "2026-05-23T13:35:55.2339253+03:00",
+      "FileHash": "69447409688FE2EAB2782145F09751A364EF4E9293C5DE66AD124783B631172F",
+      "FileSize": 2517,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpQueryParamsVmTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpQueryParamsVmTemplate.cs",
+      "LastWriteTime": "2026-06-02T17:52:22.1355708+03:00",
+      "FileHash": "680248927C16A7FE6683EDD4D95918BFC537CCDBCA7F92494EB592B9CCDCC844",
+      "FileSize": 21772,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpQueryParamsVmTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpQueryParamsVmTemplate.part.cs",
+      "LastWriteTime": "2026-05-23T13:26:29.6679617+03:00",
+      "FileHash": "2EF5A2341DBCAC40422DADAD9BC342205B03B74E4AC8DA03FB7EAD35C3933093",
+      "FileSize": 2538,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpViewTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpViewTemplate.cs",
+      "LastWriteTime": "2026-05-26T18:45:54.5423635+03:00",
+      "FileHash": "89AB024E1E4DBDD5DA4AA2CDA0A8BDD413DF7BED07BED82501BA82904E469F92",
+      "FileSize": 32161,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpViewTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\CSharpViewTemplate.part.cs",
+      "LastWriteTime": "2026-05-27T00:41:47.4981526+03:00",
+      "FileHash": "CEA8484EFF37B9B510F3F7C5C4EBC492D4B8C25E7C6F1FAD77BFF7900AA568D1",
+      "FileSize": 2419,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseCommandTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseCommandTemplate.cs",
+      "LastWriteTime": "2026-05-03T13:59:02.8345314+03:00",
+      "FileHash": "765667DC384B68C362A74A1217079EAD2757A4D9B6FAAD692E18989F5039FC0A",
+      "FileSize": 3200,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseCommandTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseCommandTemplate.part.cs",
+      "LastWriteTime": "2026-05-23T13:35:28.7214277+03:00",
+      "FileHash": "38B93CF1CB989AA1B8ADEDF5A475E082EA5CCE5C58B207FA29C7D77B2BCE55F6",
+      "FileSize": 1141,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseVmTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseVmTemplate.cs",
+      "LastWriteTime": "2026-06-04T22:42:44.284316+03:00",
+      "FileHash": "C31604FD1A2B6DD94737BBE5CD5C0750D41FB144D34A498DAC27F55642BF6F36",
+      "FileSize": 13264,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseVmTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfBaseVmTemplate.part.cs",
+      "LastWriteTime": "2026-05-23T13:34:41.9681228+03:00",
+      "FileHash": "87581E04A34D08FB406C481787E484B862A92E424F712F07ABFC050C8F0D3753",
+      "FileSize": 4217,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfCommandTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfCommandTemplate.cs",
+      "LastWriteTime": "2026-05-31T12:17:21.1842873+03:00",
+      "FileHash": "6FC64D5E1B8221A4B1A00DAD98BC576A4E7F490A859DBA3CB80A9AEB891F7FD4",
+      "FileSize": 44694,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfCommandTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfCommandTemplate.part.cs",
+      "LastWriteTime": "2026-05-27T01:04:20.4893961+03:00",
+      "FileHash": "F240F8D7BEFDE6E76518F34EAC9163C158B79C7EC54584793CE83C688A72E450",
+      "FileSize": 5938,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfDialogServcTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfDialogServcTemplate.cs",
+      "LastWriteTime": "2026-05-26T19:03:34.6897274+03:00",
+      "FileHash": "D9FDDE81808BD0F384213219CAE62F8AF151385451353C2ED6A1BFD27BE62BAA",
+      "FileSize": 26719,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfDialogServcTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfDialogServcTemplate.part.cs",
+      "LastWriteTime": "2026-05-23T13:27:13.5386585+03:00",
+      "FileHash": "5E1744056B1BC4CD5CCBF7A287E0A724525B7626F2084A4E972D1F622A2D555E",
+      "FileSize": 3196,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfViewModelTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfViewModelTemplate.cs",
+      "LastWriteTime": "2026-05-26T19:52:31.2142721+03:00",
+      "FileHash": "0273CDA48D35AFF86575C9B7B126B9ACE89CCEF28DFB3CCDA50CD5C630FBA7DA",
+      "FileSize": 69801,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfViewModelTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\WpfViewModelTemplate.part.cs",
+      "LastWriteTime": "2026-05-27T01:07:02.6802533+03:00",
+      "FileHash": "430137F9C5608F601CF8DA74C62803024501787C4751C439249E5B4953263539",
+      "FileSize": 4739,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlStylesTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlStylesTemplate.cs",
+      "LastWriteTime": "2026-10-22T10:07:31.3600628+03:00",
+      "FileHash": "5089B29ECCAB92B54C2BE1D2C7DA85C024D3B867C479C990D0A2CB1E66A3CD83",
+      "FileSize": 16260,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlStylesTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlStylesTemplate.part.cs",
+      "LastWriteTime": "2026-05-08T21:18:22.9654063+03:00",
+      "FileHash": "46B16A69F48C9EA87953DF5B0D8E12A9E3CFE6A588C192DE6BBC48E0C1D78983",
+      "FileSize": 234,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlViewTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlViewTemplate.cs",
+      "LastWriteTime": "2026-05-27T00:35:59.3824757+03:00",
+      "FileHash": "BC2212DC6F5AB154B282BECF2E81C6CF933422841256C3BEA2BBF8E38A65EB41",
+      "FileSize": 49418,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlViewTemplate.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\Templates\\XamlViewTemplate.part.cs",
+      "LastWriteTime": "2026-05-26T21:04:54.4632768+03:00",
+      "FileHash": "FA7D4B7D01703E737176983E3D4EDA90863E4735E13E43FCE7B3E34101BAA538",
+      "FileSize": 11657,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\UI\\WpfMvvmEngineUI.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\UI\\WpfMvvmEngineUI.xaml",
+      "LastWriteTime": "2026-05-26T17:08:32.1706466+03:00",
+      "FileHash": "1AF892C4DEEBAD961F3B405B378E570814A0254D366CD8E1ECB814063DB81427",
+      "FileSize": 39307,
+      "ContextNote": "",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\UI\\WpfMvvmEngineUI.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\CodeEngines\\WpfMvvm\\UI\\WpfMvvmEngineUI.xaml.cs",
+      "LastWriteTime": "2026-05-28T16:57:29.588912+03:00",
+      "FileHash": "26AC160603192062487B489404145B361243A30226A99F622AF2549394394183",
+      "FileSize": 9571,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\BaseClassProperty.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\BaseClassProperty.cs",
+      "LastWriteTime": "2026-05-10T23:24:46.9228041+03:00",
+      "FileHash": "3C049D6DFAAB4ABDDEDB5C9E0A358A4AC5B8D7B269777F953083E38312B3B2C1",
+      "FileSize": 618,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\BaseProperty.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\BaseProperty.cs",
+      "LastWriteTime": "2026-05-02T17:45:04.4620946+03:00",
+      "FileHash": "0615F0A23C517B4C1187D6336C32D96A5BBB92D10DFA2138EB103431C58C4635",
+      "FileSize": 12736,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\CollectionProperty.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\CollectionProperty.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8795283+03:00",
+      "FileHash": "630E6FFDE28D8CF13E38CAACDB7FB3C42488A7F3A1863115B2B41BF6C7C149E5",
+      "FileSize": 1264,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\ComplexProperty.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\ComplexProperty.cs",
+      "LastWriteTime": "2026-03-17T19:45:54.8300198+03:00",
+      "FileHash": "B54BB98C2B7A7839E57307A28199AF9A92C1312A656CB02645FA9E7142CCE749",
+      "FileSize": 2451,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\EntityDefinition.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\EntityDefinition.cs",
+      "LastWriteTime": "2026-05-02T17:12:59.1162468+03:00",
+      "FileHash": "A7F4D47AACBADE27C27AFC23489032B60957C37AEBA2189D50229D7D6F36C9EC",
+      "FileSize": 7537,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\EntityPropertyList.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\EntityPropertyList.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9442239+03:00",
+      "FileHash": "3B52799407BA58E63978184225A67DB63A5CBE06991509C664505B9DA775B151",
+      "FileSize": 4705,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\EnumDefinition.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\EnumDefinition.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9442239+03:00",
+      "FileHash": "ABFA34E1928A64552F55AD5934D231CCAB0DF92E314B605C705E8FA6CE87BDAB",
+      "FileSize": 2509,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\EnumDefinitionList.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\EnumDefinitionList.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8795283+03:00",
+      "FileHash": "83C4EF0AAC8DB831C12B00191DC7198F6C017D210D6A1E11F89490EE3941C536",
+      "FileSize": 842,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\EnumMember.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\EnumMember.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9449108+03:00",
+      "FileHash": "2803BE262FF88A51EDEA418DB8F1D27448C233598A64F7A3B277497FA50E4C98",
+      "FileSize": 1731,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\EnumMemberList.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\EnumMemberList.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9449108+03:00",
+      "FileHash": "EEBDE220A550135AE57C4BFFB53420BB4D1E9BE64367522EED0B7D48BDBA9DBC",
+      "FileSize": 811,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\SimpleProperty.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\SimpleProperty.cs",
+      "LastWriteTime": "2026-04-17T13:54:07.0565245+03:00",
+      "FileHash": "61BEF1AC0290E0849DF2224D29016ABF334169DE8EAFC5561399CC860C43D783",
+      "FileSize": 5491,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Definitions\\StringProperty.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Definitions\\StringProperty.cs",
+      "LastWriteTime": "2026-03-14T15:44:55.678387+03:00",
+      "FileHash": "20FCC42B19E8DA917A9DC334C6F082C88B550DA6477677F7D6753F9FB2A734D9",
+      "FileSize": 1367,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\EmptyModel.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\EmptyModel.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "1787003482811CB5A48BD4CE9E4136542C4307E8FF4EA3256318CE2F6FF63EA6",
+      "FileSize": 3394,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\EntitySource.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\EntitySource.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "1CA98A3E13B72D4CBB7E67C3D691F3511C9A8D596188E5EF1377009BC452A79A",
+      "FileSize": 296,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\IModelProvider.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\IModelProvider.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "089F39621C8785CE802B898D3B4C47E3C1F69305150AFB1E330D16490426B0DA",
+      "FileSize": 1176,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\ModelTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\ModelTemplate.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "A9235399DD404E389913BB3845CD45357BF214101B3C941E4F5C03A0067945CE",
+      "FileSize": 573,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\SourceCode\\BaseCodeParser.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\SourceCode\\BaseCodeParser.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "F867C1BB665F6EA6BE5D27454A7DE27C8B603EE2701E059EFDC5B5D3AFA4DAB0",
+      "FileSize": 5636,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\SourceCode\\CodeFile.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\SourceCode\\CodeFile.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "FC532A091436A1342328B0D3C4B5DE42E6CB268CB405B810BD7203F84D492BB9",
+      "FileSize": 1749,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Providers\\SourceCode\\SourceCodeBlock.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Providers\\SourceCode\\SourceCodeBlock.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "DC5D94FEDC8DD3508DD22C605FEED31ACBF7A40C6B7BFD11AC63C2F125F779F2",
+      "FileSize": 2278,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Resources\\BootstrapIcons.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\Resources\\BootstrapIcons.xaml",
+      "LastWriteTime": "2026-02-28T19:21:46.2285287+03:00",
+      "FileHash": "DD0149CF1B553F79870422290B5352A65A84001D21C6742D65E81EFBB04DDCAD",
+      "FileSize": 1904956,
+      "ContextNote": "Bootstrap Icons asset attribution from https://icons.getbootstrap.com  v1.13.1",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\Resources\\Styles.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\Resources\\Styles.xaml",
+      "LastWriteTime": "2026-05-03T22:25:35.116464+03:00",
+      "FileHash": "180C2EAF86BDC56C14E4A09C24D2E4616792D25718590BBE916FFC0A2851176B",
+      "FileSize": 3010,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Templates\\AbstractTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Templates\\AbstractTemplate.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "71F4BE4D76D813707EB6D4B484F6F4C988CFEA3572AF32C2C3E9CAE7B16BD01F",
+      "FileSize": 11964,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Templates\\AbstractUnixTemplate.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Templates\\AbstractUnixTemplate.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "BC781A18130481C611B740FEFC7F534E0C49D464FE457041F80CC05943679FD7",
+      "FileSize": 871,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Templates\\ClassBase.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Templates\\ClassBase.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.8951593+03:00",
+      "FileHash": "60CFA1FFDE2170DD3205BF214A6104D744857755AF67E42B7E8D9752250AB297",
+      "FileSize": 2516,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Templates\\Cs\\CsClassBase.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Templates\\Cs\\CsClassBase.cs",
+      "LastWriteTime": "2022-03-23T20:56:13.8939867+03:00",
+      "FileHash": "D2F81C6B150C17C2969732474E195DF7AB4704673B7424C7E2FABE46E2C65F2D",
+      "FileSize": 18061,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Templates\\Cs\\CsClassBase.part.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Templates\\Cs\\CsClassBase.part.cs",
+      "LastWriteTime": "2026-05-23T13:36:10.884107+03:00",
+      "FileHash": "C029A9BFD95CAD4BC6336E73D3308EF321A90D99663B883F03524443CB76E96B",
+      "FileSize": 1403,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Themes\\Generic.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\Themes\\Generic.xaml",
+      "LastWriteTime": "2026-03-15T17:04:21.5317278+03:00",
+      "FileHash": "835D4BC2A07833B79DC3F284FE3F3883356250B119EABB4782B2FAC647955F0C",
+      "FileSize": 456,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\UI\\AbstractEngineUI.cs": {
+      "RelativePath": "src\\OzzCodeGen\\UI\\AbstractEngineUI.cs",
+      "LastWriteTime": "2026-05-05T23:00:02.5832307+03:00",
+      "FileHash": "62983DAC514DF92DB6112E44700C85B50F4757ABE591AA87801C095CFA0F231F",
+      "FileSize": 6239,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\UI\\CommonTemplateSettings.xaml": {
+      "RelativePath": "src\\OzzCodeGen\\UI\\CommonTemplateSettings.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "0A4F18B93272057279C6DB87DBD13285E46079FAFAA22ECCEB678EEDFB357349",
+      "FileSize": 5777,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\UI\\CommonTemplateSettings.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen\\UI\\CommonTemplateSettings.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "AD96218848F979761BEB04BC2BA9EE422BE0DDE52CFFBB7B02C9B15A7449FCEC",
+      "FileSize": 912,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\UI\\EmptyModelDialog.cs": {
+      "RelativePath": "src\\OzzCodeGen\\UI\\EmptyModelDialog.cs",
+      "LastWriteTime": "2026-01-12T00:26:06.6815802+03:00",
+      "FileHash": "8E87C0EF0D8B366EDC15B47C315B8DECD03A4AC7F90F56BB91C18649AB37B30E",
+      "FileSize": 3300,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\UI\\EmptyModelDialog.Designer.cs": {
+      "RelativePath": "src\\OzzCodeGen\\UI\\EmptyModelDialog.Designer.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "E0CAEA6E70A67A725D472CC286CEBFD161CB4F5062F3C81C81F544DD8826F5EF",
+      "FileSize": 7155,
+      "ContextNote": "This file is auto-generated and contains designer code.",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\UI\\EmptyModelDialog.resx": {
+      "RelativePath": "src\\OzzCodeGen\\UI\\EmptyModelDialog.resx",
+      "LastWriteTime": "2026-01-12T01:21:47.4066898+03:00",
+      "FileHash": "A122F3E718C7A26B3B21F292AE61305DC66838BB76B93ED6A7669B2AB4CA3432",
+      "FileSize": 5748,
+      "ContextNote": "This file contains localizable resources.",
+      "PackingMode": 10
+    },
+    "src\\OzzCodeGen\\Utilities\\DataGridTools.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Utilities\\DataGridTools.cs",
+      "LastWriteTime": "2026-04-21T12:52:10.9642905+03:00",
+      "FileHash": "E5471E67506116A50B5FED167B8AA1E0F3232ED06220EA3E87F2E31A561C1A28",
+      "FileSize": 520,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen\\Utilities\\UiTools.cs": {
+      "RelativePath": "src\\OzzCodeGen\\Utilities\\UiTools.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "ACE605F5F9B7534B58AC9712563A4D59F2ED53B1E2BDC3F078CE11394295CA40",
+      "FileSize": 462,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\OzzCodeGen.Wpf.csproj": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\OzzCodeGen.Wpf.csproj",
+      "LastWriteTime": "2026-06-01T14:49:34.1739769+03:00",
+      "FileHash": "A0D284BAADE69D991E1167145EE31D7041C69F71DACD87A47874E861B1EF76C2",
+      "FileSize": 1195,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\App.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\App.xaml",
+      "LastWriteTime": "2026-04-19T22:14:46.8539384+03:00",
+      "FileHash": "10B48A2E2D1E10EA35ED79D1565EDCFF9DD191F5DC37574D90CB764677136A3C",
+      "FileSize": 5811,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\App.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\App.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.6607117+03:00",
+      "FileHash": "D29F570FB8D707F9F8D49D219C96B870518C117F71F99013D08AFB85916EBEE2",
+      "FileSize": 347,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\MainWindow.cmds.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\MainWindow.cmds.cs",
+      "LastWriteTime": "2026-01-13T10:23:54.6118768+03:00",
+      "FileHash": "ADAB9A76D1A6214BFD76FFEEB2A1D42E0386346D051A47BBD43D9A5F927AB282",
+      "FileSize": 9117,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\MainWindow.prop.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\MainWindow.prop.cs",
+      "LastWriteTime": "2026-03-31T17:16:34.8052649+03:00",
+      "FileHash": "6E7EA8F41EDEC368F0A9F6757392585FF664DB919BA4A1F9D68B741FB11473D5",
+      "FileSize": 3241,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\MainWindow.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\MainWindow.xaml",
+      "LastWriteTime": "2026-05-29T11:05:37.736071+03:00",
+      "FileHash": "BD548919A74C326F7A2655362F2BAADA54FCBBE668ADD8EA6D070E008D1622E7",
+      "FileSize": 49337,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\MainWindow.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\MainWindow.xaml.cs",
+      "LastWriteTime": "2026-04-19T17:35:06.322226+03:00",
+      "FileHash": "0A1B846EFCCBBA8AEAF17B206CBA1E5AA25B9360CDF0AABCC262C425941E3B8E",
+      "FileSize": 27720,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\AddProperties.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\AddProperties.xaml",
+      "LastWriteTime": "2026-03-14T15:57:17.2398822+03:00",
+      "FileHash": "FFC824B1AD5057DCA1C810C1E923F97D56D636BB098C23A295097724DD95693D",
+      "FileSize": 2804,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\AddProperties.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\AddProperties.xaml.cs",
+      "LastWriteTime": "2026-03-23T01:04:15.2121254+03:00",
+      "FileHash": "B38E7EBA27868DDF1CCA3D272082EB1FE75EC7F730E46C9323839951DBAA613E",
+      "FileSize": 4654,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\EmptyDialog.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\EmptyDialog.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "2FC4B3065BB53D107A6BE1B537C5AD482C12A956127B989A08BC468FB553548C",
+      "FileSize": 372,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\EmptyDialog.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\EmptyDialog.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "C0F27E0D44878F7CA91C31FE3E00F504641457027EBFB16A90707DBCCE23D5D3",
+      "FileSize": 895,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\GenerateModel.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\GenerateModel.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "89E3673240F6621286C2A670043A0FADEBAE9F457D9572387E9C1C953793B6D0",
+      "FileSize": 3586,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\GenerateModel.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\GenerateModel.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "9F0B7D2790B98878C01DC95157BE8F83604E6E3EE8166D23C91188B048377D8B",
+      "FileSize": 5163,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\NewEntityDialog.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\NewEntityDialog.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "EE7B267C2F2706FB7174CDC2A2F4700E0D563059B9456379AEDAE38611145628",
+      "FileSize": 2750,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\NewEntityDialog.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\NewEntityDialog.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "222D28793C57C42EEA7BC9EDC11C97C151584B87710173FC8F786B9F06A1B9C5",
+      "FileSize": 1527,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\NewPropertyDialog.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\NewPropertyDialog.xaml",
+      "LastWriteTime": "2026-03-23T01:44:29.4375491+03:00",
+      "FileHash": "600ADA8D8A3AA52D1D1A26FBB441A730CB952DF55A9A574328798B188582BB48",
+      "FileSize": 8307,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\NewPropertyDialog.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\NewPropertyDialog.xaml.cs",
+      "LastWriteTime": "2026-03-23T01:32:40.4990196+03:00",
+      "FileHash": "5642051E134955F9A105179B0E139FB7D176544A42377C9962EC2A588E246B07",
+      "FileSize": 5590,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\SelectEngine.xaml": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\SelectEngine.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "6051FF3A97F7A911752C1AC1A5F85C4D76E8500AC70ABF819754AB713AF7185D",
+      "FileSize": 1348,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Dialogs\\SelectEngine.xaml.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Dialogs\\SelectEngine.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "0CBD5A66C815E5AAFDAD7FA805E80916ED83578EF6858E606A9D790DE39AE42A",
+      "FileSize": 2232,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Models\\AppSettings.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Models\\AppSettings.cs",
+      "LastWriteTime": "2026-08-05T08:03:16.2520353+03:00",
+      "FileHash": "AA22F752FC10A8D85D904F2CEF332A384D90BE6DFE245D4598F8A521EF8D1027",
+      "FileSize": 2859,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Models\\FileDefinition.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Models\\FileDefinition.cs",
+      "LastWriteTime": "2026-08-05T08:01:13.5348347+03:00",
+      "FileHash": "B35F1CF3E359FBEC637BA57E6519F30C7AAE953C3CDF860B2FBB336C8AF2B464",
+      "FileSize": 1409,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzCodeGen.Wpf\\Models\\MainWindowCommands.cs": {
+      "RelativePath": "src\\OzzCodeGen.Wpf\\Models\\MainWindowCommands.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.691974+03:00",
+      "FileHash": "71E93CB6974BB762BD348DF244DC827C4DF772552208362BFFEEFD62EF4D8CE4",
+      "FileSize": 3032,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization\\OzzLocalization.csproj": {
+      "RelativePath": "src\\OzzLocalization\\OzzLocalization.csproj",
+      "LastWriteTime": "2026-03-30T14:46:56.2942988+03:00",
+      "FileHash": "CEDAB07CDD88F3E7DA3CE482FCD364067057F8596B9C51781FED20884D0B8798",
+      "FileSize": 700,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization\\Vocab.cs": {
+      "RelativePath": "src\\OzzLocalization\\Vocab.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9264181+03:00",
+      "FileHash": "1D4BA2B165ECACA0591C714CE10445BAE6536B33F3EF9FCBEDCACB7CA520B23E",
+      "FileSize": 2301,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization\\Vocabularies.cs": {
+      "RelativePath": "src\\OzzLocalization\\Vocabularies.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9264181+03:00",
+      "FileHash": "3B9F4DF6820AD5EC09FB3761CA5DD5ABDD8B80116CBCB272053F0E5471CA4459",
+      "FileSize": 3284,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization\\Vocabulary.cs": {
+      "RelativePath": "src\\OzzLocalization\\Vocabulary.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9449108+03:00",
+      "FileHash": "DB873B83947EAEA689473BDDEC9CA6D98C5DFD385A62FB7F6AC0114F6898C227",
+      "FileSize": 1853,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\OzzLocalization.Wpf.csproj": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\OzzLocalization.Wpf.csproj",
+      "LastWriteTime": "2026-03-31T16:23:00.8960886+03:00",
+      "FileHash": "236CC72B96438E544B3AACFECF3E7D96DDD2AA3E3FD302FFECC8A3C4EC41C070",
+      "FileSize": 963,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\App.xaml": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\App.xaml",
+      "LastWriteTime": "2026-03-23T22:22:24.5788457+03:00",
+      "FileHash": "00E5C6EDA56ED6D1087750D9431999663C0F25125C35FE7D1C7A1B865B72CE55",
+      "FileSize": 7128,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\App.xaml.cs": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\App.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "5E0A37191DE21A32ABD486D66DD5AF3479C3B698291EBFA15F8DE49A3A9057BA",
+      "FileSize": 352,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\MainWindow.xaml": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\MainWindow.xaml",
+      "LastWriteTime": "2026-03-23T22:22:33.7917077+03:00",
+      "FileHash": "92662A6C5E4851E2E562DA6259E34EA4B17043B4AEA9EF8FF333F927F7AD5B4D",
+      "FileSize": 11146,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\MainWindow.xaml.cs": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\MainWindow.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9264181+03:00",
+      "FileHash": "769323AA6B4816D3FBF2E60C41266DD5D464C1506ECBA619386BC8AF2F5E0844",
+      "FileSize": 4949,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\Dialogs\\SetProjectTitle.xaml": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\Dialogs\\SetProjectTitle.xaml",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "F0294101FDDF05ADC42D107BE9CB13E62B359664BBCBFA7F96F3BB81CC785054",
+      "FileSize": 1499,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\Dialogs\\SetProjectTitle.xaml.cs": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\Dialogs\\SetProjectTitle.xaml.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9107884+03:00",
+      "FileHash": "E190EAEA3AEC6F22F1722310EC01EFA622A36E3F18B7A984D69AE1F517BC760B",
+      "FileSize": 1582,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\Models\\AppSettings.cs": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\Models\\AppSettings.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9264181+03:00",
+      "FileHash": "4FB892BA3BD7B0110A25567023A4B255F9D544DDB599982F9D71BAA91D626848",
+      "FileSize": 2890,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\Models\\ProjectDir.cs": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\Models\\ProjectDir.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9264181+03:00",
+      "FileHash": "8593CA9888DE0D36CFA21B4FA77D953675A85D26D018D5258987BEDB2E92D3D0",
+      "FileSize": 1694,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzLocalization.Wpf\\ViewModels\\VocabularyEditorVM.cs": {
+      "RelativePath": "src\\OzzLocalization.Wpf\\ViewModels\\VocabularyEditorVM.cs",
+      "LastWriteTime": "2021-02-19T23:49:00.9264181+03:00",
+      "FileHash": "C63C9B1D3CDE355D6D2E6561149B79CA1BF8DED0A720977AE17FEC5832DBB5EC",
+      "FileSize": 10197,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\OzzUtils.csproj": {
+      "RelativePath": "src\\OzzUtils\\OzzUtils.csproj",
+      "LastWriteTime": "2026-03-20T11:44:49.3524789+03:00",
+      "FileHash": "08B4615FD1F4528126AD4BC88803F951AA3B192CC5B7732D98E550DB3E95068F",
+      "FileSize": 638,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Numeric.cs": {
+      "RelativePath": "src\\OzzUtils\\Numeric.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.415434+03:00",
+      "FileHash": "92DA01A75B8AF59B8EFF807E3B84E5B61594F34D72BA728C85BC47FB593AF602",
+      "FileSize": 993,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Randomizer.cs": {
+      "RelativePath": "src\\OzzUtils\\Randomizer.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.4174335+03:00",
+      "FileHash": "851B388C6C616565EC618B8AD628ED23A54AD1E3860F9829EF5BC00CB216BA60",
+      "FileSize": 806,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Text.Collections.cs": {
+      "RelativePath": "src\\OzzUtils\\Text.Collections.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.4204351+03:00",
+      "FileHash": "02C76EC1F8D9CED859A73E2BD8E61BEF8D6158E47DCCB2752BF1F8C355C904DA",
+      "FileSize": 763,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Text.cs": {
+      "RelativePath": "src\\OzzUtils\\Text.cs",
+      "LastWriteTime": "2026-05-29T11:05:37.736071+03:00",
+      "FileHash": "A7C28188922B8E658A660ECF28D1ADAF4656C98EEBB0758152DD2B2F0DAD74D9",
+      "FileSize": 12072,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Text.HTML.cs": {
+      "RelativePath": "src\\OzzUtils\\Text.HTML.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.4204351+03:00",
+      "FileHash": "1D45958D54838D6D12B141EA7ED7B7D0A41A3AC8E1946A2F0D86D6CC3229E12E",
+      "FileSize": 6759,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Text.lipsum.cs": {
+      "RelativePath": "src\\OzzUtils\\Text.lipsum.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.4224352+03:00",
+      "FileHash": "01D364E7BAE504F715F80FD31658CBC435225F082531D8D33CDDEE2F7CC7F9AB",
+      "FileSize": 21667,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Savables\\ISavable.cs": {
+      "RelativePath": "src\\OzzUtils\\Savables\\ISavable.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.4184338+03:00",
+      "FileHash": "AB69931D3DD0954FC221DA6ABD7730C6AF7C26BCEC978ABCE3B17E6BBC1D7EAE",
+      "FileSize": 126,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Savables\\SavableList.cs": {
+      "RelativePath": "src\\OzzUtils\\Savables\\SavableList.cs",
+      "LastWriteTime": "2019-06-28T12:29:06.4194341+03:00",
+      "FileHash": "0921208C87963BF72ED7F9BA65E6B12E6A39884E23A2F8397A56B2A6A07E937C",
+      "FileSize": 1497,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Savables\\SavableObject.cs": {
+      "RelativePath": "src\\OzzUtils\\Savables\\SavableObject.cs",
+      "LastWriteTime": "2026-02-01T14:11:23.9464481+03:00",
+      "FileHash": "C7CDC338CA15146687D7561CA93E36C9C773B9AAED19D013C304026E44AF95C9",
+      "FileSize": 2224,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\AbstractCommand.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\AbstractCommand.cs",
+      "LastWriteTime": "2026-01-11T20:41:38.8147832+03:00",
+      "FileHash": "FCFAFFC6DD143AF58944F5F5149D736B9F296382AC58FA74EC258BF12DD89AF6",
+      "FileSize": 847,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\AbstractViewModel.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\AbstractViewModel.cs",
+      "LastWriteTime": "2026-01-11T20:41:38.8147832+03:00",
+      "FileHash": "3C233DD8490BA916FDECA36888DBA124D1C0A9052743C56179FB55F1DEDB7E81",
+      "FileSize": 619,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\WindowPosition.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\WindowPosition.cs",
+      "LastWriteTime": "2026-03-13T12:30:38.7216092+03:00",
+      "FileHash": "9C2B4DB92523BA4329A7F037B2BACE3756B62E90DBFFD71D1C55BBABEFA9D8CA",
+      "FileSize": 8598,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\Converters\\BoolInverter.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\Converters\\BoolInverter.cs",
+      "LastWriteTime": "2026-01-11T20:42:07.1113319+03:00",
+      "FileHash": "524DE095544A801037A835FCCFD2C223F583483A9047983822D19C48F997266B",
+      "FileSize": 687,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\Converters\\BoolToColor.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\Converters\\BoolToColor.cs",
+      "LastWriteTime": "2026-05-29T11:05:37.736071+03:00",
+      "FileHash": "A26952DFAC06AF441C2DE0FF4CF7AEF645C18463D6A4D3D69B1D4D4D25C2BAE4",
+      "FileSize": 1976,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\Converters\\EnumDescriptionConverter.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\Converters\\EnumDescriptionConverter.cs",
+      "LastWriteTime": "2026-01-11T20:42:07.1269631+03:00",
+      "FileHash": "A939FF22793C98324FABC3E474392AD41DDB3495C1582E7145936BBB464BD9C5",
+      "FileSize": 1607,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\Savables\\SavableObservableCollection.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\Savables\\SavableObservableCollection.cs",
+      "LastWriteTime": "2026-01-11T20:42:21.2419754+03:00",
+      "FileHash": "F1E5F1209019B5E677F3997C12278F98E87C9A503653292E2838FCE39932D233",
+      "FileSize": 1875,
+      "ContextNote": "",
+      "PackingMode": 20
+    },
+    "src\\OzzUtils\\Wpf\\Savables\\SavableViewModel.cs": {
+      "RelativePath": "src\\OzzUtils\\Wpf\\Savables\\SavableViewModel.cs",
+      "LastWriteTime": "2026-01-11T20:42:21.2419754+03:00",
+      "FileHash": "525E3E8E0C3F7D2B92D3C68E99B4BDE430409C2C5CE506DB26A151FBDF827D2E",
+      "FileSize": 547,
+      "ContextNote": "",
+      "PackingMode": 20
+    }
+  }
+}
