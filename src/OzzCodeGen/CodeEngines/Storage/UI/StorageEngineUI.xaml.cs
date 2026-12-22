@@ -15,12 +15,15 @@ public partial class StorageEngineUI : AbstractEngineUI
         EntitiesDataGrid = grdEntitySettings;
         PropertiesDataGrid = grdPropertySettings;
 
-        ColumnWidths.Add("UseInheritance", 70);
+        ColumnWidths.Add("CompositeIndexColumns", 90);
+        ColumnWidths.Add("InsertOrUpdateMatch", 90);
         ColumnWidths.Add("PrimaryKeyColumn", 70);
+        ColumnWidths.Add("UseInheritance", 70);
         ColumnWidths.Add("SchemaName", 70);
 
         //ReadOnlyColumns.Add("PrimaryKeyColumn");
 
+        HiddenColumns.Add("Unique");
         HiddenColumns.Add("IsText");
         HiddenColumns.Add("IsFloat");
         HiddenColumns.Add("IsSimple");

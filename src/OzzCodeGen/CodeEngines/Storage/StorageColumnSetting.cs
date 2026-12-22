@@ -91,6 +91,23 @@ namespace OzzCodeGen.CodeEngines.Storage
         }
         private bool _indexed;
 
+
+        /// <summary>
+        /// Gets or sets additional columns to include in a composite index.
+        /// Multiple columns are delimited by semicolons (e.g., 'UpdatedAt DESC;CreatedAt').
+        /// </summary>
+        public string CompositeIndexColumns
+        {
+            get { return _compositeIndexColumns; }
+            set
+            {
+                _compositeIndexColumns = GetColumnNamesWithExactCase(value);
+                RaisePropertyChanged(nameof(CompositeIndexColumns));
+            }
+        }
+        private string _compositeIndexColumns;
+
+
         /// <summary>
         /// Gets a value indicating whether the data type represents an integer type.
         /// </summary>
@@ -142,10 +159,43 @@ namespace OzzCodeGen.CodeEngines.Storage
             {
                 _unique = value;
                 RaisePropertyChanged(nameof(Unique));
+                if (!_uniqueIndex.HasValue)
+                    RaisePropertyChanged(nameof(UniqueIndex));
+                if (!_insertOrUpdateMatch.HasValue)
+                    RaisePropertyChanged(nameof(InsertOrUpdateMatch));
             }
         }
         private bool _unique;
 
+        /// <summary>
+        /// Gets or sets whether this column participates in the generated unique index.
+        /// Defaults to the value of <see cref="Unique"/> until explicitly set.
+        /// </summary>
+        public bool UniqueIndex
+        {
+            get { return _uniqueIndex ?? Unique; }
+            set
+            {
+                _uniqueIndex = value;
+                RaisePropertyChanged(nameof(UniqueIndex));
+            }
+        }
+        private bool? _uniqueIndex;
+
+        /// <summary>
+        /// Gets or sets whether this column is used to match rows in the InsertOrUpdate procedure.
+        /// Defaults to the value of <see cref="Unique"/> until explicitly set.
+        /// </summary>
+        public bool InsertOrUpdateMatch
+        {
+            get { return _insertOrUpdateMatch ?? Unique; }
+            set
+            {
+                _insertOrUpdateMatch = value;
+                RaisePropertyChanged(nameof(InsertOrUpdateMatch));
+            }
+        }
+        private bool? _insertOrUpdateMatch;
 
         /// <summary>
         /// Gets or sets a value indicating whether the index on this column should be sorted in descending order.
@@ -160,23 +210,6 @@ namespace OzzCodeGen.CodeEngines.Storage
             }
         }
         private bool _sortDesc;
-
-
-        /// <summary>
-        /// Gets or sets additional columns to include in a composite index.
-        /// Multiple columns are delimited by semicolons (e.g., 'UpdatedAt DESC;CreatedAt').
-        /// </summary>
-        public string CompositeIndexColumns
-        {
-            get { return _compositeIndexColumns; }
-            set
-            {
-                _compositeIndexColumns = GetColumnNamesWithExactCase(value);
-                RaisePropertyChanged(nameof(CompositeIndexColumns));
-            }
-        }
-        private string _compositeIndexColumns;
-
 
         /// <summary>
         /// Gets or sets a value indicating whether this column is nullable in the database.

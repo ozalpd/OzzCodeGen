@@ -1013,7 +1013,7 @@ this.Write("\r\n");
             
             #line 217 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
   if(insPKey==false) {
-        var uniqueCols = TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false && c.Exclude == false && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.Unique);
+        var keyCols = TableDefinition.GetColumnList().Where(c => !c.PrimaryKey && !c.Exclude && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.InsertOrUpdateMatch);
   
             
             #line default
@@ -1070,29 +1070,29 @@ this.Write("\r\n");
             this.Write(" (nolock)\r\n");
             
             #line 227 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
-      if(uniqueCols.Any()) {
-            var firstUnique = uniqueCols.First(); 
+      if (keyCols.Any()) {
+            var firstKey = keyCols.First(); 
             
             #line default
             #line hidden
             this.Write("    Where [");
             
             #line 229 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
-            this.Write(this.ToStringHelper.ToStringWithCulture(firstUnique.Name));
+            this.Write(this.ToStringHelper.ToStringWithCulture(firstKey.Name));
             
             #line default
             #line hidden
             this.Write("] = @");
             
             #line 229 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
-            this.Write(this.ToStringHelper.ToStringWithCulture(firstUnique.Name));
+            this.Write(this.ToStringHelper.ToStringWithCulture(firstKey.Name));
             
             #line default
             #line hidden
             this.Write("\r\n");
             
             #line 230 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
-          foreach (var col in uniqueCols.Where(c => c != firstUnique))
+          foreach (var col in keyCols.Where(c => c != firstKey))
             { 
             
             #line default

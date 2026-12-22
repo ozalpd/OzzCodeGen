@@ -215,7 +215,7 @@ this.Write("\r\n"); #>
 As
 Begin
 <#  if(insPKey==false) {
-        var uniqueCols = TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false && c.Exclude == false && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.Unique);
+        var keyCols = TableDefinition.GetColumnList().Where(c => !c.PrimaryKey && !c.Exclude && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.InsertOrUpdateMatch);
   #>
     Declare <#= keyVarName #> <#= GetColumnType(pKey) #>;
 <#  if (createInsertOrUpdate){#>
@@ -224,10 +224,10 @@ Begin
 
     Select <#= keyVarName #> = [<#= pKey.Name #>]
     From  <#= TableDefinition.ConcatTableNameAndSchema() #> (nolock)
-<#      if(uniqueCols.Any()) {
-            var firstUnique = uniqueCols.First(); #>
-    Where [<#= firstUnique.Name #>] = @<#= firstUnique.Name #>
-<#          foreach (var col in uniqueCols.Where(c => c != firstUnique))
+<#      if (keyCols.Any()) {
+            var firstKey = keyCols.First(); #>
+    Where [<#= firstKey.Name #>] = @<#= firstKey.Name #>
+<#          foreach (var col in keyCols.Where(c => c != firstKey))
             { #>
       And [<#= col.Name #>] = @<#= col.Name #>
 <#          }

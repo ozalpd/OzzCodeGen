@@ -76,7 +76,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
   var columns = TableDefinition.UseInheritance
                 ? TableDefinition.Properties.Where(c => c.PrimaryKey == false & c.Exclude == false)
                 : TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false & c.Exclude == false);
-    var uniqueCols = TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false && c.Exclude == false && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.Unique);
+    var uniqueCols = TableDefinition.GetColumnList().Where(c => !c.PrimaryKey && !c.Exclude && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.UniqueIndex);
     int idx = 0;
     foreach (var column in columns)
     {
@@ -106,7 +106,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             #line hidden
             
             #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
-    if(TableDefinition.PrimaryKeyColumn != null) { 
+    if (TableDefinition.PrimaryKeyColumn != null) { 
             
             #line default
             #line hidden
@@ -136,7 +136,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             this.Write("Go\r\n");
             
             #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
-	foreach (var column in columns.Where(c => c.Indexed && !c.Unique))
+	foreach (var column in columns.Where(c => c.Indexed))
     {
             
             #line default

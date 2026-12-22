@@ -18,13 +18,13 @@ CREATE TABLE [<#= TableDefinition.SchemaName #>].[<#= TableDefinition.TableName 
 <#  var columns = TableDefinition.UseInheritance
                 ? TableDefinition.Properties.Where(c => c.PrimaryKey == false & c.Exclude == false)
                 : TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false & c.Exclude == false);
-    var uniqueCols = TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false && c.Exclude == false && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.Unique);
+    var uniqueCols = TableDefinition.GetColumnList().Where(c => !c.PrimaryKey && !c.Exclude && !c.DataType.StartsWith("as ", StringComparison.InvariantCultureIgnoreCase) & c.UniqueIndex);
     int idx = 0;
     foreach (var column in columns)
     {#>
     <#= TableDefinition.GetColumnDeclaration(column) #>,<#= column.FormatComment() #>
 <#  } #>
-<#    if(TableDefinition.PrimaryKeyColumn != null) { #>
+<#    if (TableDefinition.PrimaryKeyColumn != null) { #>
   CONSTRAINT [PK_<#= TableDefinition.TableName #>] PRIMARY KEY CLUSTERED ([<#= TableDefinition.PrimaryKeyColumn.Name #>] ASC)
   WITH (PAD_INDEX  = OFF,
     STATISTICS_NORECOMPUTE  = OFF,
@@ -34,7 +34,7 @@ CREATE TABLE [<#= TableDefinition.SchemaName #>].[<#= TableDefinition.TableName 
   ON [PRIMARY]) ON [PRIMARY]
 <#  } #>
 Go
-<#	foreach (var column in columns.Where(c => c.Indexed && !c.Unique))
+<#	foreach (var column in columns.Where(c => c.Indexed))
     {#>
 <#= GetIndexDeclaration(column) #>;
 Go
