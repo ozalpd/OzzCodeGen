@@ -203,14 +203,14 @@ namespace OzzCodeGen.CodeEngines.Storage
                 }
             }
 
-            if (!string.IsNullOrEmpty(column.InsertDefault))
+            if (!string.IsNullOrEmpty(column.ColumnDefault))
             {
-                if (IsDefaultValidForDDL(column.InsertDefault))
+                if (IsDefaultValidForDDL(column.ColumnDefault))
                 {
                     sb.Append(" Default ");
-                    sb.Append(column.InsertDefault);
+                    sb.Append(column.ColumnDefault);
                 }
-                if (column.InsertDefault.Trim().Equals("null", StringComparison.InvariantCultureIgnoreCase) && !column.Nullable)
+                if (column.ColumnDefault.Trim().Equals("null", StringComparison.InvariantCultureIgnoreCase) && !column.Nullable)
                 {
                     sb.Append(" /* Warning! Column's default is null */");
                 }

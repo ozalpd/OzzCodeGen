@@ -2004,6 +2004,13 @@ this.Write(")");
         #line default
         #line hidden
         
+        #line 396 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
+this.Write(" \r\n");
+
+        
+        #line default
+        #line hidden
+        
         #line 397 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\TsqlStoredProcs.tt"
          }
         }

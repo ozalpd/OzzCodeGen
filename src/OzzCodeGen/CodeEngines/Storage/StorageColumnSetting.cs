@@ -309,9 +309,26 @@ namespace OzzCodeGen.CodeEngines.Storage
             {
                 _insertDefault = value;
                 RaisePropertyChanged(nameof(InsertDefault));
+                if (_columnDefault == null)
+                    RaisePropertyChanged(nameof(ColumnDefault));
             }
         }
         private string _insertDefault;
+
+        /// <summary>
+        /// Gets or sets the default value used in the database column definition.
+        /// Defaults to <see cref="InsertDefault"/> when not specified.
+        /// </summary>
+        public string ColumnDefault
+        {
+            get { return _columnDefault; }
+            set
+            {
+                _columnDefault = value;
+                RaisePropertyChanged(nameof(ColumnDefault));
+            }
+        }
+        private string _columnDefault;
 
 
         /// <summary>

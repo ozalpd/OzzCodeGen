@@ -393,7 +393,7 @@ protected void WriteUpdateStatement(StorageEntitySetting table, string pkeyValue
       And (<#= column.GetAlterCheckLine() #><#+ if(colNr == colsToCheck.Count()) {#>)<#+ } #>
 <#+     Write("\r\n");PushIndent("        ");
         } else {#>
-Or <#= column.GetAlterCheckLine() #><#+ if(colNr == colsToCheck.Count()) {#>)<#+ } #>
+Or <#= column.GetAlterCheckLine() #><#+ if(colNr == colsToCheck.Count()) {#>)<#+ } #> 
 <#+         }
         }
     PopIndent();
