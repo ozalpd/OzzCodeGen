@@ -182,7 +182,7 @@ namespace OzzCodeGen.CodeEngines.Storage
             AppendColumnNullability(column, sb);
 
             var foreignTable = GetForeignTable(column);
-            if (foreignTable != null)
+            if (foreignTable != null && !forLogTable /* in log tables Foreign Key References may cause trouble */)
             {
                 if (foreignTable.GetForeignTables().Contains(table))
                 {
