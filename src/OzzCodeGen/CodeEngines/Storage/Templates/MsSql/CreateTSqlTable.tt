@@ -42,12 +42,16 @@ Go
 <#  if (uniqueCols.Any()){ #>
 Create Unique Index [idx_uniq_<#= TableDefinition.TableName #>] On [<#= TableDefinition.SchemaName #>].[<#= TableDefinition.TableName #>](
 <#      idx = 0;
+        var nullableCols = uniqueCols.Where(c => c.Nullable);
         foreach (var col in uniqueCols){
             idx++;#>
     [<#= col.Name #>] <# if(col.SortDesc) {#>Desc<#} else {#>Asc<# } #><# if(idx<uniqueCols.Count()){ #>,
 <# } else { #>)<# } #>
+<#      }
+    WriteLine("");
+        if (nullableCols.Any()){ #>
+    Where <#= string.Join(" And ", nullableCols.Select(c => $"[{c.Name}] Is Not Null")) #>
 <#      } #>
-
 Go
 <#  } #>
 <#    if(TableDefinition.Name == "EntityUpdate" && columns.Where(c => c.Name == "UpdateDate").Any()) { #>
