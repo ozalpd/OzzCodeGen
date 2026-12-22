@@ -171,6 +171,12 @@ Engines check `Project.TargetPlatform` to adapt generated code. For example, `Ba
 | `ObjectiveC_Code_Generator` | Objective-C code generation. | ❌ Removed |
 | `Android_Code_Generator` | Android/Java code generation. | ❌ Removed |
 
+### SQL Server storage column settings
+
+- `ColumnDefault` supplies the default expression for a generated column definition. A null or empty value produces no default; it does not currently fall back to `InsertDefault`. The T-SQL generator excludes expressions containing `@` or `select`, and the literal `null`, from DDL defaults.
+- `InsertDefault` controls the value used by the generated insert procedure. When set, the corresponding `_Insert` parameter is omitted; leave it empty to accept a parameter, independently of `ColumnDefault`.
+- `UniqueIndex` selects columns for the generated composite unique index. `InsertOrUpdateMatch` selects columns for the generated `_InsertOrUpdate` matching condition for a store-generated numeric primary key when inheritance is disabled. Until individually set, each follows the legacy `Unique` setting.
+
 ## Migration Note: `CS_Model_Class_Generator` vs `Metadata_Class_Generator`
 
 - Use `CS_Model_Class_Generator` for **new projects**. It is the primary and actively evolved C# model-class generation path.

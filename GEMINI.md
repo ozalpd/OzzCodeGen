@@ -39,6 +39,7 @@ All five projects reside under `src/`:
 4. **Base class hierarchy & cross-engine reuse:**
    - Reuse `BaseCodeEngine` (`SqliteStorageCodeEngine`, `TSqlStorageCodeEngine`), `BaseAppInfraCodeEngine` (`InfrastructureFolder`, `ModelClassCodeEngine`, `QueryParamNamespaceName`), `BaseModelClassCodeEngine`, `BaseCsDbRepositoryEngine<T>`, `BaseMvvmCodeEngine`, `BaseCSharpEntitySetting<T>`, and `BaseCSharpPropertySetting` instead of duplicating lookup or setting logic.
    - Keep `InfrastructureFolder` platform-agnostic so generated MVVM/repository bases and contracts can be reused (e.g., WPF, future MAUI).
+   - For SQL Server storage settings, keep column DDL defaults (`ColumnDefault`) separate from insert-procedure defaults (`InsertDefault`), and unique-index selection (`UniqueIndex`) separate from insert-or-update matching (`InsertOrUpdateMatch`). See `.github/copilot-instructions.md` for current fallback behavior.
 5. **Naming & code conventions:**
    - Prefix reusable abstractions with `Base` (`BaseMvvmCodeEngine`); name templates language-first (`CSharpModelClassTemplate`, `WpfViewModelTemplate`); keep folder/namespace names short (`CsSqliteRepository`, `WpfMvvm`).
    - Use `RaisePropertyChanged(nameof(PropertyName))` instead of string literals.

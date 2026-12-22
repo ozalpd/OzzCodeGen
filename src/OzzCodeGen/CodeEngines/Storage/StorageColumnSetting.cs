@@ -317,7 +317,6 @@ namespace OzzCodeGen.CodeEngines.Storage
 
         /// <summary>
         /// Gets or sets the default value used in the database column definition.
-        /// Defaults to <see cref="InsertDefault"/> when not specified.
         /// </summary>
         public string ColumnDefault
         {
