@@ -18,7 +18,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CreateMsSqlDb : AbstractStorageTemplate
     {
@@ -30,21 +30,21 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
         {
             this.Write("@echo .\r\n@echo Creating Database...\r\n@sqlcmd -S ");
             
-            #line 9 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+            #line 9 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseServer));
             
             #line default
             #line hidden
             this.Write(" -d Master -E -Q \"CREATE DATABASE [");
             
-            #line 9 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+            #line 9 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
             
             #line default
             #line hidden
             this.Write("]\"\r\n@echo .\r\n");
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 
 int i = 0;
 if(!string.IsNullOrEmpty(CodeEngine.BeforeScripts))
@@ -104,14 +104,14 @@ if(!string.IsNullOrEmpty(CodeEngine.AfterScripts))
             this.Write("\r\n@echo .\r\n@echo * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * " +
                     "* * * * * * * *\r\n@echo *\r\n@echo * Create scripts for database ");
             
-            #line 68 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+            #line 68 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
             
             #line default
             #line hidden
             this.Write(" executed on Server ");
             
-            #line 68 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+            #line 68 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseServer));
             
             #line default
@@ -122,7 +122,7 @@ if(!string.IsNullOrEmpty(CodeEngine.AfterScripts))
             return this.GenerationEnvironment.ToString();
         }
         
-        #line 75 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 75 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 
 void WriteExecutingFile(string fileName, int counter = 0)
 {
@@ -132,42 +132,42 @@ void WriteExecutingFile(string fileName, int counter = 0)
         #line default
         #line hidden
         
-        #line 79 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 79 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("\r\n@echo .\r\n@echo .\r\n@echo ");
 
         
         #line default
         #line hidden
         
-        #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(counter));
 
         
         #line default
         #line hidden
         
-        #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(" - Executing ");
 
         
         #line default
         #line hidden
         
-        #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(fileName));
 
         
         #line default
         #line hidden
         
-        #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("...\r\n");
 
         
         #line default
         #line hidden
         
-        #line 84 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 84 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
  }
     if(fileName.EndsWith(".bat"))
     {
@@ -175,28 +175,28 @@ this.Write("...\r\n");
         #line default
         #line hidden
         
-        #line 86 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 86 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("@call ");
 
         
         #line default
         #line hidden
         
-        #line 87 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 87 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(fileName));
 
         
         #line default
         #line hidden
         
-        #line 87 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 87 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("\r\n");
 
         
         #line default
         #line hidden
         
-        #line 88 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 88 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
  }
     else if(fileName.EndsWith(".sql"))
     {
@@ -204,56 +204,56 @@ this.Write("\r\n");
         #line default
         #line hidden
         
-        #line 90 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 90 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("@sqlcmd -S ");
 
         
         #line default
         #line hidden
         
-        #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseServer));
 
         
         #line default
         #line hidden
         
-        #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(" -d ");
 
         
         #line default
         #line hidden
         
-        #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
 
         
         #line default
         #line hidden
         
-        #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(" -E -i ");
 
         
         #line default
         #line hidden
         
-        #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(fileName));
 
         
         #line default
         #line hidden
         
-        #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("\r\n");
 
         
         #line default
         #line hidden
         
-        #line 92 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 92 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
  }
     else
     {
@@ -261,28 +261,28 @@ this.Write("\r\n");
         #line default
         #line hidden
         
-        #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("@");
 
         
         #line default
         #line hidden
         
-        #line 95 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 95 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(fileName));
 
         
         #line default
         #line hidden
         
-        #line 95 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 95 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
 this.Write("\r\n");
 
         
         #line default
         #line hidden
         
-        #line 96 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
+        #line 96 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateMsSqlDb.tt"
  }
 }
  

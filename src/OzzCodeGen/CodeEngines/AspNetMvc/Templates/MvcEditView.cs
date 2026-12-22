@@ -23,7 +23,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class MvcEditView : AbstractMvcView
     {
@@ -34,7 +34,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
         public override string TransformText()
         {
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
 
 var properties = CreateForm ?
         Entity.DisplayColumns.Where(e => e.InCreateView) :
@@ -52,82 +52,82 @@ WriteUsingNamespaces();
             #line hidden
             this.Write("@model ");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(modelName));
             
             #line default
             #line hidden
             this.Write("\r\n@{\r\n");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if(!PartialView || PartialContainer) { 
             
             #line default
             #line hidden
             this.Write("    ViewBag.Title = ");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntityResource));
             
             #line default
             #line hidden
             this.Write(".");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(formTypeName));
             
             #line default
             #line hidden
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(Entity.Name));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 27 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } else if (PartialView){ 
             
             #line default
             #line hidden
             this.Write("    bool modal = ViewBag.Modal ?? false;\r\n");
             
-            #line 29 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 29 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             this.Write("}\r\n");
             
-            #line 31 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 31 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if(!PartialView || PartialContainer) { 
             
             #line default
             #line hidden
             this.Write("<h2 class=\"offset-lg-2 offset-md-3 offset-sm-3\">@ViewBag.Title</h2>\r\n");
             
-            #line 33 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 34 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 34 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if (PartialContainer){ 
             
             #line default
             #line hidden
             this.Write("@Html.Partial(\"");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(PartialViewName));
             
             #line default
             #line hidden
             this.Write("\")\r\n");
             
-            #line 36 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 36 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } else { 
             
             #line default
@@ -136,7 +136,7 @@ WriteUsingNamespaces();
                     ")\r\n{\r\n    @Html.AntiForgeryToken()\r\n\r\n    <div class=\"form\">\r\n        @Html.Vali" +
                     "dationSummary(true)\r\n        @Html.HiddenFor(model => model.Id)\r\n\r\n");
             
-            #line 45 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 45 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
 
 int visibleFields = 0; //visibleFields
 foreach (var property in properties)
@@ -149,14 +149,14 @@ foreach (var property in properties)
             #line hidden
             this.Write("        @Html.HiddenFor(m => m.");
             
-            #line 52 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 52 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(")\r\n");
             
-            #line 53 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 53 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   }
     else
     {
@@ -168,7 +168,7 @@ foreach (var property in properties)
             #line hidden
             this.Write("        <div class=\"row mb-3\">\r\n            @Html.LabelFor(model => model.");
             
-            #line 60 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 60 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
@@ -176,14 +176,14 @@ foreach (var property in properties)
             this.Write(", htmlAttributes: new { @class = \"col-form-label col-lg-2 col-md-3 col-sm-3\" })\r\n" +
                     "            <div class=\"");
             
-            #line 61 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 61 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(editDivClass));
             
             #line default
             #line hidden
             this.Write("\">\r\n");
             
-            #line 62 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 62 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       if (useFor == "DropDownList")
         { 
             
@@ -191,7 +191,7 @@ foreach (var property in properties)
             #line hidden
             this.Write("                @Html.DropDownListFor(m => m.");
             
-            #line 64 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 64 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
@@ -199,21 +199,21 @@ foreach (var property in properties)
             this.Write(", null, ActionStrings.SelectPlease, htmlAttributes: new { @class = \"form-control\"" +
                     "");
             
-            #line 64 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 64 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(autoFocus));
             
             #line default
             #line hidden
             this.Write(" })\r\n");
             
-            #line 65 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 65 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } else if (useFor == "ReadOnlyDisplay") { visibleFields--; 
             
             #line default
             #line hidden
             this.Write("                @Html.EditorFor(m => m.");
             
-            #line 66 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 66 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
@@ -221,97 +221,97 @@ foreach (var property in properties)
             this.Write(", new { htmlAttributes = new { @class = \"form-control\", @readonly = \"readonly\" } " +
                     "})\r\n");
             
-            #line 67 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 67 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } else if (useFor == "ImageUpload") { visibleFields--; 
             
             #line default
             #line hidden
             this.Write("                @Html.Partial(\"_ImageUpload\", new ImageUploadViewModel(\"");
             
-            #line 68 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 68 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("\", Model.");
             
-            #line 68 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 68 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("))\r\n");
             
-            #line 69 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 69 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } else if (useFor == "TextBox") { 
             
             #line default
             #line hidden
             this.Write("                @Html.TextBoxFor(m => m.");
             
-            #line 70 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 70 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(", new { @class = \"form-control\", autocomplete = \"off\"");
             
-            #line 70 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 70 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(autoFocus));
             
             #line default
             #line hidden
             this.Write(" })\r\n");
             
-            #line 71 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 71 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } else if (useFor == "TextArea") { 
             
             #line default
             #line hidden
             this.Write("                @Html.TextAreaFor(m => m.");
             
-            #line 72 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 72 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(", 4, 1, new { @class = \"form-control\", autocomplete = \"off\"");
             
-            #line 72 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 72 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(autoFocus));
             
             #line default
             #line hidden
             this.Write(" })\r\n");
             
-            #line 73 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 73 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } else { 
             
             #line default
             #line hidden
             this.Write("                @Html.EditorFor(m => m.");
             
-            #line 74 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 74 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(", new { htmlAttributes = new { @class = \"form-control\", autocomplete = \"off\"");
             
-            #line 74 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 74 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(autoFocus));
             
             #line default
             #line hidden
             this.Write(" } })\r\n");
             
-            #line 75 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 75 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } 
             
             #line default
             #line hidden
             
-            #line 76 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 76 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       if (property.HasValidation)
         { 
             
@@ -319,28 +319,28 @@ foreach (var property in properties)
             #line hidden
             this.Write("                @Html.ValidationMessageFor(m => m.");
             
-            #line 78 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 78 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(", \"\", new { @class = \"text-danger\" })\r\n");
             
-            #line 79 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 79 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
       } 
             
             #line default
             #line hidden
             this.Write("            </div>\r\n        </div>\r\n");
             
-            #line 82 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 82 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   }
 } 
             
             #line default
             #line hidden
             
-            #line 84 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 84 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if(PartialView) { 
             
             #line default
@@ -349,41 +349,41 @@ foreach (var property in properties)
                     "e.unobtrusive.min.js\"></script>\r\n        }\r\n        else\r\n        {\r\n           " +
                     " @Html.Partial(\"_SaveButtonsPartial\")\r\n        }\r\n");
             
-            #line 93 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 93 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } else { 
             
             #line default
             #line hidden
             this.Write("        @Html.Partial(\"");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(MvcPartialSaveButtons.ViewName));
             
             #line default
             #line hidden
             this.Write("\")\r\n");
             
-            #line 95 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 95 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             this.Write("    </div>\r\n}\r\n");
             
-            #line 98 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 98 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 99 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 99 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if(!PartialView || PartialContainer) { 
             
             #line default
             #line hidden
             this.Write("@section Scripts\r\n{\r\n    @Scripts.Render(\"~/bundles/jqueryval\")\r\n");
             
-            #line 103 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 103 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if(properties.Where(p => p.UseForCreate == "ImageUpload" || p.UseForEdit == "ImageUpload").Any())
     { 
             
@@ -392,14 +392,14 @@ foreach (var property in properties)
             this.Write("    @Scripts.Render(\"~/bundles/angular\")\r\n    @Scripts.Render(\"~/bundles/fileUplo" +
                     "ad\")\r\n");
             
-            #line 107 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 107 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             this.Write("}\r\n");
             
-            #line 109 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 109 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   if(properties.Where(p => p.UseForCreate == "ImageUpload" || p.UseForEdit == "ImageUpload").Any())
     { 
             
@@ -408,47 +408,47 @@ foreach (var property in properties)
             this.Write("@section styles{\r\n    <link href=\"~/Content/fileupload.css\" rel=\"stylesheet\" />\r\n" +
                     "}\r\n");
             
-            #line 114 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 114 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 115 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 115 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 116 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 116 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
  if((PartialView || !PartialContainer) && decimalProperties.Any()) { 
             
             #line default
             #line hidden
             this.Write("<script>\r\n    setTimeout(function () {\r\n");
             
-            #line 119 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 119 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
  foreach (var property in decimalProperties) { 
             
             #line default
             #line hidden
             this.Write("        $(\'#");
             
-            #line 120 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 120 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("\').rules(\"remove\", \"number\");\r\n");
             
-            #line 121 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 121 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
      } 
             
             #line default
             #line hidden
             this.Write("    }, 600);\r\n</script>\r\n");
             
-            #line 124 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
+            #line 124 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcEditView.tt"
   } 
             
             #line default

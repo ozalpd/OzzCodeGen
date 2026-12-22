@@ -18,7 +18,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class Additionals : AbstractStorageTemplate
     {
@@ -30,14 +30,14 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates
         {
             this.Write("/*\r\n   Additional setup commands for database ");
             
-            #line 8 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
+            #line 8 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
             
             #line default
             #line hidden
             this.Write("\r\n*/\r\n");
             
-            #line 10 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
+            #line 10 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
 
 	int i = 0;
 	foreach (var command in CodeEngine.AdditionalCommands)
@@ -48,21 +48,21 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates
             #line hidden
             this.Write("Print \'Executing command ");
             
-            #line 15 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
+            #line 15 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(i));
             
             #line default
             #line hidden
             this.Write("...\'\r\n");
             
-            #line 16 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
+            #line 16 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(command));
             
             #line default
             #line hidden
             this.Write("\r\nGo\r\n");
             
-            #line 18 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
+            #line 18 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\Additionals.tt"
  } 
             
             #line default

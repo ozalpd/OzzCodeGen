@@ -24,7 +24,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class XamlViewTemplate : AbstractTemplate
     {
@@ -35,7 +35,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         public override string TransformText()
         {
             
-            #line 12 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 12 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   var properties = GetProperties().ToList();
     var focusProperty = GetFocusProperty();
     var enumTypeNames = EntitySetting.GetEnumTypeNames().ToList();
@@ -51,14 +51,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("<");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(BaseClassDeclaration));
             
             #line default
             #line hidden
             this.Write(" x:Class=\"");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetFullClassName()));
             
             #line default
@@ -70,104 +70,104 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         xmlns:mc=""http://schemas.openxmlformats.org/markup-compatibility/2006""
         xmlns:local=""clr-namespace:");
             
-            #line 27 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetNamespace()));
             
             #line default
             #line hidden
             this.Write("\"\r\n");
             
-            #line 28 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 28 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (!string.IsNullOrEmpty(LocalizationNamespaceDeclaration)) { 
             
             #line default
             #line hidden
             this.Write("        xmlns:i18n=\"");
             
-            #line 29 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 29 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(LocalizationNamespaceDeclaration));
             
             #line default
             #line hidden
             this.Write("\"\r\n");
             
-            #line 30 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 30 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 31 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 31 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (!string.IsNullOrEmpty(BaseClassNamespaceDeclaration)) { 
             
             #line default
             #line hidden
             this.Write("        xmlns:base=\"");
             
-            #line 32 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 32 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(BaseClassNamespaceDeclaration));
             
             #line default
             #line hidden
             this.Write("\"\r\n");
             
-            #line 33 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("        Title=\"");
             
-            #line 34 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 34 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetTitle()));
             
             #line default
             #line hidden
             this.Write("\"\r\n        Height=\"");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(minHeight));
             
             #line default
             #line hidden
             this.Write("\" Width=\"");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(minWidth));
             
             #line default
             #line hidden
             this.Write("\" MinHeight=\"");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(minHeight));
             
             #line default
             #line hidden
             this.Write("\" MinWidth=\"");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(minWidth));
             
             #line default
             #line hidden
             this.Write("\"\r\n        WindowStartupLocation=\"CenterOwner\"\r\n");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (focusProperty != null) { 
             
             #line default
             #line hidden
             this.Write("        FocusManager.FocusedElement=\"{Binding ElementName=");
             
-            #line 38 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 38 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetElementName(focusProperty)));
             
             #line default
             #line hidden
             this.Write("}\"\r\n");
             
-            #line 39 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 39 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
             
             #line default
@@ -175,35 +175,35 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("        mc:Ignorable=\"d\">\r\n    <Grid Margin=\"8,12\">\r\n        <Grid.ColumnDefiniti" +
                     "ons>\r\n");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   for (int i = 0; i < ColumnLayout; i++) { 
             
             #line default
             #line hidden
             this.Write("            <ColumnDefinition Width=\"Auto\" />\r\n");
             
-            #line 45 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 45 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
       if (TemplateType == MvvmTemplate.Detail) { 
             
             #line default
             #line hidden
             this.Write("            <ColumnDefinition Width=\"Auto\" MinWidth=\"96\" />\r\n");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
       } 
             
             #line default
             #line hidden
             this.Write("            <ColumnDefinition Width=\"*\" />\r\n");
             
-            #line 49 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 49 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("        </Grid.ColumnDefinitions>\r\n        <Grid.RowDefinitions>\r\n");
             
-            #line 52 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 52 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   foreach (var prop in properties.Where(p => !p.IsKey)) {
         if (prop.IsMultiLine) {
             rowIdx = -1; 
@@ -212,14 +212,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("            <RowDefinition Height=\"*\" />\r\n");
             
-            #line 56 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 56 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
       } else if (rowIdx % ColumnLayout == 0) { 
             
             #line default
             #line hidden
             this.Write("            <RowDefinition Height=\"Auto\" />\r\n");
             
-            #line 58 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 58 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
      }
         rowIdx++;
     } 
@@ -227,28 +227,28 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line default
             #line hidden
             
-            #line 61 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 61 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (anyMultiLine) { 
             
             #line default
             #line hidden
             this.Write("            <RowDefinition Height=\"Auto\" />\r\n");
             
-            #line 63 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 63 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else { 
             
             #line default
             #line hidden
             this.Write("            <RowDefinition Height=\"*\" />\r\n");
             
-            #line 65 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 65 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("        </Grid.RowDefinitions>\r\n");
             
-            #line 67 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 67 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   rowIdx = 0;
     rowNr = 0;
     colNr = 0;
@@ -269,14 +269,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("\r\n        <TextBlock Grid.Column=\"");
             
-            #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(colNr));
             
             #line default
             #line hidden
             this.Write("\" Grid.Row=\"");
             
-            #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
             
             #line default
@@ -284,14 +284,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("\" FontWeight=\"Bold\"\r\n                   Style=\"{StaticResource RightAlignedTextBl" +
                     "ockStyle}\" Text=\"{x:Static i18n:LocalizedStrings.");
             
-            #line 84 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 84 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(labelBinding));
             
             #line default
             #line hidden
             this.Write("}\"/>\r\n");
             
-            #line 85 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 85 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
       if (prop.IsBoolean) {
             WriteCheckBox(prop, colNr, rowNr, isReadOnly);
         } else if (TemplateType == MvvmTemplate.Detail) {
@@ -306,35 +306,35 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("        <DatePicker ");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetElementName(prop, true)));
             
             #line default
             #line hidden
             this.Write("Grid.Row=\"");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
             
             #line default
             #line hidden
             this.Write("\" Grid.Column=\"");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
             
             #line default
             #line hidden
             this.Write("\" Margin=\"0,-2,0,16\"\r\n                    SelectedDate=\"{Binding ");
             
-            #line 95 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 95 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
             
             #line default
             #line hidden
             this.Write(", UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}\"/>\r\n");
             
-            #line 96 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 96 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (isEnum || (prop.IsForeignKey && lookupEntity != null)) {
         string itemsSource = isEnum ? $"{enumName}Values" : lookupEntity.Name.Pluralize();
         string memberPath = isEnum ? "DisplayValue" : lookupEntity.EntityDefinition.DisplayMember;
@@ -344,21 +344,21 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("        <ComboBox ");
             
-            #line 100 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 100 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetElementName(prop, true)));
             
             #line default
             #line hidden
             this.Write("Grid.Row=\"");
             
-            #line 100 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 100 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
             
             #line default
             #line hidden
             this.Write("\" Grid.Column=\"");
             
-            #line 100 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 100 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
             
             #line default
@@ -366,28 +366,28 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("\"\r\n                  Style=\"{StaticResource ValidationComboBoxStyle}\"\r\n          " +
                     "        ItemsSource=\"{Binding ");
             
-            #line 102 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 102 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(itemsSource));
             
             #line default
             #line hidden
             this.Write("}\"\r\n                  DisplayMemberPath=\"");
             
-            #line 103 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 103 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(memberPath));
             
             #line default
             #line hidden
             this.Write("\"\r\n                  SelectedValuePath=\"");
             
-            #line 104 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 104 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(valuePath));
             
             #line default
             #line hidden
             this.Write("\"\r\n                  SelectedValue=\"{Binding ");
             
-            #line 105 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 105 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
             
             #line default
@@ -395,7 +395,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write(", Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=T" +
                     "rue}\"/>\r\n");
             
-            #line 106 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 106 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (prop.IsSimpleOrString) {
         WriteEditableTextBox(prop, colNr, rowNr);
     }
@@ -415,14 +415,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("\r\n        <StackPanel Grid.Row=\"");
             
-            #line 121 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 121 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
             
             #line default
             #line hidden
             this.Write("\" Grid.ColumnSpan=\"");
             
-            #line 121 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 121 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(colSpan + 1));
             
             #line default
@@ -430,7 +430,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("\" Orientation=\"Horizontal\" HorizontalAlignment=\"Right\" Margin=\"0,6\" VerticalAlign" +
                     "ment=\"Bottom\">\r\n            <Button Content=\"");
             
-            #line 122 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 122 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetActionString("OK")));
             
             #line default
@@ -438,21 +438,21 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("\" Width=\"90\" Margin=\"0,0,18,0\" IsDefault=\"True\" IsEnabled=\"{Binding IsValid}\" Cli" +
                     "ck=\"OkButton_Click\" />\r\n            <Button Content=\"");
             
-            #line 123 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 123 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetActionString("Cancel")));
             
             #line default
             #line hidden
             this.Write("\" Width=\"90\" IsCancel=\"True\" />\r\n        </StackPanel>\r\n");
             
-            #line 125 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 125 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
    } 
             
             #line default
             #line hidden
             this.Write("    </Grid>\r\n</");
             
-            #line 127 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+            #line 127 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(BaseClassDeclaration));
             
             #line default
@@ -461,7 +461,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             return this.GenerationEnvironment.ToString();
         }
         
-        #line 128 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 128 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 void WritePropInTextBlock(WpfMvvmPropertySetting prop, int colNr, int rowNr) {
     int colSpan = ColumnLayout * 2 - 1;
@@ -471,387 +471,387 @@ void WritePropInTextBlock(WpfMvvmPropertySetting prop, int colNr, int rowNr) {
         #line default
         #line hidden
         
-        #line 132 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 132 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("        <TextBlock Grid.Column=\"");
 
         
         #line default
         #line hidden
         
-        #line 133 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 133 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
 
         
         #line default
         #line hidden
         
-        #line 133 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 133 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" Grid.Row=\"");
 
         
         #line default
         #line hidden
         
-        #line 133 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 133 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
 
         
         #line default
         #line hidden
         
-        #line 133 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 133 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 134 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 134 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if(prop.IsMultiLine && colSpan > 1) { //ReadOnly MultiLine 
         
         #line default
         #line hidden
         
-        #line 134 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 134 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Grid.ColumnSpan=\"");
 
         
         #line default
         #line hidden
         
-        #line 135 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 135 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colSpan));
 
         
         #line default
         #line hidden
         
-        #line 135 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 135 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" TextWrapping=\"Wrap\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 136 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 136 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (prop.IsMultiLine) { //ReadOnly MultiLine No ColumnSpan 
         
         #line default
         #line hidden
         
-        #line 136 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 136 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   TextWrapping=\"Wrap\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 138 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 138 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 139 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 139 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (prop.IsDateTime) { //ReadOnly DateTime 
         
         #line default
         #line hidden
         
-        #line 139 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 139 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 140 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 140 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetBindingName(prop)));
 
         
         #line default
         #line hidden
         
-        #line 140 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 140 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", StringFormat=\\{0:yyyy-MM-dd HH:mm\\}, Mode=OneWay}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 141 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 141 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (prop.IsDecimalNumeric) { 
         
         #line default
         #line hidden
         
-        #line 141 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 141 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 142 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 142 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetBindingName(prop)));
 
         
         #line default
         #line hidden
         
-        #line 142 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 142 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", StringFormat=\\{0:N2\\}, Mode=OneWay}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 143 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 143 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (!prop.IsForeignKey && !isEnum && (prop.IsIntegerNumeric)) { 
         
         #line default
         #line hidden
         
-        #line 143 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 143 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 144 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 144 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetBindingName(prop)));
 
         
         #line default
         #line hidden
         
-        #line 144 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 144 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", StringFormat=\\{0:D\\}, Mode=OneWay}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 145 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 145 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else { 
         
         #line default
         #line hidden
         
-        #line 145 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 145 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 146 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 146 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetBindingName(prop)));
 
         
         #line default
         #line hidden
         
-        #line 146 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 146 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", Mode=OneWay}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 147 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 147 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   }
      if (!prop.IsForeignKey && !isEnum && (prop.IsDecimalNumeric || prop.IsIntegerNumeric)) { 
         
         #line default
         #line hidden
         
-        #line 148 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 148 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Style=\"{StaticResource RightAlignedTextBlockStyle}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 150 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 150 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 150 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 150 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                   Margin=\"0,0,0,8\"/>\r\n");
 
         
         #line default
         #line hidden
         
-        #line 152 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 152 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 } 
         
         #line default
         #line hidden
         
-        #line 154 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 154 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 void WriteEditableTextBox(WpfMvvmPropertySetting prop, int colNr, int rowNr) {
         
         #line default
         #line hidden
         
-        #line 155 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 155 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("        <TextBox ");
 
         
         #line default
         #line hidden
         
-        #line 156 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 156 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetElementName(prop, true)));
 
         
         #line default
         #line hidden
         
-        #line 156 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 156 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("Grid.Row=\"");
 
         
         #line default
         #line hidden
         
-        #line 156 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 156 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
 
         
         #line default
         #line hidden
         
-        #line 156 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 156 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" Grid.Column=\"");
 
         
         #line default
         #line hidden
         
-        #line 156 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 156 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
 
         
         #line default
         #line hidden
         
-        #line 156 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 156 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 157 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 157 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (prop.IsDecimalNumeric) { 
         
         #line default
         #line hidden
         
-        #line 157 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 157 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 PreviewTextInput=\"DecimalTextBox_PreviewTextInput\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 159 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 159 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (prop.IsIntegerNumeric) { 
         
         #line default
         #line hidden
         
-        #line 159 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 159 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 PreviewTextInput=\"IntegerTextBox_PreviewTextInput\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 161 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 161 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   }
      if (prop.IsDecimalNumeric || prop.IsIntegerNumeric) {
         
         #line default
         #line hidden
         
-        #line 162 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 162 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 163 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 163 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
 
         
         #line default
         #line hidden
         
-        #line 163 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 163 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", UpdateSourceTrigger=LostFocus, ValidatesOnNotifyDataErrors=True}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 164 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 164 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else { 
         
         #line default
         #line hidden
         
-        #line 164 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 164 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 165 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 165 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
 
         
         #line default
         #line hidden
         
-        #line 165 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 165 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 166 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 166 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 166 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 166 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Style=\"{StaticResource ValidationTextBoxStyle}\"/>\r\n");
 
         
         #line default
         #line hidden
         
-        #line 168 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 168 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 } 
         
         #line default
         #line hidden
         
-        #line 170 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 170 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 void WriteReadOnlyTextBox(WpfMvvmPropertySetting prop, int colNr, int rowNr) {
     int colSpan = ColumnLayout * 2 - 1;
@@ -860,162 +860,162 @@ void WriteReadOnlyTextBox(WpfMvvmPropertySetting prop, int colNr, int rowNr) {
         #line default
         #line hidden
         
-        #line 173 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 173 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("        <TextBox Grid.Row=\"");
 
         
         #line default
         #line hidden
         
-        #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
 
         
         #line default
         #line hidden
         
-        #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" Grid.Column=\"");
 
         
         #line default
         #line hidden
         
-        #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
 
         
         #line default
         #line hidden
         
-        #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 175 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 175 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if(prop.IsMultiLine && colSpan > 1) { //ReadOnly MultiLine 
         
         #line default
         #line hidden
         
-        #line 175 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 175 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Grid.ColumnSpan=\"");
 
         
         #line default
         #line hidden
         
-        #line 176 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 176 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colSpan));
 
         
         #line default
         #line hidden
         
-        #line 176 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 176 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" TextWrapping=\"Wrap\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 177 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 177 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else if (prop.IsMultiLine) { //ReadOnly MultiLine No ColumnSpan 
         
         #line default
         #line hidden
         
-        #line 177 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 177 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 TextWrapping=\"Wrap\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 179 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 179 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 180 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 180 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (prop.IsDateTime) { //ReadOnly DateTime 
         
         #line default
         #line hidden
         
-        #line 180 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 180 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 181 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 181 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetBindingName(prop)));
 
         
         #line default
         #line hidden
         
-        #line 181 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 181 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", StringFormat=\\{0:yyyy-MM-dd HH:mm\\}, Mode=OneWay}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 182 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 182 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else { 
         
         #line default
         #line hidden
         
-        #line 182 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 182 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 183 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 183 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetBindingName(prop)));
 
         
         #line default
         #line hidden
         
-        #line 183 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 183 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", Mode=OneWay}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 184 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 184 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 184 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 184 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Style=\"{StaticResource ReadOnlyTextBoxStyle}\"/>\r\n");
 
         
         #line default
         #line hidden
         
-        #line 186 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 186 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 } 
         
         #line default
         #line hidden
         
-        #line 188 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 188 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 void WriteMultiLineEditableTextBox(WpfMvvmPropertySetting prop, int colNr, int rowNr) {
     int colSpan = ColumnLayout * 2 - 1; 
@@ -1023,117 +1023,117 @@ void WriteMultiLineEditableTextBox(WpfMvvmPropertySetting prop, int colNr, int r
         #line default
         #line hidden
         
-        #line 190 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 190 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("        <TextBox ");
 
         
         #line default
         #line hidden
         
-        #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(GetElementName(prop, true)));
 
         
         #line default
         #line hidden
         
-        #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("Grid.Row=\"");
 
         
         #line default
         #line hidden
         
-        #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
 
         
         #line default
         #line hidden
         
-        #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" Grid.Column=\"");
 
         
         #line default
         #line hidden
         
-        #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
 
         
         #line default
         #line hidden
         
-        #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\"\r\n                 Style=\"{StaticResource ValidationMutliLineTextBoxStyle}\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 193 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 193 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if(colSpan > 1) { 
         
         #line default
         #line hidden
         
-        #line 193 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 193 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Grid.ColumnSpan=\"");
 
         
         #line default
         #line hidden
         
-        #line 194 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 194 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colSpan));
 
         
         #line default
         #line hidden
         
-        #line 194 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 194 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 195 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 195 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 195 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 195 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                 Text=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 196 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 196 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
 
         
         #line default
         #line hidden
         
-        #line 196 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 196 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}\"/>\r\n");
 
         
         #line default
         #line hidden
         
-        #line 197 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 197 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 } 
         
         #line default
         #line hidden
         
-        #line 199 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 199 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 void WriteCheckBox(WpfMvvmPropertySetting prop, int colNr, int rowNr, bool isReadOnly) {
     string margin = TemplateType == MvvmTemplate.Detail ? "0,0,0,8" : "0,0,0,22";
@@ -1142,116 +1142,116 @@ void WriteCheckBox(WpfMvvmPropertySetting prop, int colNr, int rowNr, bool isRea
         #line default
         #line hidden
         
-        #line 202 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 202 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("        <CheckBox Grid.Row=\"");
 
         
         #line default
         #line hidden
         
-        #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(rowNr));
 
         
         #line default
         #line hidden
         
-        #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" Grid.Column=\"");
 
         
         #line default
         #line hidden
         
-        #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(colNr + 1));
 
         
         #line default
         #line hidden
         
-        #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\" Margin=\"");
 
         
         #line default
         #line hidden
         
-        #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(margin));
 
         
         #line default
         #line hidden
         
-        #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("\"\r\n");
 
         
         #line default
         #line hidden
         
-        #line 204 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 204 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   if (isReadOnly) { 
         
         #line default
         #line hidden
         
-        #line 204 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 204 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                  IsEnabled=\"False\" IsChecked=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 205 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 205 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
 
         
         #line default
         #line hidden
         
-        #line 205 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 205 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(", Mode=OneWay}\" />\r\n");
 
         
         #line default
         #line hidden
         
-        #line 206 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 206 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } else { 
         
         #line default
         #line hidden
         
-        #line 206 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 206 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("                  IsChecked=\"{Binding ");
 
         
         #line default
         #line hidden
         
-        #line 207 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 207 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(prop.Name));
 
         
         #line default
         #line hidden
         
-        #line 207 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 207 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 this.Write("}\" />\r\n");
 
         
         #line default
         #line hidden
         
-        #line 208 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 208 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
   } 
         
         #line default
         #line hidden
         
-        #line 209 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
+        #line 209 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt"
 
 } 
         

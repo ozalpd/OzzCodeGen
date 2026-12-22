@@ -22,7 +22,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class QueryParametersTemplate : BaseCSharpModelClassTemplate
     {
@@ -33,21 +33,21 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
         public override string TransformText()
         {
             
-            #line 10 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 10 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   if (CodeEngine.UseResourceFiles && CodeEngine.ResxEngine != null) { 
             
             #line default
             #line hidden
             this.Write("using ");
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.ResxEngine.NamespaceName));
             
             #line default
             #line hidden
             this.Write(";\r\n\r\n");
             
-            #line 13 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 13 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
 	} 
             
             #line default
@@ -62,14 +62,14 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
 //----------------------------------------------------------------------------------
 ");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   if (EntitySetting == null) { //If no EntitySetting passed that means we are generating QueryParameters class not derived one 
             
             #line default
             #line hidden
             this.Write("namespace ");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(NamespaceName));
             
             #line default
@@ -77,14 +77,14 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("\r\n{\r\n    /// <summary>\r\n    /// Represents the query parameters for pagination an" +
                     "d searching.\r\n    /// </summary>\r\n    public partial class ");
             
-            #line 28 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 28 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n        public ");
             
-            #line 30 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 30 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
@@ -92,7 +92,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("()\r\n        {\r\n            Page = 1;\r\n            PageSize = 20;\r\n        }\r\n\r\n  " +
                     "      /// <summary>\r\n        /// Initializes a new instance of the <see cref=\"");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
@@ -101,14 +101,14 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
                     "   /// <param name=\"queryParameters\">The query parameters to copy values from.</" +
                     "param>\r\n        public ");
             
-            #line 40 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 40 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 40 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 40 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
@@ -135,7 +135,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
                     "ge, total pages.\r\n        /// </summary>\r\n        public string PageInfo\r\n      " +
                     "  {\r\n            get\r\n            {\r\n                if (TotalCount == 0)\r\n");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   if (CodeEngine.UseResourceFiles && CodeEngine.ResxEngine != null) { 
             
             #line default
@@ -143,7 +143,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("                    return $\"{CommonStrings.Page} 0 / 0 \";\r\n\r\n                ret" +
                     "urn $\"{CommonStrings.Page} {Page} / {PageCount}\";\r\n");
             
-            #line 98 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 98 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
 	} else { 
             
             #line default
@@ -151,7 +151,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("                    return \"No results found\";\r\n\r\n                return $\"Page {" +
                     "Page} / {PageCount} \";\r\n");
             
-            #line 102 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 102 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
 	} 
             
             #line default
@@ -169,7 +169,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
                 if (TotalCount == 0)
 ");
             
-            #line 114 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 114 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   if (CodeEngine.UseResourceFiles && CodeEngine.ResxEngine != null) { 
             
             #line default
@@ -177,7 +177,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("                    return MessageStrings.NoResults;\r\n\r\n                return $\"" +
                     "{CommonStrings.TotalRecords}: {TotalCount}\";\r\n");
             
-            #line 118 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 118 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
 	} else { 
             
             #line default
@@ -185,7 +185,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("                    return \"No results found\";\r\n\r\n                return $\"Total " +
                     "Records: {TotalCount}\";\r\n");
             
-            #line 122 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 122 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
 	} 
             
             #line default
@@ -235,7 +235,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
 }
 ");
             
-            #line 166 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 166 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   }
     else
     {
@@ -247,54 +247,54 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             #line hidden
             this.Write("using ");
             
-            #line 172 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 172 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.NamespaceName));
             
             #line default
             #line hidden
             this.Write(";\r\n\r\nnamespace ");
             
-            #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(NamespaceName));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    /// <summary>\r\n    /// Represents the query parameters for the ");
             
-            #line 177 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 177 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" entity.\r\n    /// </summary>\r\n    public partial class ");
             
-            #line 179 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 179 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             
-            #line 179 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 179 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
             #line hidden
             this.Write(" : ");
             
-            #line 179 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 179 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n        public ");
             
-            #line 181 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 181 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             
-            #line 181 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 181 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
@@ -302,13 +302,13 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write("() { }\r\n\r\n        /// <summary>\r\n        /// Initializes a new instance of the <s" +
                     "ee cref=\"");
             
-            #line 184 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 184 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             
-            #line 184 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 184 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
@@ -317,26 +317,26 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
                     "   /// <param name=\"queryParameters\">The query parameters to copy values from.</" +
                     "param>\r\n        public ");
             
-            #line 187 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 187 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             
-            #line 187 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 187 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 187 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 187 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             
-            #line 187 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 187 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
@@ -344,138 +344,138 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             this.Write(" queryParameters) : base(queryParameters)\r\n        {\r\n            if (queryParame" +
                     "ters != null && queryParameters is ");
             
-            #line 189 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 189 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             
-            #line 189 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 189 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.QueryParamClassName));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 189 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 189 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("QueryParams)\r\n            {\r\n");
             
-            #line 191 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 191 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   foreach (var property in nonRangeProperties) { 
             
             #line default
             #line hidden
             this.Write("                ");
             
-            #line 192 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 192 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" = ");
             
-            #line 192 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 192 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("QueryParams.");
             
-            #line 192 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 192 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 193 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 193 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     } 
             
             #line default
             #line hidden
             
-            #line 194 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 194 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   foreach (var item in rangeProperties) { 
             
             #line default
             #line hidden
             this.Write("                ");
             
-            #line 195 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 195 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.Name));
             
             #line default
             #line hidden
             this.Write("Min = ");
             
-            #line 195 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 195 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("QueryParams.");
             
-            #line 195 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 195 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.Name));
             
             #line default
             #line hidden
             this.Write("Min;\r\n                ");
             
-            #line 196 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 196 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.Name));
             
             #line default
             #line hidden
             this.Write("Max = ");
             
-            #line 196 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 196 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("QueryParams.");
             
-            #line 196 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 196 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.Name));
             
             #line default
             #line hidden
             this.Write("Max;\r\n");
             
-            #line 197 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 197 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     } 
             
             #line default
             #line hidden
             this.Write("            }\r\n        }\r\n\r\n");
             
-            #line 201 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 201 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   foreach (var property in nonRangeProperties) { 
             
             #line default
             #line hidden
             this.Write("        public ");
             
-            #line 202 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 202 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetTypeName(getReturnType:true)));
             
             #line default
             #line hidden
             this.Write("? ");
             
-            #line 202 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 202 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" { get; set; }\r\n");
             
-            #line 203 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 203 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     }
     foreach (var item in rangeProperties) { 
             
@@ -483,35 +483,35 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
             #line hidden
             this.Write("        public ");
             
-            #line 205 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 205 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.GetNullableTypeName()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 205 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 205 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.Name));
             
             #line default
             #line hidden
             this.Write("Min { get; set; }\r\n        public ");
             
-            #line 206 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 206 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.GetNullableTypeName()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 206 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 206 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(item.Name));
             
             #line default
             #line hidden
             this.Write("Max { get; set; }\r\n");
             
-            #line 207 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 207 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   } 
             
             #line default
@@ -520,48 +520,48 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
                     "sAnySearchCriteria = base.HasAnySearchCriteria();\r\n            if (_hasAnySearch" +
                     "Criteria) return true;\r\n\r\n");
             
-            #line 214 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 214 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   foreach (var property in nonRangeProperties) { 
             
             #line default
             #line hidden
             this.Write("            _hasAnySearchCriteria = _hasAnySearchCriteria || ");
             
-            #line 215 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 215 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(".HasValue;\r\n");
             
-            #line 216 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 216 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     } 
             
             #line default
             #line hidden
             
-            #line 217 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 217 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
   foreach (var property in rangeProperties) { 
             
             #line default
             #line hidden
             this.Write("            _hasAnySearchCriteria = _hasAnySearchCriteria || ");
             
-            #line 218 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 218 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("Min.HasValue || ");
             
-            #line 218 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 218 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("Max.HasValue;\r\n");
             
-            #line 219 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 219 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     } 
             
             #line default
@@ -581,7 +581,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
 }
 ");
             
-            #line 233 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
+            #line 233 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\QueryParametersTemplate.tt"
     } 
             
             #line default

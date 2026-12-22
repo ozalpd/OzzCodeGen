@@ -20,7 +20,7 @@ namespace OzzCodeGen.CodeEngines.TechDocument.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class TechDocTemplate : AbstractTemplate
     {
@@ -31,7 +31,7 @@ namespace OzzCodeGen.CodeEngines.TechDocument.Templates
         public override string TransformText()
         {
             
-            #line 9 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 9 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
 
     bool useAll = EntitySetting.UseInheritedProperties;
     var properties = useAll ? EntitySetting.GetInheritedIncludedProperties() : EntitySetting.Properties;
@@ -40,14 +40,14 @@ namespace OzzCodeGen.CodeEngines.TechDocument.Templates
             #line default
             #line hidden
             
-            #line 13 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 13 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 14 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 14 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
 
     if(EntitySetting.StorageEntity!=null)
     {
@@ -57,27 +57,27 @@ namespace OzzCodeGen.CodeEngines.TechDocument.Templates
             #line hidden
             this.Write("Bu entity ");
             
-            #line 18 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 18 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.StorageEntity.SchemaName));
             
             #line default
             #line hidden
             this.Write(".");
             
-            #line 18 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 18 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.StorageEntity.TableName));
             
             #line default
             #line hidden
             this.Write(" tablosundan bağlanmıştır.\r\n");
             
-            #line 19 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 19 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
 	} 
             
             #line default
             #line hidden
             
-            #line 20 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 20 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.GetLocalizedName("tr")));
             
             #line default
@@ -85,7 +85,7 @@ namespace OzzCodeGen.CodeEngines.TechDocument.Templates
             this.Write(" kayıtlarına ait veri sahalarından oluşur, içerdiği sahalar aşağıda listelenmişti" +
                     "r.\r\n\r\n");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
 
 foreach (var property in properties)
 {
@@ -95,28 +95,28 @@ foreach (var property in properties)
             #line hidden
             this.Write("- ");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetTypeDescription()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.AddtDescription));
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 27 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
+            #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\TechDocument\Templates\TechDocTemplate.tt"
 	} 
             
             #line default

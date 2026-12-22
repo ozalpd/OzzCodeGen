@@ -22,7 +22,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class AbstractMvcView : AbstractTemplate
     {
@@ -35,7 +35,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
             return this.GenerationEnvironment.ToString();
         }
         
-        #line 10 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
+        #line 10 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
 
 public void WriteUsingNamespaces()
 {
@@ -45,28 +45,28 @@ public void WriteUsingNamespaces()
         #line default
         #line hidden
         
-        #line 14 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
+        #line 14 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
 this.Write("@using ");
 
         
         #line default
         #line hidden
         
-        #line 15 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
+        #line 15 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
 this.Write(this.ToStringHelper.ToStringWithCulture(namspc));
 
         
         #line default
         #line hidden
         
-        #line 15 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
+        #line 15 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
 this.Write("\r\n");
 
         
         #line default
         #line hidden
         
-        #line 16 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
+        #line 16 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\AbstractMvcView.tt"
  }
 } 
         

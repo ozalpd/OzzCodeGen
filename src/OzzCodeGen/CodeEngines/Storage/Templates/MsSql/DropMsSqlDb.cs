@@ -18,7 +18,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class DropMsSqlDb : AbstractStorageTemplate
     {
@@ -30,28 +30,28 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
         {
             this.Write("@echo .\r\n@echo Deleting Database...\r\n@sqlcmd -S \"");
             
-            #line 9 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
+            #line 9 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseServer));
             
             #line default
             #line hidden
             this.Write("\" -d Master -E -Q \"IF  EXISTS (SELECT name FROM sys.databases WHERE name = N\'");
             
-            #line 9 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
+            #line 9 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
             
             #line default
             #line hidden
             this.Write("\') DROP DATABASE [");
             
-            #line 9 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
+            #line 9 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
             
             #line default
             #line hidden
             this.Write("]\"\r\n\r\n@echo .\r\n@call _Create_");
             
-            #line 12 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
+            #line 12 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\DropMsSqlDb.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.DatabaseName));
             
             #line default

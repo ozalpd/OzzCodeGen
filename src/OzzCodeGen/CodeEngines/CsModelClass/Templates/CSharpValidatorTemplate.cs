@@ -21,7 +21,7 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CSharpValidatorTemplate : BaseCSharpModelClassTemplate
     {
@@ -33,21 +33,21 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
         {
             this.Write("using System.ComponentModel.DataAnnotations;\r\n");
             
-            #line 10 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
+            #line 10 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
   if (HasCustomAttributes()) { 
             
             #line default
             #line hidden
             this.Write("using ");
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.CustomAttribNamespace));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 12 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
+            #line 12 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
 	} 
             
             #line default
@@ -62,14 +62,14 @@ namespace OzzCodeGen.CodeEngines.CsModelClass.Templates
 //----------------------------------------------------------------------------------
 namespace ");
             
-            #line 21 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
+            #line 21 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(NamespaceName));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    public static partial class ");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsModelClass\Templates\CSharpValidatorTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.ValidatorClassName));
             
             #line default

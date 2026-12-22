@@ -23,7 +23,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class WpfBaseVmTemplate : BaseCSharpWpfMvvmTemplate
     {
@@ -34,7 +34,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         public override string TransformText()
         {
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
 
     var properties = GetIncludedProperties().ToList();
     WriteUsingNamespaces(); 
@@ -50,21 +50,21 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
 //----------------------------------------------------------------------------------
 namespace ");
             
-            #line 21 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 21 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetNamespace()));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    ");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassDeclaration()));
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 24 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 24 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
   if (BaseType == BaseVM.BaseViewModel) // AbstractViewModel ↓
     { 
             
@@ -82,7 +82,7 @@ namespace ");
     }
 ");
             
-            #line 36 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 36 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
   }                               // AbstractCollectionVM ↓
     else if (BaseType == BaseVM.CollectionVM)
     { 
@@ -91,7 +91,7 @@ namespace ");
             #line hidden
             this.Write("    {\r\n        protected ");
             
-            #line 40 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 40 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -122,7 +122,7 @@ namespace ");
                     "           foreach (var item in source)\r\n            {\r\n                target.A" +
                     "dd(item);\r\n            }\r\n        }\r\n    }\r\n");
             
-            #line 99 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 99 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
   }                               // AbstractCreateEditVM ↓
     else if (BaseType == BaseVM.CreateEditVM)
     { 
@@ -131,7 +131,7 @@ namespace ");
             #line hidden
             this.Write("    {\r\n        public ");
             
-            #line 103 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 103 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -160,7 +160,7 @@ namespace ");
     }
 ");
             
-            #line 125 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 125 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
   }                               // AbstractDataErrorInfoVM ↓
     else if (BaseType == BaseVM.DataErrorInfoVM)
     { 
@@ -209,7 +209,7 @@ namespace ");
                     "ual(newErrors))\r\n                return;\r\n\r\n            _errors[propertyName] = " +
                     "newErrors;\r\n            OnErrorsChanged(propertyName);\r\n        }\r\n    }\r\n");
             
-            #line 226 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
+            #line 226 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfBaseVmTemplate.tt"
     } 
             
             #line default

@@ -23,7 +23,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class WpfDialogServcTemplate : BaseCSharpWpfMvvmTemplate
     {
@@ -34,7 +34,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         public override string TransformText()
         {
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
 
     var entities = GetEntitySettings().ToList();
     WriteUsingNamespaces(); 
@@ -50,33 +50,33 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
 //----------------------------------------------------------------------------------
 namespace ");
             
-            #line 21 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 21 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.ServicesNamespaceName));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    ");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetDeclaration()));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   if (IsInterface) { 
             
             #line default
             #line hidden
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
       foreach (var entity in entities) {
             
             #line default
             #line hidden
             
-            #line 27 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           if (entity.IsInCreateDialogService) {
                 var foreignLookupEntities = entity.GetForeignLookupEntities();
                 var preselectProperties = entity.GetPreselectProperties();
@@ -86,7 +86,7 @@ namespace ");
             #line hidden
             this.Write("        /// <summary>\r\n        /// Displays the ");
             
-            #line 32 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 32 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.PascalCaseToTitleCase()));
             
             #line default
@@ -94,7 +94,7 @@ namespace ");
             this.Write(" creation dialog and returns the result indicating whether the user confirmed the" +
                     " dialog\r\n        /// and the created ");
             
-            #line 33 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.PascalCaseToTitleCase()));
             
             #line default
@@ -103,62 +103,62 @@ namespace ");
                     "t will own the dialog. This determines the dialog\'s parent window for modality a" +
                     "nd positioning.</param>\r\n");
             
-            #line 36 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 36 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   foreach (var lookupEntity in foreignLookupEntities) { 
             
             #line default
             #line hidden
             this.Write("        /// <param name=\"");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.GetLookupName(LookupTemplate.RunTimeClass).ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The ");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(" lookup service used to provide ");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(" selection options within the dialog.</param>\r\n");
             
-            #line 38 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 38 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 39 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 39 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   foreach (var property in preselectProperties) { 
             
             #line default
             #line hidden
             this.Write("        /// <param name=\"preselected");
             
-            #line 40 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 40 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("\">An optional preselected ");
             
-            #line 40 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 40 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(" to initialize the dialog with.</param>\r\n");
             
-            #line 41 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 41 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   } 
             
             #line default
@@ -167,7 +167,7 @@ namespace ");
                     "ue\"/> if the user confirmed the dialog; otherwise, <see\r\n        /// langword=\"f" +
                     "alse\"/>. The second item is the created ");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.PascalCaseToTitleCase()));
             
             #line default
@@ -175,35 +175,35 @@ namespace ");
             this.Write(" if confirmed; otherwise, <see langword=\"null\"/>.</returns>\r\n        (bool IsConf" +
                     "irmed, ");
             
-            #line 44 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 44 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("? ");
             
-            #line 44 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 44 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write(") Show");
             
-            #line 44 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 44 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("CreateDialog(");
             
-            #line 44 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 44 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isDeclaration:true, isDlgSvc:true)));
             
             #line default
             #line hidden
             this.Write(");\r\n\r\n");
             
-            #line 46 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 46 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           }
             if (entity.IsInEditDialogService) {
                 var foreignLookupEntities = entity.GetForeignLookupEntities(isForEdit: true); 
@@ -213,7 +213,7 @@ namespace ");
             this.Write("        /// <summary>\r\n        /// Displays a modal dialog for editing the specif" +
                     "ied ");
             
-            #line 50 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 50 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.PascalCaseToTitleCase()));
             
             #line default
@@ -225,56 +225,56 @@ namespace ");
         /// positioning.</param>
         /// <param name=""");
             
-            #line 55 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 55 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The ");
             
-            #line 55 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 55 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.PascalCaseToTitleCase()));
             
             #line default
             #line hidden
             this.Write(" entity to edit. The dialog will display and allow editing of this ");
             
-            #line 55 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 55 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\'s properties.</param>\r\n");
             
-            #line 56 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 56 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   foreach (var lookupEntity in foreignLookupEntities) { 
             
             #line default
             #line hidden
             this.Write("        /// <param name=\"");
             
-            #line 57 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 57 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.GetLookupName(LookupTemplate.RunTimeClass).ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The ");
             
-            #line 57 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 57 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(" lookup service used to provide ");
             
-            #line 57 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 57 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(" selection options within the dialog.</param>\r\n");
             
-            #line 58 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 58 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   } 
             
             #line default
@@ -283,7 +283,7 @@ namespace ");
                     "\"true\"/> if the user confirmed the dialog;\r\n        /// otherwise, <see langword" +
                     "=\"false\"/>. IsDirty is <see langword=\"true\"/> if any changes were made to the ");
             
-            #line 60 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 60 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.ToCamelCase()));
             
             #line default
@@ -291,21 +291,21 @@ namespace ");
             this.Write("\r\n        /// during editing; otherwise, <see langword=\"false\"/>.</returns>\r\n    " +
                     "    (bool IsConfirmed, bool IsDirty) Show");
             
-            #line 62 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 62 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("EditDialog(");
             
-            #line 62 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 62 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isDeclaration:true, isEdit:true, isDlgSvc: true)));
             
             #line default
             #line hidden
             this.Write(");\r\n\r\n");
             
-            #line 64 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 64 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           }
             if (entity.IsInDetailDialogService) { 
             
@@ -314,7 +314,7 @@ namespace ");
             this.Write("        /// <summary>\r\n        /// Displays a dialog showing detailed information" +
                     " for the specified ");
             
-            #line 67 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 67 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.ToCamelCase()));
             
             #line default
@@ -323,101 +323,101 @@ namespace ");
                     "wn the dialog. This parameter determines the parent window for modal behavior an" +
                     "d dialog\r\n        /// positioning.</param>\r\n        /// <param name=\"");
             
-            #line 71 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 71 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The ");
             
-            #line 71 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 71 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(" entity to display in the detail dialog.</param>\r\n        void Show");
             
-            #line 72 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 72 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("DetailDialog(");
             
-            #line 72 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 72 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isDeclaration:true, isEdit:true, isDlgSvc: true)));
             
             #line default
             #line hidden
             this.Write(");\r\n\r\n");
             
-            #line 74 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 74 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           } 
             
             #line default
             #line hidden
             
-            #line 75 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 75 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
     } 
             
             #line default
             #line hidden
             
-            #line 76 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 76 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   } else { 
             
             #line default
             #line hidden
             
-            #line 77 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 77 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
       foreach (var entity in entities) {
             
             #line default
             #line hidden
             
-            #line 78 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 78 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           if (entity.IsInCreateDialogService) { 
             
             #line default
             #line hidden
             this.Write("        /// <inheritdoc />\r\n        public (bool IsConfirmed, ");
             
-            #line 80 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 80 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("? ");
             
-            #line 80 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 80 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write(") Show");
             
-            #line 80 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 80 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("CreateDialog(");
             
-            #line 80 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 80 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isDeclaration:true, isDlgSvc:true)));
             
             #line default
             #line hidden
             this.Write(")\r\n        {\r\n            var dialog = new ");
             
-            #line 82 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 82 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.GetViewName(MvvmTemplate.Create)));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 82 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 82 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity)));
             
             #line default
@@ -426,14 +426,14 @@ namespace ");
                     "r result = dialog.ShowDialog() == true;\r\n            return (result, result ? di" +
                     "alog.");
             
-            #line 88 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 88 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write(" : null);\r\n        }\r\n\r\n");
             
-            #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           }
             if (entity.IsInEditDialogService) { 
             
@@ -441,28 +441,28 @@ namespace ");
             #line hidden
             this.Write("        /// <inheritdoc />\r\n        public (bool IsConfirmed, bool IsDirty) Show");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("EditDialog(");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isDeclaration:true, isEdit:true, isDlgSvc:true)));
             
             #line default
             #line hidden
             this.Write(")\r\n        {\r\n            var dialog = new ");
             
-            #line 96 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 96 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.GetViewName(MvvmTemplate.Edit)));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 96 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 96 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isEdit:true)));
             
             #line default
@@ -471,7 +471,7 @@ namespace ");
                     "r result = dialog.ShowDialog() == true;\r\n            return (result, dialog.IsDi" +
                     "rty);\r\n        }\r\n\r\n");
             
-            #line 105 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 105 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           }
             if (entity.IsInDetailDialogService) { 
             
@@ -479,28 +479,28 @@ namespace ");
             #line hidden
             this.Write("        /// <inheritdoc />\r\n        public void Show");
             
-            #line 108 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 108 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.Name));
             
             #line default
             #line hidden
             this.Write("DetailDialog(");
             
-            #line 108 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 108 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isDeclaration:true, isEdit:true, isDlgSvc: true)));
             
             #line default
             #line hidden
             this.Write(")\r\n        {\r\n            var dialog = new ");
             
-            #line 110 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 110 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(entity.GetViewName(MvvmTemplate.Detail)));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 110 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 110 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(entity, isEdit:true)));
             
             #line default
@@ -508,19 +508,19 @@ namespace ");
             this.Write(")\r\n            {\r\n                Owner = owner\r\n            };\r\n\r\n            di" +
                     "alog.ShowDialog();\r\n        }\r\n\r\n");
             
-            #line 118 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 118 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
           }  
             
             #line default
             #line hidden
             
-            #line 119 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 119 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
     } 
             
             #line default
             #line hidden
             
-            #line 120 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
+            #line 120 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\WpfDialogServcTemplate.tt"
   } 
             
             #line default

@@ -22,7 +22,7 @@ namespace OzzCodeGen.CodeEngines.Metadata.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class MetadataClassTemplate : BaseCSharpModelClassTemplate
     {
@@ -35,7 +35,7 @@ namespace OzzCodeGen.CodeEngines.Metadata.Templates
             this.Write("using System;\r\nusing System.Collections.Generic;\r\nusing System.ComponentModel;\r\nu" +
                     "sing System.ComponentModel.DataAnnotations;\r\n");
             
-            #line 14 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 14 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
   var codeEngine = EntitySetting.CodeEngine as MetadataCodeEngine;
     var properties = GetInheritedIncludedProperties();
     if (EntitySetting.HasCustomAttributes) { 
@@ -44,34 +44,34 @@ namespace OzzCodeGen.CodeEngines.Metadata.Templates
             #line hidden
             this.Write("using ");
             
-            #line 17 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 17 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(codeEngine.CustomAttribNamespace));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 18 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 18 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 	} 
             
             #line default
             #line hidden
             
-            #line 19 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 19 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
   if (codeEngine.UseResourceFiles && codeEngine.ResxEngine != null) { 
             
             #line default
             #line hidden
             this.Write("using ");
             
-            #line 20 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 20 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(codeEngine.ResxEngine.NamespaceName));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 21 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 21 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 	} 
             
             #line default
@@ -86,42 +86,42 @@ namespace OzzCodeGen.CodeEngines.Metadata.Templates
 
 namespace ");
             
-            #line 30 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 30 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(NamespaceName));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n");
             
-            #line 32 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 32 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
   if(codeEngine.SeperateMetaDataClass) { 
             
             #line default
             #line hidden
             this.Write("    [MetadataTypeAttribute(typeof(");
             
-            #line 33 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(ClassName));
             
             #line default
             #line hidden
             this.Write(".");
             
-            #line 33 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write("Metadata))]\r\n    public partial class ");
             
-            #line 34 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 34 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(ClassName));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n        internal sealed partial class ");
             
-            #line 36 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 36 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
@@ -129,14 +129,14 @@ namespace ");
             this.Write("Metadata\r\n        {\r\n            // This metadata class is not intended to be ins" +
                     "tantiated.\r\n            private ");
             
-            #line 39 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 39 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write("Metadata() { }\r\n\r\n");
             
-            #line 41 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 41 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 	PushIndent("    ");
     } else { 
             
@@ -144,20 +144,20 @@ namespace ");
             #line hidden
             this.Write("    public partial class ");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(ClassName));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n");
             
-            #line 45 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 45 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 	} 
             
             #line default
             #line hidden
             
-            #line 46 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 46 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 
     foreach (var property in properties)
     { 
@@ -165,7 +165,7 @@ namespace ");
             #line default
             #line hidden
             
-            #line 49 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 49 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
     List<string> attributes  = GetPropertyAttributes(property);
     if(attributes.Any())
     {
@@ -177,35 +177,35 @@ namespace ");
             #line hidden
             this.Write("        ");
             
-            #line 55 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 55 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(attibute));
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 56 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 56 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 		} 
             
             #line default
             #line hidden
             this.Write("        public ");
             
-            #line 57 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 57 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetTypeName()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 57 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 57 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" { get; set; }\r\n\r\n");
             
-            #line 59 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 59 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 	}
 }
     if(codeEngine.SeperateMetaDataClass) {
@@ -215,7 +215,7 @@ namespace ");
             #line hidden
             this.Write("        }\r\n");
             
-            #line 64 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
+            #line 64 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Metadata\Templates\MetadataClassTemplate.tt"
 	} 
             
             #line default

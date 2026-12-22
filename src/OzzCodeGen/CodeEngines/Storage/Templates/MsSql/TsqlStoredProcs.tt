@@ -76,7 +76,7 @@ Begin
 
 <#  } #>
 <#
-if(deleteMarkColumn != null)
+if (deleteMarkColumn != null)
 {
  #>
     Declare @<#= deleteMarkColumn.Name #> bit;

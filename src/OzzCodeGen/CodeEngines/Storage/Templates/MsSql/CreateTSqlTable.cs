@@ -18,7 +18,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CreateTSqlTable : AbstractStorageTemplate
     {
@@ -30,35 +30,35 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
         {
             this.Write("SET ANSI_NULLS ON\r\nGo\r\nSET QUOTED_IDENTIFIER ON\r\nGo\r\nCREATE TABLE [");
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.SchemaName));
             
             #line default
             #line hidden
             this.Write("].[");
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("](\r\n");
             
-            #line 12 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 12 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   if(TableDefinition.PrimaryKeyColumn != null) { 
             
             #line default
             #line hidden
             this.Write("    ");
             
-            #line 13 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 13 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.GetPrimaryKeyDeclaration()));
             
             #line default
             #line hidden
             this.Write(",\r\n");
             
-            #line 14 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 14 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   }
     else { 
             
@@ -66,13 +66,13 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             #line hidden
             this.Write("    --No Primary Key defined!\r\n");
             
-            #line 17 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 17 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 18 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 18 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   var columns = TableDefinition.UseInheritance
                 ? TableDefinition.Properties.Where(c => c.PrimaryKey == false & c.Exclude == false)
                 : TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false & c.Exclude == false);
@@ -85,41 +85,41 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             #line hidden
             this.Write("    ");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.GetColumnDeclaration(column)));
             
             #line default
             #line hidden
             this.Write(",");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(column.FormatComment()));
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 27 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
     if(TableDefinition.PrimaryKeyColumn != null) { 
             
             #line default
             #line hidden
             this.Write("  CONSTRAINT [PK_");
             
-            #line 28 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 28 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("] PRIMARY KEY CLUSTERED ([");
             
-            #line 28 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 28 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.PrimaryKeyColumn.Name));
             
             #line default
@@ -128,62 +128,62 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
                     "_DUP_KEY = OFF,\r\n    ALLOW_ROW_LOCKS  = ON,\r\n    ALLOW_PAGE_LOCKS  = ON)\r\n  ON [" +
                     "PRIMARY]) ON [PRIMARY]\r\n");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             this.Write("Go\r\n");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
 	foreach (var column in columns.Where(c => c.Indexed && !c.Unique))
     {
             
             #line default
             #line hidden
             
-            #line 39 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 39 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetIndexDeclaration(column)));
             
             #line default
             #line hidden
             this.Write(";\r\nGo\r\n");
             
-            #line 41 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 41 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 42 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 42 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   if (uniqueCols.Any()){ 
             
             #line default
             #line hidden
             this.Write("Create Unique Index [idx_uniq_");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("] On [");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.SchemaName));
             
             #line default
             #line hidden
             this.Write("].[");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("](\r\n");
             
-            #line 44 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 44 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
       idx = 0;
         foreach (var col in uniqueCols){
             idx++;
@@ -192,67 +192,67 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             #line hidden
             this.Write("    [");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(col.Name));
             
             #line default
             #line hidden
             this.Write("] ");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
  if(col.SortDesc) {
             
             #line default
             #line hidden
             this.Write("Desc");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
 } else {
             
             #line default
             #line hidden
             this.Write("Asc");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
  } 
             
             #line default
             #line hidden
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
  if(idx<uniqueCols.Count()){ 
             
             #line default
             #line hidden
             this.Write(",\r\n");
             
-            #line 48 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 48 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
  } else { 
             
             #line default
             #line hidden
             this.Write(")");
             
-            #line 48 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 48 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
  } 
             
             #line default
             #line hidden
             
-            #line 49 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 49 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
       } 
             
             #line default
             #line hidden
             this.Write("\r\nGo\r\n");
             
-            #line 52 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 52 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 53 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 53 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
     if(TableDefinition.Name == "EntityUpdate" && columns.Where(c => c.Name == "UpdateDate").Any()) { 
             
             #line default
@@ -260,104 +260,104 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             this.Write("\r\nCREATE PROCEDURE EntityUpdated\r\n    @EntityTypeId    int\r\nAS\r\nBEGIN\r\n    Update" +
                     " [");
             
-            #line 59 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 59 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.SchemaName));
             
             #line default
             #line hidden
             this.Write("].[");
             
-            #line 59 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 59 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("] Set [UpdateDate] = GETDATE()\r\n    Where [");
             
-            #line 60 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 60 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.SchemaName));
             
             #line default
             #line hidden
             this.Write("].[");
             
-            #line 60 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 60 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("].[");
             
-            #line 60 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 60 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.PrimaryKeyColumn.Name));
             
             #line default
             #line hidden
             this.Write("] = @EntityTypeId\r\nEND\r\nGo\r\n");
             
-            #line 63 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 63 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 64 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 64 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   if(TableDefinition.HasLogTable) { 
             
             #line default
             #line hidden
             this.Write("\r\n/****** Log table for ");
             
-            #line 66 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 66 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.TableName));
             
             #line default
             #line hidden
             this.Write("  ******/\r\nCREATE TABLE [");
             
-            #line 67 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 67 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.LogSchemaName));
             
             #line default
             #line hidden
             this.Write("].[");
             
-            #line 67 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 67 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.LogTableName));
             
             #line default
             #line hidden
             this.Write("](\r\n");
             
-            #line 68 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 68 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
       if(TableDefinition.PrimaryKeyColumn != null) { 
             
             #line default
             #line hidden
             this.Write("    ");
             
-            #line 69 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 69 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.GetPrimaryKeyDeclaration()));
             
             #line default
             #line hidden
             this.Write(",\r\n    [");
             
-            #line 70 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 70 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.Name));
             
             #line default
             #line hidden
             this.Write("Id] ");
             
-            #line 70 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 70 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetColumnType(TableDefinition.PrimaryKeyColumn)));
             
             #line default
             #line hidden
             this.Write(",\r\n");
             
-            #line 71 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 71 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
       }
         else { 
             
@@ -365,7 +365,7 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             #line hidden
             this.Write("    --No Primary Key defined!\r\n");
             
-            #line 74 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 74 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
       }
         columns = TableDefinition.GetColumnList().Where(c => c.PrimaryKey == false & c.DoNotLog == false & c.Exclude == false);
         foreach (var column in columns)
@@ -375,20 +375,20 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             #line hidden
             this.Write("    ");
             
-            #line 78 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 78 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.GetColumnDeclaration(column, true)));
             
             #line default
             #line hidden
             this.Write(",\r\n");
             
-            #line 79 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 79 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
       } 
             
             #line default
             #line hidden
             
-            #line 80 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 80 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
     if(TableDefinition.PrimaryKeyColumn != null) { 
             
             #line default
@@ -396,14 +396,14 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
             this.Write("    [LogStatus] [int] Not Null,\r\n    [LogStatusDescription] [nVarChar](100) Not N" +
                     "ull,\r\n  CONSTRAINT [PK_");
             
-            #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.LogTableName));
             
             #line default
             #line hidden
             this.Write("] PRIMARY KEY CLUSTERED ([");
             
-            #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(TableDefinition.PrimaryKeyColumn.Name));
             
             #line default
@@ -412,14 +412,14 @@ namespace OzzCodeGen.CodeEngines.Storage.Templates.MsSql
                     "_DUP_KEY = OFF,\r\n    ALLOW_ROW_LOCKS  = ON,\r\n    ALLOW_PAGE_LOCKS  = ON)\r\n  ON [" +
                     "PRIMARY]) ON [PRIMARY]\r\n");
             
-            #line 90 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 90 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default
             #line hidden
             this.Write("Go\r\n");
             
-            #line 92 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
+            #line 92 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\Storage\Templates\MsSql\CreateTSqlTable.tt"
   } 
             
             #line default

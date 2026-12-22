@@ -23,7 +23,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CSharpViewTemplate : BaseCSharpWpfMvvmTemplate
     {
@@ -34,7 +34,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         public override string TransformText()
         {
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
 
     var properties = GetIncludedProperties().ToList();
     var foreignLookupEntities = GetForeignLookupEntities();
@@ -45,117 +45,117 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             #line hidden
             this.Write("\r\nnamespace ");
             
-            #line 17 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 17 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetNamespace()));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    // Codebehind for ");
             
-            #line 19 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 19 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write(".xaml\r\n    public partial class ");
             
-            #line 20 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 20 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write(" : ");
             
-            #line 20 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 20 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetBaseClassName()));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n        private readonly ");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write(" _viewModel;\r\n");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   if (IsCreate) { 
             
             #line default
             #line hidden
             
-            #line 24 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 24 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       foreach (var property in preselectProperties) { 
             
             #line default
             #line hidden
             this.Write("        private ");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetTypeName(getReturnType: true)));
             
             #line default
             #line hidden
             this.Write("? _preselected");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       } 
             
             #line default
             #line hidden
             
-            #line 27 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 27 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 29 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 29 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   if (IsCreateOrEdit) { 
             
             #line default
             #line hidden
             this.Write("        public ");
             
-            #line 30 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 30 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 30 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 30 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" => _viewModel.");
             
-            #line 30 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 30 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 31 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 31 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("\r\n");
             
-            #line 33 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   if (IsCreate && HasLookupOrPreselectProperties()) { 
             
             #line default
@@ -164,21 +164,21 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
                     "need it for the designer to work.\r\n        /// </summary>\r\n        /// <remarks>" +
                     "This constructor creates a dummy ");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" for the designer.</remarks>\r\n        public ");
             
-            #line 38 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 38 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("() : this(");
             
-            #line 38 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 38 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(isDesignTime:true)));
             
             #line default
@@ -186,35 +186,35 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write(")\r\n        {\r\n\r\n        }\r\n\r\n        /// <summary>\r\n        /// This constructor " +
                     "should be used at runtime to create the view with a real ");
             
-            #line 44 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 44 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(".\r\n        /// </summary>\r\n        /// <param name=\"");
             
-            #line 46 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 46 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The real ");
             
-            #line 46 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 46 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" to be used by the view.</param>\r\n        public ");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(isDeclaration:true)));
             
             #line default
@@ -222,63 +222,63 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write(")\r\n        {\r\n            InitializeComponent();\r\n\r\n            _viewModel = new " +
                     "");
             
-            #line 51 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 51 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 51 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 51 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetVmConstructorParams()));
             
             #line default
             #line hidden
             this.Write(");\r\n            DataContext = _viewModel;\r\n");
             
-            #line 53 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 53 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       foreach (var property in preselectProperties) { 
             
             #line default
             #line hidden
             this.Write("            _preselected");
             
-            #line 54 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 54 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" = preselected");
             
-            #line 54 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 54 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 55 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 55 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       } 
             
             #line default
             #line hidden
             this.Write("            SourceInitialized += ");
             
-            #line 56 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 56 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("_SourceInitialized;\r\n        }\r\n");
             
-            #line 58 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 58 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } else if (IsCreate) {  
             
             #line default
             #line hidden
             this.Write("        public ");
             
-            #line 59 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 59 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -286,27 +286,27 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("()\r\n        {\r\n            InitializeComponent();\r\n\r\n            _viewModel = new" +
                     " ");
             
-            #line 63 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 63 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write("();\r\n            DataContext = _viewModel;\r\n            SourceInitialized += ");
             
-            #line 65 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 65 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("_SourceInitialized;\r\n        }\r\n");
             
-            #line 67 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 67 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 68 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 68 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   if (IsEdit) { 
             
             #line default
@@ -315,14 +315,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
                     "need it for the designer to work.\r\n        /// </summary>\r\n        /// <remarks>" +
                     "This constructor creates a dummy ");
             
-            #line 72 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 72 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" for the designer.</remarks>\r\n        public ");
             
-            #line 73 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 73 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -330,14 +330,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("()\r\n        {\r\n            InitializeComponent();\r\n\r\n            _viewModel = new" +
                     " ");
             
-            #line 77 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 77 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write("(new ");
             
-            #line 77 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 77 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
@@ -345,7 +345,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("());\r\n            _isDirty = _viewModel;\r\n            DataContext = _viewModel;\r\n" +
                     "            SourceInitialized += ");
             
-            #line 80 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 80 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -353,69 +353,69 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("_SourceInitialized;\r\n        }\r\n\r\n        /// <summary>\r\n        /// This constru" +
                     "ctor should be used at runtime to create the view with a real ");
             
-            #line 84 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 84 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(".\r\n        /// </summary>\r\n        /// <param name=\"");
             
-            #line 86 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 86 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The real ");
             
-            #line 86 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 86 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" to be used by the view.</param>\r\n        public ");
             
-            #line 87 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 87 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 87 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 87 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetShowViewParams(isDeclaration:true)));
             
             #line default
             #line hidden
             this.Write(") : base(new ");
             
-            #line 87 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 87 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 87 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 87 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("))\r\n        {\r\n            InitializeComponent();\r\n            _viewModel = (");
             
-            #line 90 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 90 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write(")DataContext;\r\n        }\r\n");
             
-            #line 92 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 92 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 93 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 93 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   if (IsDetail) { 
             
             #line default
@@ -424,14 +424,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
                     "need it for the designer to work.\r\n        /// </summary>\r\n        /// <remarks>" +
                     "This constructor creates a dummy ");
             
-            #line 97 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 97 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" for the designer.</remarks>\r\n        public ");
             
-            #line 98 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 98 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -439,14 +439,14 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("()\r\n        {\r\n            InitializeComponent();\r\n\r\n            _viewModel = new" +
                     " ");
             
-            #line 102 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 102 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write("();\r\n            DataContext = _viewModel;\r\n            SourceInitialized += ");
             
-            #line 104 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 104 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
@@ -454,84 +454,84 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("_SourceInitialized;\r\n        }\r\n\r\n        /// <summary>\r\n        /// This constru" +
                     "ctor should be used at runtime to create the view with a real ");
             
-            #line 108 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 108 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(".\r\n        /// </summary>\r\n        /// <param name=\"");
             
-            #line 110 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 110 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name.ToCamelCase()));
             
             #line default
             #line hidden
             this.Write("\">The real ");
             
-            #line 110 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 110 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write(" to be used by the view.</param>\r\n        public ");
             
-            #line 111 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 111 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 111 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 111 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 111 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 111 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName().ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(")\r\n        {\r\n            InitializeComponent();\r\n\r\n            _viewModel = ");
             
-            #line 115 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 115 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetViewModelClassName().ToCamelCase()));
             
             #line default
             #line hidden
             this.Write(";\r\n            DataContext = _viewModel;\r\n            SourceInitialized += ");
             
-            #line 117 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 117 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("_SourceInitialized;\r\n        }\r\n");
             
-            #line 119 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 119 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("\r\n        private async void ");
             
-            #line 121 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 121 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("_SourceInitialized(object? sender, EventArgs e)\r\n        {\r\n");
             
-            #line 123 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 123 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   foreach (var lookupEntity in foreignLookupEntities) { 
             
             #line default
             #line hidden
             this.Write("            try\r\n            {\r\n                await _viewModel.Load");
             
-            #line 126 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 126 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(lookupEntity.Name.Pluralize()));
             
             #line default
@@ -540,41 +540,41 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
                     "         MessageBox.Show($\"Load exchanges failed.\\n{ex.Message}\", \"Ozz Trade Dia" +
                     "ry\", MessageBoxButton.OK, MessageBoxImage.Error);\r\n            }\r\n");
             
-            #line 132 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 132 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
             #line hidden
             
-            #line 133 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 133 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   foreach (var property in preselectProperties) { 
             
             #line default
             #line hidden
             this.Write("            if (_preselected");
             
-            #line 134 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 134 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" != null)\r\n            {\r\n                _viewModel.");
             
-            #line 136 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 136 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write("Id = _preselected");
             
-            #line 136 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 136 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(".Id;\r\n            }\r\n");
             
-            #line 138 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 138 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default
@@ -582,13 +582,13 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
             this.Write("            OnSourceInitialized();\r\n        }\r\n        partial void OnSourceIniti" +
                     "alized();\r\n");
             
-            #line 142 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 142 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   if (IsCreateOrEdit) { 
             
             #line default
             #line hidden
             
-            #line 143 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 143 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       if (HasAnyDecimalNumeric) { 
             
             #line default
@@ -625,7 +625,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         }
 ");
             
-            #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       }
         if (HasAnyIntegerNumeric) { 
             
@@ -636,7 +636,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
                     "        return;\r\n\r\n            e.Handled = !char.IsDigit(e.Text, 0);\r\n        }\r" +
                     "\n");
             
-            #line 184 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 184 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
       } 
             
             #line default
@@ -645,7 +645,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
                     "{\r\n            if (!_viewModel.ValidateModel())\r\n                return;\r\n\r\n    " +
                     "        DialogResult = true;\r\n        }\r\n");
             
-            #line 193 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
+            #line 193 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpViewTemplate.tt"
   } 
             
             #line default

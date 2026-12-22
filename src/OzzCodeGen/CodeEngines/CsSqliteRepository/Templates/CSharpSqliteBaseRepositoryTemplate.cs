@@ -22,7 +22,7 @@ namespace OzzCodeGen.CodeEngines.CsSqliteRepository.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CSharpSqliteBaseRepositoryTemplate : BaseCSharpSqliteRepositoryTemplate
     {
@@ -43,7 +43,7 @@ using Microsoft.Data.Sqlite;
 using System.ComponentModel.DataAnnotations;
 ");
             
-            #line 19 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 19 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
   var modelClassEngine = CodeEngine.ModelClassCodeEngine;
     if (modelClassEngine != null && modelClassEngine.GenerateValidator) { 
             
@@ -51,21 +51,21 @@ using System.ComponentModel.DataAnnotations;
             #line hidden
             this.Write("using ");
             
-            #line 21 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 21 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(modelClassEngine.ValidatorNamespaceName));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("\r\nnamespace ");
             
-            #line 24 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 24 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.NamespaceName));
             
             #line default
@@ -83,14 +83,14 @@ using System.ComponentModel.DataAnnotations;
     /// <typeparam name=""T"">The entity type that the repository manages. Must be a reference type.</typeparam>
     public abstract partial class ");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.BaseRepositoryClassName));
             
             #line default
             #line hidden
             this.Write("<T> where T : class\r\n    {\r\n        protected ");
             
-            #line 37 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 37 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.BaseRepositoryClassName));
             
             #line default
@@ -150,7 +150,7 @@ using System.ComponentModel.DataAnnotations;
                     "ateTimeOffset.TryParse(utcValue, out var parsedUtc))\r\n                dateTime =" +
                     " parsedUtc.ToLocalTime().DateTime;\r\n\r\n            return dateTime;\r\n        }\r\n");
             
-            #line 163 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 163 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
   if (modelClassEngine != null && modelClassEngine.GenerateValidator) { 
             
             #line default
@@ -158,7 +158,7 @@ using System.ComponentModel.DataAnnotations;
             this.Write("\r\n        protected static void ValidateOrThrow(object model)\r\n        {\r\n       " +
                     "     var errors = ");
             
-            #line 167 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 167 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CSharpModelClassCodeEngine.ValidatorClassName));
             
             #line default
@@ -168,7 +168,7 @@ using System.ComponentModel.DataAnnotations;
                     "e));\r\n                throw new ValidationException(message);\r\n            }\r\n  " +
                     "      }\r\n");
             
-            #line 174 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
+            #line 174 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteBaseRepositoryTemplate.tt"
   } 
             
             #line default

@@ -22,7 +22,7 @@ namespace OzzCodeGen.CodeEngines.CsDbRepository.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CsDbRepositoryContractsTemplate : BaseCsDbRepositoryTemplate
     {
@@ -41,42 +41,42 @@ namespace OzzCodeGen.CodeEngines.CsDbRepository.Templates
 //----------------------------------------------------------------------------------
 ");
             
-            #line 17 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+            #line 17 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
   WriteUsingNamespaces(); 
             
             #line default
             #line hidden
             this.Write("\r\nnamespace ");
             
-            #line 19 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+            #line 19 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.InfrastructureNamespaceName));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    public partial interface I");
             
-            #line 21 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+            #line 21 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(EntitySetting.Name));
             
             #line default
             #line hidden
             this.Write("Repository\r\n    {\r\n");
             
-            #line 23 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+            #line 23 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
   foreach(var signature in SignatureList) { 
             
             #line default
             #line hidden
             this.Write("        ");
             
-            #line 24 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+            #line 24 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(signature));
             
             #line default
             #line hidden
             this.Write(";\r\n");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsDbRepository\Templates\CsDbRepositoryContractsTemplate.tt"
   } 
             
             #line default

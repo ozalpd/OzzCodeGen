@@ -22,7 +22,7 @@ namespace OzzCodeGen.CodeEngines.CsSqliteRepository.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteMetadataRepositoryTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteMetadataRepositoryTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CSharpSqliteMetadataRepositoryTemplate : BaseCSharpSqliteRepositoryTemplate
     {
@@ -44,7 +44,7 @@ using Microsoft.Data.Sqlite;
 
 namespace ");
             
-            #line 20 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteMetadataRepositoryTemplate.tt"
+            #line 20 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\CsSqliteRepository\Templates\CSharpSqliteMetadataRepositoryTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.NamespaceName));
             
             #line default

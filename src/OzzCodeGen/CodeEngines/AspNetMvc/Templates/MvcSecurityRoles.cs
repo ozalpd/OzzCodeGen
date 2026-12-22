@@ -20,7 +20,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class MvcSecurityRoles : CsClassBase
     {
@@ -31,7 +31,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
         public override string TransformText()
         {
             
-            #line 8 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 8 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
  var roles = CodeEngine.SecurityRoles.Where(r => !r.Equals(CodeEngine.AdminRole));
  
             
@@ -39,7 +39,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
             #line hidden
             this.Write("namespace ");
             
-            #line 10 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 10 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.ModelsNamespace));
             
             #line default
@@ -47,14 +47,14 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
             this.Write("\r\n{\r\n    public static partial class SecurityRoles\r\n    {\r\n        public const s" +
                     "tring Admin = \"");
             
-            #line 14 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 14 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(CodeEngine.AdminRole));
             
             #line default
             #line hidden
             this.Write("\";\r\n");
             
-            #line 15 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 15 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
   foreach (var role in roles)
         { 
             
@@ -62,21 +62,21 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
             #line hidden
             this.Write("        public const string ");
             
-            #line 17 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 17 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(role.ToPascalCase()));
             
             #line default
             #line hidden
             this.Write(" = \"");
             
-            #line 17 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 17 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(role));
             
             #line default
             #line hidden
             this.Write("\";\r\n");
             
-            #line 18 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 18 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
   } 
             
             #line default
@@ -85,7 +85,7 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
                     "          {\r\n                return new string[] {\r\n                    Admin,\r\n" +
                     "");
             
-            #line 26 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 26 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
   foreach (var role in roles)
         { 
             
@@ -93,14 +93,14 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
             #line hidden
             this.Write("                    ");
             
-            #line 28 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 28 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(role.ToPascalCase()));
             
             #line default
             #line hidden
             this.Write(",\r\n");
             
-            #line 29 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
+            #line 29 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcSecurityRoles.tt"
   } 
             
             #line default

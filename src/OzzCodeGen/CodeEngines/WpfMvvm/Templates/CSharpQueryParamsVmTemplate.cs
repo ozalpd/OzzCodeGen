@@ -23,7 +23,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
     /// Class to produce the template output
     /// </summary>
     
-    #line 1 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+    #line 1 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.TextTemplating", "18.0.0.0")]
     public partial class CSharpQueryParamsVmTemplate : BaseCSharpWpfMvvmTemplate
     {
@@ -34,7 +34,7 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
         public override string TransformText()
         {
             
-            #line 11 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 11 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
   string queryParamClassName = GetQueryParamClassName();
     WriteUsingNamespaces(); 
             
@@ -49,42 +49,42 @@ namespace OzzCodeGen.CodeEngines.WpfMvvm.Templates
 //----------------------------------------------------------------------------------
 namespace ");
             
-            #line 20 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 20 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetNamespace()));
             
             #line default
             #line hidden
             this.Write("\r\n{\r\n    public partial class ");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write(" : ");
             
-            #line 22 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 22 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetBaseClassName()));
             
             #line default
             #line hidden
             this.Write("\r\n    {\r\n        public ");
             
-            #line 24 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 24 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("() : this(new ");
             
-            #line 24 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 24 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write("()) { }\r\n");
             
-            #line 25 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 25 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
   if (GenerateQueryParam)
     {
         var propList = new List<string>();
@@ -94,14 +94,14 @@ namespace ");
             #line hidden
             this.Write("        public ");
             
-            #line 29 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 29 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 29 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 29 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -109,14 +109,14 @@ namespace ");
             this.Write(" queryParam) : base(queryParam)\r\n        {\r\n            Parameters = queryParam;\r" +
                     "\n        }\r\n\r\n        public ");
             
-            #line 34 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 34 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(" Parameters { get; }\r\n");
             
-            #line 35 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 35 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
       foreach (var property in EntitySetting.SearchableNonRangeProperties)
         {
             string propName = property.IsBoolean ? property.Name : $"By{property.Name}";
@@ -127,48 +127,48 @@ namespace ");
             #line hidden
             this.Write("\r\n        public ");
             
-            #line 41 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 41 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetTypeName(getReturnType:true)));
             
             #line default
             #line hidden
             this.Write("? ");
             
-            #line 41 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 41 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propName));
             
             #line default
             #line hidden
             this.Write("\r\n        {\r\n            get => Parameters.");
             
-            #line 43 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 43 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(";\r\n            set\r\n            {\r\n                Parameters.");
             
-            #line 46 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 46 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.Name));
             
             #line default
             #line hidden
             this.Write(" = value;\r\n                RaisePropertyChanged(nameof(");
             
-            #line 47 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 47 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propName));
             
             #line default
             #line hidden
             this.Write("));\r\n            }\r\n        }\r\n");
             
-            #line 50 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 50 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
       } 
             
             #line default
             #line hidden
             
-            #line 51 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 51 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
       foreach (var property in EntitySetting.SearchableRangeProperties)
         {
             string propNameMin = $"{property.Name}Min";
@@ -181,98 +181,98 @@ namespace ");
             #line hidden
             this.Write("\r\n        public ");
             
-            #line 59 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 59 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetNullableTypeName()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 59 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 59 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMin));
             
             #line default
             #line hidden
             this.Write("\r\n        {\r\n            get => Parameters.");
             
-            #line 61 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 61 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMin));
             
             #line default
             #line hidden
             this.Write(";\r\n            set\r\n            {\r\n                Parameters.");
             
-            #line 64 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 64 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMin));
             
             #line default
             #line hidden
             this.Write(" = value;\r\n                RaisePropertyChanged(nameof(");
             
-            #line 65 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 65 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMin));
             
             #line default
             #line hidden
             this.Write("));\r\n            }\r\n        }\r\n\r\n        public ");
             
-            #line 69 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 69 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(property.GetNullableTypeName()));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 69 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 69 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMax));
             
             #line default
             #line hidden
             this.Write("\r\n        {\r\n            get => Parameters.");
             
-            #line 71 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 71 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMax));
             
             #line default
             #line hidden
             this.Write(";\r\n            set\r\n            {\r\n                Parameters.");
             
-            #line 74 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 74 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMax));
             
             #line default
             #line hidden
             this.Write(" = value;\r\n                RaisePropertyChanged(nameof(");
             
-            #line 75 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 75 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propNameMax));
             
             #line default
             #line hidden
             this.Write("));\r\n            }\r\n        }\r\n");
             
-            #line 78 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 78 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
   } 
             
             #line default
             #line hidden
             this.Write("\r\n        public void Reset()\r\n        {\r\n");
             
-            #line 82 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 82 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
       foreach (var propName in propList) { 
             
             #line default
             #line hidden
             this.Write("            ");
             
-            #line 83 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 83 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(propName));
             
             #line default
             #line hidden
             this.Write(" = null;\r\n");
             
-            #line 84 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 84 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
       } 
             
             #line default
@@ -281,42 +281,42 @@ namespace ");
                     "itional reset logic that may be needed in the future, such as resetting properti" +
                     "es on a partial class.\r\n");
             
-            #line 88 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 88 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
   } else {  // This is QueryParametersVM the base class if not GenerateQueryParam or entity is null 
             
             #line default
             #line hidden
             this.Write("        public ");
             
-            #line 89 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 89 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(GetClassName()));
             
             #line default
             #line hidden
             this.Write("(");
             
-            #line 89 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 89 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(" queryParam)\r\n        {\r\n            ");
             
-            #line 91 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 91 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write("  = queryParam;\r\n        }\r\n\r\n        public ");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(" ");
             
-            #line 94 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 94 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -338,7 +338,7 @@ namespace ");
         /// </summary>
         public int PageCount => ");
             
-            #line 109 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 109 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -347,14 +347,14 @@ namespace ");
                     "umber.\r\n        /// </summary>\r\n        public int Page\r\n        {\r\n            " +
                     "get => ");
             
-            #line 116 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 116 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(".Page;\r\n            set\r\n            {\r\n                ");
             
-            #line 119 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 119 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -371,14 +371,14 @@ namespace ");
         {
             get => ");
             
-            #line 129 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 129 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(".PageSize;\r\n            set\r\n            {\r\n                ");
             
-            #line 132 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 132 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -396,7 +396,7 @@ namespace ");
         /// </summary>
         public string PageInfo => ");
             
-            #line 143 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 143 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -405,7 +405,7 @@ namespace ");
                     "ng the total number of records.\r\n        /// </summary>\r\n        public string R" +
                     "ecordsInfo => ");
             
-            #line 148 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 148 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -413,14 +413,14 @@ namespace ");
             this.Write(".RecordsInfo;\r\n\r\n        public string? SearchString\r\n        {\r\n            get " +
                     "=> ");
             
-            #line 152 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 152 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(".SearchString;\r\n            set\r\n            {\r\n                ");
             
-            #line 155 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 155 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
@@ -435,14 +435,14 @@ namespace ");
         /// </summary>
         public long TotalCount => ");
             
-            #line 163 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 163 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
             this.Write(this.ToStringHelper.ToStringWithCulture(queryParamClassName));
             
             #line default
             #line hidden
             this.Write(".TotalCount;\r\n");
             
-            #line 164 "C:\Users\ozalp\Source\Repos\OzzCodeGen\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
+            #line 164 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\WpfMvvm\Templates\CSharpQueryParamsVmTemplate.tt"
   } 
             
             #line default
