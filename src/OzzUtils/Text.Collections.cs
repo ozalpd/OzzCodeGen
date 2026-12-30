@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Collections.Generic;
 
 namespace OzzUtils
 {
@@ -22,6 +18,19 @@ namespace OzzUtils
                 collection.AddUnique(item);
             }
 
+            return collection;
+        }
+
+        public static ICollection<string> AddUnique(this ICollection<string> collection, string item, char separator)
+        {
+            if (!string.IsNullOrEmpty(item))
+            {
+                var items = item.Split(separator);
+                foreach (var i in items)
+                {
+                    collection.AddUnique(i);
+                }
+            }
             return collection;
         }
     }

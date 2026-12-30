@@ -89,20 +89,21 @@ namespace OzzCodeGen.CodeEngines.AspNetMvc.Templates
         public override List<string> DefaultUsingNamespaceList()
         {
             var namespaces = base.DefaultUsingNamespaceList();
-            namespaces.AddUnique("System.Text",
+            namespaces.AddUnique("Newtonsoft.Json",
+                                "System.Text",
                                 "System.Net",
                                 "System.Web.Mvc",
                                 "System.Data",
                                 "System.Data.Entity",
                                 "System.Threading.Tasks");
-            namespaces.AddUnique(CodeEngine.DataModelsNamespace);
-            namespaces.AddUnique(CodeEngine.ViewModelsNamespace);
-            namespaces.AddUnique(CodeEngine.ModelsNamespace);
+            namespaces.AddUnique(CodeEngine.DataModelsNamespace, ';');
+            namespaces.AddUnique(CodeEngine.ViewModelsNamespace, ';');
+            namespaces.AddUnique(CodeEngine.ModelsNamespace, ';');
             if (Resx != null)
             {
                 namespaces.AddUnique(Resx.NamespaceName);
             }
-            return namespaces;
+            return namespaces.OrderBy(n => n).ToList();
         }
 
         public string CanCreateAttrib

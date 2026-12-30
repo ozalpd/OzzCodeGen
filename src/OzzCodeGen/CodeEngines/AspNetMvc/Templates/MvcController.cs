@@ -94,7 +94,7 @@ WriteUsingNamespaces();
             #line hidden
             
             #line 33 "F:\Repos\OzzCodeGen\src\OzzCodeGen\CodeEngines\AspNetMvc\Templates\MvcController.tt"
- } 
+ } WriteLine("");
             
             #line default
             #line hidden

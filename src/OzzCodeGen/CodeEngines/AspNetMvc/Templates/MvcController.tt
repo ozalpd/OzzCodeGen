@@ -30,7 +30,7 @@ WriteUsingNamespaces(); #>
 
 namespace <#= NamespaceName #>
 {
-    public <#= classType #> class <#= Entity.ControllerName #>Controller<# if (!CustomFile){ #> : <#= Entity.BaseControllerName #><# } #>
+    public <#= classType #> class <#= Entity.ControllerName #>Controller<# if (!CustomFile){ #> : <#= Entity.BaseControllerName #><# } WriteLine("");#>
     {
 <#
 if (CustomFile)

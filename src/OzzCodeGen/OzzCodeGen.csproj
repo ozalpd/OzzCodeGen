@@ -285,6 +285,11 @@
 		  <AutoGen>True</AutoGen>
 		  <DependentUpon>XamlViewTemplate.tt</DependentUpon>
 		</Compile>
+		<Compile Update="Templates\Cs\CsClassBase.cs">
+		  <DesignTime>True</DesignTime>
+		  <AutoGen>True</AutoGen>
+		  <DependentUpon>CsClassBase.tt</DependentUpon>
+		</Compile>
 	</ItemGroup>
 
 	<ItemGroup>
@@ -440,6 +445,9 @@
 		</None>
 		<None Update="CodeEngines\WpfMvvm\Templates\XamlViewTemplate.tt">
 		  <LastGenOutput>XamlViewTemplate.cs</LastGenOutput>
+		</None>
+		<None Update="Templates\Cs\CsClassBase.tt">
+		  <LastGenOutput>CsClassBase.cs</LastGenOutput>
 		</None>
 	</ItemGroup>
 
